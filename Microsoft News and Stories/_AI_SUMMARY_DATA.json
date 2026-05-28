@@ -1,0 +1,40 @@
+{
+  "author_name": "Microsoft News and Stories",
+  "author_profile_url": "https://www.linkedin.com/showcase/microsoft-news-and-stories/posts",
+  "author_headline": "",
+  "total_posts": 2,
+  "total_likes": 5706,
+  "avg_likes": 2853,
+  "max_likes": 5416,
+  "posts_10k_plus": 0,
+  "posts_5k_plus": 1,
+  "post_types": {
+    "article": 2
+  },
+  "top_30_posts": [
+    {
+      "likes": 5416,
+      "comments": 271,
+      "shares": 958,
+      "content": "Read an update on what we’ve done to help Microsoft customers recover from the recent CrowdStrike outage. Learn about our actions from the start of the incident and our collaboration with customers, cloud providers and others in the tech community. https://lnkd.in/gPBnrjyt",
+      "post_type": "article",
+      "has_image": false,
+      "has_video": false,
+      "posted_date": ""
+    },
+    {
+      "likes": 290,
+      "comments": 22,
+      "shares": 42,
+      "content": "Agents will keep joining and adapting at work — some may become double agents. With proper controls, we can protect ourselves. Read Microsoft Security EVP Charlie Bell's blog on how leaders can secure the new world of AI agents. https://msft.it/6044tyB9n",
+      "post_type": "article",
+      "has_image": false,
+      "has_video": false,
+      "posted_date": ""
+    }
+  ],
+  "all_content_snippets": [
+    "Read an update on what we’ve done to help Microsoft customers recover from the recent CrowdStrike outage. Learn about our actions from the start of the incident and our collaboration with customers, cloud providers and others in the tech community. https://lnkd.in/gPBnrjyt",
+    "Agents will keep joining and adapting at work — some may become double agents. With proper controls, we can protect ourselves. Read Microsoft Security EVP Charlie Bell's blog on how leaders can secure the new world of AI agents. https://msft.it/6044tyB9n"
+  ]
+}

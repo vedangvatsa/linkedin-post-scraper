@@ -1,0 +1,25 @@
+============================================================
+AUTHOR: Audrey C.
+============================================================
+
+Profile URL:  https://www.linkedin.com/in/audrey-c-ampbell?miniProfileUrn=urn%3Ali%3Afsd_profile%3AACoAABxu7UQBOsgKprZMSzLJDpC5tTkLLZdzu5w
+Profile ID:   audrey-c-ampbell
+Headline:     Operations Leader, Multi-Unit Medical Aesthetics | +22% Recurring Revenue | AI Implementation, EMR & KPI Systems | Founder, The Audrey Aesthetic
+Avatar:       https://media.licdn.com/dms/image/v2/D4E03AQFTypsWk28Ubw/profile-displayphoto-shrink_800_800/B4EZeeAlswG4Ag-/0/1750702644612?e=1781740800&v=beta&t=TsbK2M20tHKdx1LZt-_uJG00gNwgq7Lxg9V7svKDuN8
+
+Total Posts:  1
+Total Likes:  8
+Avg Likes:    8
+Max Likes:    8
+Posts 10k+:   0
+
+============================================================
+TOP 10 POSTS BY LIKES
+============================================================
+
+#1 | 8 likes | 1 comments | 1 shares
+URL: https://www.linkedin.com/posts/activity-7465359550179655680-UbCa
+Date: 2026-05-27T11:13:36.436Z
+Content: Anthropic released a 31-page prompting playbook this week. Five fixes if your Claude outputs have gotten worse since 4.7 dropped:
+Claude 4.7 is much more literal than the previous version. In 4.6, “cl...
+

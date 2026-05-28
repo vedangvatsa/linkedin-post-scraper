@@ -1,0 +1,29 @@
+{
+  "author_name": "Arvind Shyamsundar",
+  "author_profile_url": "https://www.linkedin.com/in/arvindsh?miniProfileUrn=urn%3Ali%3Afsd_profile%3AACoAAAL-48UBZNoqlF7GKMsWtsQFUK84xmmFYYY",
+  "author_headline": "Product Manager at Microsoft working on #AzureSQL",
+  "total_posts": 1,
+  "total_likes": 24,
+  "avg_likes": 24,
+  "max_likes": 24,
+  "posts_10k_plus": 0,
+  "posts_5k_plus": 0,
+  "post_types": {
+    "post": 1
+  },
+  "top_30_posts": [
+    {
+      "likes": 24,
+      "comments": 1,
+      "shares": 6,
+      "content": "I highly recommend taking a look at Vivek's work. His videos on troubleshooting and tuning #MicrosoftSQL #SQLServer #AzureSQL are top-notch. With #AI and #GitHub #Copilot in #SSMS added to his toolbox, when he says it's a \"game changer\", I truly believe it. Run, don't walk 😊 and improve your productivity by learning from him.",
+      "post_type": "post",
+      "has_image": false,
+      "has_video": false,
+      "posted_date": "2026-05-26T18:21:39.936Z"
+    }
+  ],
+  "all_content_snippets": [
+    "I highly recommend taking a look at Vivek's work. His videos on troubleshooting and tuning #MicrosoftSQL #SQLServer #AzureSQL are top-notch. With #AI and #GitHub #Copilot in #SSMS added to his toolbox, when he says it's a \"game changer\", I truly believe it. Run, don't walk 😊 and improve your product"
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "author_name": "Axios",
+  "author_profile_url": "https://www.linkedin.com/company/axios-media/posts",
+  "author_headline": "",
+  "total_posts": 1,
+  "total_likes": 830,
+  "avg_likes": 830,
+  "max_likes": 830,
+  "posts_10k_plus": 0,
+  "posts_5k_plus": 0,
+  "post_types": {
+    "linkedinVideo": 1
+  },
+  "top_30_posts": [
+    {
+      "likes": 830,
+      "comments": 104,
+      "shares": 75,
+      "content": "Today's CEOs are likely the last who will \"manage a workforce of only human beings,\" Salesforce CEO Marc Benioff told Ina Fried in Davos.",
+      "post_type": "linkedinVideo",
+      "has_image": false,
+      "has_video": false,
+      "posted_date": ""
+    }
+  ],
+  "all_content_snippets": [
+    "Today's CEOs are likely the last who will \"manage a workforce of only human beings,\" Salesforce CEO Marc Benioff told Ina Fried in Davos."
+  ]
+}

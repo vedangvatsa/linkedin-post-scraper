@@ -1,0 +1,29 @@
+{
+  "author_name": "Keith Peiris",
+  "author_profile_url": "https://www.linkedin.com/in/keithpeiris?miniProfileUrn=urn%3Ali%3Afs_miniProfile%3AACoAAAFsicEBPdQ0LB90UGArqgVH8i1HjboB3-U",
+  "author_headline": "Co-Founder, Lightfield | Natural language CRM",
+  "total_posts": 1,
+  "total_likes": 170,
+  "avg_likes": 170,
+  "max_likes": 170,
+  "posts_10k_plus": 0,
+  "posts_5k_plus": 0,
+  "post_types": {
+    "article": 1
+  },
+  "top_30_posts": [
+    {
+      "likes": 170,
+      "comments": 17,
+      "shares": 5,
+      "content": "\"Tome has been rolling out new capabilities specific to the sales industry, going beyond just the visual and into the content of sales pitches with tasks like research and customer personalization.\n\nFor instance, Tome is working on an AI tool that can scrape U.S. Securities and Exchange Commission filings for valuable information that could be useful in sales pitches to public companies. It also connects to Salesforce data and can mine internal sales call transcripts with past customers\"\n\nHad a great conversation with Reed Albergotti and Reid Hoffman about Tome's next chapter. After getting to more than 20M users in less than two years - we're going public with our enterprise product for go to market teams.",
+      "post_type": "article",
+      "has_image": false,
+      "has_video": false,
+      "posted_date": ""
+    }
+  ],
+  "all_content_snippets": [
+    "\"Tome has been rolling out new capabilities specific to the sales industry, going beyond just the visual and into the content of sales pitches with tasks like research and customer personalization.\n\nFor instance, Tome is working on an AI tool that can scrape U.S. Securities and Exchange Commission f"
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "author_name": "Funnel",
+  "author_profile_url": "https://www.linkedin.com/company/funnel-io/posts",
+  "author_headline": "",
+  "total_posts": 1,
+  "total_likes": 721,
+  "avg_likes": 721,
+  "max_likes": 721,
+  "posts_10k_plus": 0,
+  "posts_5k_plus": 0,
+  "post_types": {
+    "article": 1
+  },
+  "top_30_posts": [
+    {
+      "likes": 721,
+      "comments": 15,
+      "shares": 46,
+      "content": "Exciting news! Here's a great article listing some handy resources to learn Google Analytics 4. Whether a beginner or a seasoned pro, here you will find essential resources for every level. Check it out here: https://lnkd.in/dsQecvwy #GoogleAnalytics #GA4 #AnalyticsTips",
+      "post_type": "article",
+      "has_image": false,
+      "has_video": false,
+      "posted_date": ""
+    }
+  ],
+  "all_content_snippets": [
+    "Exciting news! Here's a great article listing some handy resources to learn Google Analytics 4. Whether a beginner or a seasoned pro, here you will find essential resources for every level. Check it out here: https://lnkd.in/dsQecvwy #GoogleAnalytics #GA4 #AnalyticsTips"
+  ]
+}

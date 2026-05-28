@@ -1,0 +1,40 @@
+{
+  "author_name": "Felt",
+  "author_profile_url": "https://www.linkedin.com/company/feltmaps/posts",
+  "author_headline": "",
+  "total_posts": 2,
+  "total_likes": 296,
+  "avg_likes": 148,
+  "max_likes": 200,
+  "posts_10k_plus": 0,
+  "posts_5k_plus": 0,
+  "post_types": {
+    "linkedinVideo": 2
+  },
+  "top_30_posts": [
+    {
+      "likes": 200,
+      "comments": 24,
+      "shares": 29,
+      "content": "🚀 Big news: We just raised $15M to transform how teams work with geospatial data.\n\nAI is truly powerful and we’ve watched as it gets applied to data to analyze, interpret and optimize. But what if you were able to dream bigger?\n\nWhat if you could create the mapping apps that help your team perform in just a few keystrokes? Or deliver custom-built tools to clients in under an hour?\n\nFor too long, building custom apps and dashboards meant months of engineering work and complex infrastructure. Teams across climate, energy, and government are stuck learning legacy GIS tools that can’t keep up with agile workflows.\n\nWe're changing that with Felt AI ✨ – your built-in spatial engineer that cuts deployment times by 75%. Simply describe what you want directly in the map, and Felt AI handles all the technical details, from sourcing libraries, to creating complex queries and delivering custom interactions. No engineering resources, lengthy toolchains or costly services contracts required.\n\nWith F",
+      "post_type": "linkedinVideo",
+      "has_image": false,
+      "has_video": false,
+      "posted_date": ""
+    },
+    {
+      "likes": 96,
+      "comments": 19,
+      "shares": 25,
+      "content": "Felt 3.0 is here with GIS superpowers for your entire organization. Get your data out of data silos, and empower teams to build geospatial apps and dashboards in seconds without heavy development. 💪\n\n💾🔗 One of our most requested features has finally arrived: direct integrations with Postgres/PostGIS and Snowflake databases. Now you can keep your data fresh with automated live updates. \n\n📈🗺️ Customizable components and dashboards make it easy for teams to answer specific operational questions without needing complex GIS tools or business intelligence software.  \n\n👩‍💻🚀 Developers can take advantage of our new API, cutting down engineering time for custom geospatial app implementations. The Python SDK makes it even more seamless! \n\nLearn more about Felt 3.0 here: https://lnkd.in/g4PtwrzQ",
+      "post_type": "linkedinVideo",
+      "has_image": false,
+      "has_video": false,
+      "posted_date": ""
+    }
+  ],
+  "all_content_snippets": [
+    "🚀 Big news: We just raised $15M to transform how teams work with geospatial data.\n\nAI is truly powerful and we’ve watched as it gets applied to data to analyze, interpret and optimize. But what if you were able to dream bigger?\n\nWhat if you could create the mapping apps that help your team perform i",
+    "Felt 3.0 is here with GIS superpowers for your entire organization. Get your data out of data silos, and empower teams to build geospatial apps and dashboards in seconds without heavy development. 💪\n\n💾🔗 One of our most requested features has finally arrived: direct integrations with Postgres/PostGIS"
+  ]
+}

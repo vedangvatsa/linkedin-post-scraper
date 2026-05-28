@@ -1,0 +1,29 @@
+{
+  "author_name": "Gohar Ghukasyan 🐘",
+  "author_profile_url": "https://www.linkedin.com/in/gohar-ghukasyan-%F0%9F%90%98-2b0a741a8?miniProfileUrn=urn%3Ali%3Afs_miniProfile%3AACoAADCRS6QBWb1gYHSGeugoCtdNmFQKW70QvIw",
+  "author_headline": "Revenue Operations Strategist",
+  "total_posts": 1,
+  "total_likes": 1414,
+  "avg_likes": 1414,
+  "max_likes": 1414,
+  "posts_10k_plus": 0,
+  "posts_5k_plus": 0,
+  "post_types": {
+    "image": 1
+  },
+  "top_30_posts": [
+    {
+      "likes": 1414,
+      "comments": 140,
+      "shares": 75,
+      "content": "HubSpot just made a pricing move I didn't expect.\n\nStarting April 14, Breeze AI agents switch to outcome-based pricing:\n   Old model: $1.00 per conversation\n   New model: $0.50 per resolved conversation\n\nYou only pay when the AI actually fixes the problem.\n\nThis is a big deal for a few reasons:\n\n✔️ It removes the biggest objection. Every client I've worked with has asked \"what if the AI gives a wrong answer?\" — well, now that risk is baked into HubSpot's pricing, not yours.\n✔️ It aligns incentives perfectly. HubSpot only wins when your customers are actually helped. That's how it should work.\n✔️ The ROI math gets simple. Every dollar you spend = a resolved ticket. That's it.\n\nThis covers the Customer Agent and Prospecting Agent.\n\nI've spent a lot of time helping clients evaluate AI tools, and cost unpredictability is consistently what slows adoption down. That friction just got a lot smaller.\n\nHubSpot is essentially saying: our AI is good enough that we'll only charge when it delivers.",
+      "post_type": "image",
+      "has_image": true,
+      "has_video": false,
+      "posted_date": ""
+    }
+  ],
+  "all_content_snippets": [
+    "HubSpot just made a pricing move I didn't expect.\n\nStarting April 14, Breeze AI agents switch to outcome-based pricing:\n   Old model: $1.00 per conversation\n   New model: $0.50 per resolved conversation\n\nYou only pay when the AI actually fixes the problem.\n\nThis is a big deal for a few reasons:\n\n✔️ "
+  ]
+}

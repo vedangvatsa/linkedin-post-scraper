@@ -1,0 +1,29 @@
+{
+  "author_name": "Paul Thompson",
+  "author_profile_url": "https://www.linkedin.com/in/pjthompso?miniProfileUrn=urn%3Ali%3Afsd_profile%3AACoAAADLm7gBbpCJy9cyGQd7Ehgx4t6QSBT2Xco",
+  "author_headline": "Senior Director, AI Health Tech | Driving Responsible Clinical Intelligence | Digital Transformation & Product Strategy Leader | Products That Count - Council Advisory",
+  "total_posts": 1,
+  "total_likes": 8,
+  "avg_likes": 8,
+  "max_likes": 8,
+  "posts_10k_plus": 0,
+  "posts_5k_plus": 0,
+  "post_types": {
+    "post": 1
+  },
+  "top_30_posts": [
+    {
+      "likes": 8,
+      "comments": 1,
+      "shares": 0,
+      "content": "I did an evaluation today of my experience using all three enterprise LLMs: Claude, ChatGPT, and Gemini. I wanted to compare the pros and cons of each, plus where they actually fit into my workflow.\n\nStarting with Claude.\n\nFor vibe coding, Claude is still the leader for me. It’s noticeably better than ChatGPT in Codex and Gemini with coding workflows.\n\nFor deep research, Gemini wins without question. Gemini Research is incredibly strong for synthesis, breadth, and digging through complex topics.\n\nFor general use and everything else, I still default to ChatGPT.\n\nChatGPT connected to Rovo in Confluence has been a game changer for product work. I can create PRDs directly in Confluence, generate and revise Jira tickets, and keep documentation coordinated across workflows. It’s saving me dozens of hours every week.\n\nThis afternoon I also spun up a test app to run 150 healthcare prompts through CKAI with no issues. End-to-end setup took about 30 minutes.\n\nThat’s my current view of the founda",
+      "post_type": "post",
+      "has_image": false,
+      "has_video": false,
+      "posted_date": "2026-05-27T00:54:35.099Z"
+    }
+  ],
+  "all_content_snippets": [
+    "I did an evaluation today of my experience using all three enterprise LLMs: Claude, ChatGPT, and Gemini. I wanted to compare the pros and cons of each, plus where they actually fit into my workflow.\n\nStarting with Claude.\n\nFor vibe coding, Claude is still the leader for me. It’s noticeably better th"
+  ]
+}

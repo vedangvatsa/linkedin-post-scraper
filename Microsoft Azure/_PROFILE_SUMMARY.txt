@@ -1,0 +1,26 @@
+============================================================
+AUTHOR: Microsoft Azure
+============================================================
+
+Profile URL:  https://www.linkedin.com/showcase/microsoft-azure/posts
+Profile ID:   showcase
+Headline:     
+Avatar:       https://media.licdn.com/dms/image/v2/D560BAQGtwKUNwBubxg/company-logo_400_400/company-logo_400_400/0/1688144190823/microsoft_azure_logo?e=1781740800&v=beta&t=GP-4ubOYatGFqojE6e3Ej9CR6WtrQOi2FByGh5odzOw
+
+Total Posts:  1
+Total Likes:  11,192
+Avg Likes:    11,192
+Max Likes:    11,192
+Posts 10k+:   1
+
+============================================================
+TOP 10 POSTS BY LIKES
+============================================================
+
+#1 | 11,192 likes | 282 comments | 980 shares
+URL: https://www.linkedin.com/posts/microsoft-azure_azureai-activity-7240060395514667008-iX0e?utm_source=combined_share_message&utm_medium=member_desktop&rcm=ACoAACrQoogBzcO6PdHYllCLqPsl2uMapGCOPVg
+Date: 
+Content: 🎉 Introducing o1-preview and o1-mini, our newest OpenAI Models on Azure.
+
+The o1 series enables complex coding, math reasoning, brainstorming, and comparative analysis capabilities. The models are ava...
+

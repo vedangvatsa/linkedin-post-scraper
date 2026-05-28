@@ -1,0 +1,29 @@
+============================================================
+AUTHOR: I am Learning Code
+============================================================
+
+Profile URL:  https://www.linkedin.com/company/iamlearningcode/posts
+Profile ID:   
+Headline:     81 followers
+Avatar:       https://media.licdn.com/dms/image/v2/D560BAQFtoyVnFkgW0Q/img-crop_100/B56Z0WBYjRGgAM-/0/1774190983004?e=1781740800&v=beta&t=KfnYIeoYE7tnXWouruDOeBBzrn0_UrC_cJ1M9vJmMjo
+
+Total Posts:  1
+Total Likes:  0
+Avg Likes:    0
+Max Likes:    0
+Posts 10k+:   0
+
+============================================================
+TOP 10 POSTS BY LIKES
+============================================================
+
+#1 | 0 likes | 0 comments | 0 shares
+URL: https://www.linkedin.com/posts/iamlearningcode_define-a-get-endpoint-to-fetch-detailed-statistics-activity-7465750912259571713-gpqe
+Date: 2026-05-28T13:08:44.427Z
+Content: Define a GET endpoint to fetch detailed statistics for a market
+Market ID parameter
+Database session dependency
+  Get detailed statistics for a market.
+  Initialize market service
+Fetch market statist...
+

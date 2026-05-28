@@ -1,0 +1,26 @@
+============================================================
+AUTHOR: Jessica Hawk
+============================================================
+
+Profile URL:  https://www.linkedin.com/in/hawk-jessica?miniProfileUrn=urn%3Ali%3Afs_miniProfile%3AACoAAABGFdABIy-YBFJhDJzCfakCfuGejn2mc0s
+Profile ID:   hawk-jessica
+Headline:     Corporate Vice President Microsoft Azure Product Marketing
+Avatar:       https://media.licdn.com/dms/image/v2/D5603AQHmB2xl4Us6NQ/profile-displayphoto-shrink_800_800/B56ZTTUhELGoAc-/0/1738712159014?e=1781740800&v=beta&t=0ah06yF_UDDFjnhVBbcOvTqB6UafqQ24mZJ_SEjDWkk
+
+Total Posts:  1
+Total Likes:  436
+Avg Likes:    436
+Max Likes:    436
+Posts 10k+:   0
+
+============================================================
+TOP 10 POSTS BY LIKES
+============================================================
+
+#1 | 436 likes | 32 comments | 47 shares
+URL: https://www.linkedin.com/posts/hawk-jessica_fabconeurope-microsoftfabric-azureaifoundry-activity-7373612860511490048-o0eo?utm_source=combined_share_message&utm_medium=member_desktop&rcm=ACoAAD-abgkB3M1Sk2scpCacZ4B3L_wXl7rRctY
+Date: 
+Content: When data syncs with context, velocity becomes your advantage.
+
+Today at #FabConEurope we’re announcing new Microsoft Fabric capabilities that turn a “unify once, activate everywhere” data strategy in...
+

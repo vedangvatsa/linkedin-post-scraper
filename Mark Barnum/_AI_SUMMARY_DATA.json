@@ -1,0 +1,29 @@
+{
+  "author_name": "Mark Barnum",
+  "author_profile_url": "https://www.linkedin.com/in/mark-barnum-386a874?miniProfileUrn=urn%3Ali%3Afsd_profile%3AACoAAADe8VYBYUo5N8or1P_5NgLZS8w5VSIFwJ8",
+  "author_headline": "Partner at Red Van Workshop, LLC Partner at Drive Commerce LLC",
+  "total_posts": 1,
+  "total_likes": 12,
+  "avg_likes": 12,
+  "max_likes": 12,
+  "posts_10k_plus": 0,
+  "posts_5k_plus": 0,
+  "post_types": {
+    "post": 1
+  },
+  "top_30_posts": [
+    {
+      "likes": 12,
+      "comments": 1,
+      "shares": 1,
+      "content": "I've been watching this one come together for a few months, glad it's finally out in the wild.\n\nWhat makes Storefront Next different from the usual \"now with AI\" announcements is that the foundation was actually built for agentic commerce, not retrofitted for it, which is super critical.\n\nDeploying ISVs in clicks instead of multi-quarter integration projects is the boring plumbing that decides whether any of the rest of this is usable at enterprise scale... I mean if we can see it in real life with Adyen, Stripe, Avalara, Contentstack, Bazaarvoice, Forter, Mirakl, ESW, Noibu, Zenkraft, all of it... Will be a game changer. \n\nConnections in Chicago next month will be loaded with stuff about this. Should be interesting.",
+      "post_type": "post",
+      "has_image": false,
+      "has_video": false,
+      "posted_date": "2026-05-26T19:36:11.529Z"
+    }
+  ],
+  "all_content_snippets": [
+    "I've been watching this one come together for a few months, glad it's finally out in the wild.\n\nWhat makes Storefront Next different from the usual \"now with AI\" announcements is that the foundation was actually built for agentic commerce, not retrofitted for it, which is super critical.\n\nDeploying "
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "author_name": "Ansley Yeo",
+  "author_profile_url": "https://www.linkedin.com/in/ansleyyeo?miniProfileUrn=urn%3Ali%3Afsd_profile%3AACoAAAIkNJ0BijQyXrCYQYQr9hsDOyEN0NIL80I",
+  "author_headline": "Principal Product Manager @ Microsoft Fabric | Program Management | Manager",
+  "total_posts": 1,
+  "total_likes": 1,
+  "avg_likes": 1,
+  "max_likes": 1,
+  "posts_10k_plus": 0,
+  "posts_5k_plus": 0,
+  "post_types": {
+    "post": 1
+  },
+  "top_30_posts": [
+    {
+      "likes": 1,
+      "comments": 0,
+      "shares": 0,
+      "content": "Telco - competitor just launched a new bundle. What should you do?\n\nA competitor publishes a disruptive offer. It is trending by midnight.\n\n\"Who is exposed? What do we offer them? Can we do it without blowing margin or triggering a compliance obligation?\"\n\nI have been building a demo that compresses this into the first 30 minutes of the morning.\n\nThe AI agent scores the competitive blast radius — who in your base overlaps with the competitor's target segment, by ARR and churn band. It models a defensive bundle (Δ take, Δ churn, Δ margin per segment). And it runs the policy check inline, flagging every regulatory obligation triggered by the proposed change before you walk into the exec room.\n\nAll from one connected ontology graph over subscriber, product, network, and compliance data in Microsoft Fabric Ontology\n\nThe constraint was never the data. It was the absence of a shared model that lets commercial, network, and compliance reason together in real time.\n\n#Telecom #MicrosoftFabric #",
+      "post_type": "post",
+      "has_image": false,
+      "has_video": false,
+      "posted_date": "2026-05-28T17:15:01.426Z"
+    }
+  ],
+  "all_content_snippets": [
+    "Telco - competitor just launched a new bundle. What should you do?\n\nA competitor publishes a disruptive offer. It is trending by midnight.\n\n\"Who is exposed? What do we offer them? Can we do it without blowing margin or triggering a compliance obligation?\"\n\nI have been building a demo that compresses"
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "author_name": "Teun Rutten",
+  "author_profile_url": "https://www.linkedin.com/in/teunrutten?miniProfileUrn=urn%3Ali%3Afs_miniProfile%3AACoAABNfpxABxTNiA0rvtEvIAssiqX-Hvh40Woo",
+  "author_headline": "Head of Development & Design | Bright Digital | HubSpot Community Champion",
+  "total_posts": 1,
+  "total_likes": 108,
+  "avg_likes": 108,
+  "max_likes": 108,
+  "posts_10k_plus": 0,
+  "posts_5k_plus": 0,
+  "post_types": {
+    "image": 1
+  },
+  "top_30_posts": [
+    {
+      "likes": 108,
+      "comments": 23,
+      "shares": 7,
+      "content": "👀 Something HubSpot does not get enough credit for is how well they support developers and builders.\n\nIt is not just about the platform itself, but about how easy it is to build on top of it.\n\n🧩 Take their Model Context Protocol (MCP). It allows AI tools like Cursor and Claude to interact directly with your HubSpot data, enabling new ways to build integrations and workflows with real HubSpot context. The developer MCP supports builders in their IDE, while the remote MCP enables tools like Claude to access and act on HubSpot data (shoutout to Sejal Parikh).\n\n🚀 On top of that, HubSpot provides very extensive and well-structured documentation, a complete Postman collection to explore and test APIs (many thanks to Hannah Seligson), and developer tooling that actually speeds up development instead of slowing it down. \n\nFor teams building integrations, apps, websites, portals, or custom CRM extensions, this really changes how fast you can go from idea to a working solution\n\nIt is a good exam",
+      "post_type": "image",
+      "has_image": true,
+      "has_video": false,
+      "posted_date": ""
+    }
+  ],
+  "all_content_snippets": [
+    "👀 Something HubSpot does not get enough credit for is how well they support developers and builders.\n\nIt is not just about the platform itself, but about how easy it is to build on top of it.\n\n🧩 Take their Model Context Protocol (MCP). It allows AI tools like Cursor and Claude to interact directly w"
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "author_name": "TIME",
+  "author_profile_url": "https://www.linkedin.com/company/time/posts",
+  "author_headline": "",
+  "total_posts": 1,
+  "total_likes": 228,
+  "avg_likes": 228,
+  "max_likes": 228,
+  "posts_10k_plus": 0,
+  "posts_5k_plus": 0,
+  "post_types": {
+    "article": 1
+  },
+  "top_30_posts": [
+    {
+      "likes": 228,
+      "comments": 22,
+      "shares": 17,
+      "content": "\"Musk’s second month at Twitter has been an extension of his master class in how not to make decisions,\" writes Arianna Huffington.",
+      "post_type": "article",
+      "has_image": false,
+      "has_video": false,
+      "posted_date": ""
+    }
+  ],
+  "all_content_snippets": [
+    "\"Musk’s second month at Twitter has been an extension of his master class in how not to make decisions,\" writes Arianna Huffington."
+  ]
+}

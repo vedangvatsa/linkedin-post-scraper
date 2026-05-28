@@ -1,0 +1,25 @@
+============================================================
+AUTHOR: Charles Rupp
+============================================================
+
+Profile URL:  https://www.linkedin.com/in/charles-rupp-14a32815?miniProfileUrn=urn%3Ali%3Afsd_profile%3AACoAAAMSzMoBuYq5cq2AxooIQmys3pr4XSglX9E
+Profile ID:   charles-rupp-14a32815
+Headline:     Dr. Charles Rupp | AI Accountability & Governance | Architect of the Ethical Functionality without Agency (EFA) Framework
+Avatar:       https://media.licdn.com/dms/image/v2/D4E03AQGPZKkTmAA-wg/profile-displayphoto-crop_800_800/B4EZvW3bU9KgAI-/0/1768836416379?e=1781740800&v=beta&t=lmoyr5cedNqCepIDMc0iMxlImTY3NG24cjKGcwH7AnU
+
+Total Posts:  1
+Total Likes:  2
+Avg Likes:    2
+Max Likes:    2
+Posts 10k+:   0
+
+============================================================
+TOP 10 POSTS BY LIKES
+============================================================
+
+#1 | 2 likes | 7 comments | 1 shares
+URL: https://www.linkedin.com/posts/charles-rupp-14a32815_we-are-rushing-to-build-the-ai-execution-activity-7465369884282257408-fx8r
+Date: 2026-05-27T11:54:40.278Z
+Content: We are rushing to build the AI "execution boundary," but we are building it wrong.
+The market is currently flooded with "magic box" solutions that try to collapse data provenance, cognitive adjudicati...
+

@@ -1,0 +1,29 @@
+{
+  "author_name": "Microsoft Events",
+  "author_profile_url": "https://www.linkedin.com/showcase/microsoft-events/posts",
+  "author_headline": "",
+  "total_posts": 1,
+  "total_likes": 1627,
+  "avg_likes": 1627,
+  "max_likes": 1627,
+  "posts_10k_plus": 0,
+  "posts_5k_plus": 0,
+  "post_types": {
+    "linkedinVideo": 1
+  },
+  "top_30_posts": [
+    {
+      "likes": 1627,
+      "comments": 112,
+      "shares": 162,
+      "content": "Microsoft Build has arrived in Seattle and we're just about ready to push to prod. ✅\n\nIt all kicks off tomorrow—get ready to experience innovation, connection, and the future of development. Tune in live for the opening keynote tomorrow, May 19th, at 9:05am PT: https://lnkd.in/eE7A-xpD",
+      "post_type": "linkedinVideo",
+      "has_image": false,
+      "has_video": false,
+      "posted_date": ""
+    }
+  ],
+  "all_content_snippets": [
+    "Microsoft Build has arrived in Seattle and we're just about ready to push to prod. ✅\n\nIt all kicks off tomorrow—get ready to experience innovation, connection, and the future of development. Tune in live for the opening keynote tomorrow, May 19th, at 9:05am PT: https://lnkd.in/eE7A-xpD"
+  ]
+}

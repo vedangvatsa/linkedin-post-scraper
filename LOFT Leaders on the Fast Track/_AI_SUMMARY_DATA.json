@@ -1,0 +1,29 @@
+{
+  "author_name": "LOFT: Leaders on the Fast Track",
+  "author_profile_url": "https://www.linkedin.com/company/loftleaders/posts",
+  "author_headline": "",
+  "total_posts": 1,
+  "total_likes": 39,
+  "avg_likes": 39,
+  "max_likes": 39,
+  "posts_10k_plus": 0,
+  "posts_5k_plus": 0,
+  "post_types": {
+    "linkedinVideo": 1
+  },
+  "top_30_posts": [
+    {
+      "likes": 39,
+      "comments": 3,
+      "shares": 12,
+      "content": "The cast of the West Wing has a message for you.\n\nYes, you read that right. They’ve got a message for you.",
+      "post_type": "linkedinVideo",
+      "has_image": false,
+      "has_video": false,
+      "posted_date": ""
+    }
+  ],
+  "all_content_snippets": [
+    "The cast of the West Wing has a message for you.\n\nYes, you read that right. They’ve got a message for you."
+  ]
+}

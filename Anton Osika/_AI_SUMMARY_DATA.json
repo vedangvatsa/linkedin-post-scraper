@@ -1,0 +1,29 @@
+{
+  "author_name": "Anton Osika",
+  "author_profile_url": "https://www.linkedin.com/in/antonosika?miniProfileUrn=urn%3Ali%3Afs_miniProfile%3AACoAAAoWmOoBsiorpMh8ike_-N4ZsS8-OSPy_0M",
+  "author_headline": "On a mission to empower anyone to create.",
+  "total_posts": 1,
+  "total_likes": 724,
+  "avg_likes": 724,
+  "max_likes": 724,
+  "posts_10k_plus": 0,
+  "posts_5k_plus": 0,
+  "post_types": {
+    "text": 1
+  },
+  "top_30_posts": [
+    {
+      "likes": 724,
+      "comments": 31,
+      "shares": 5,
+      "content": "Hubspot CTO has great taste",
+      "post_type": "text",
+      "has_image": false,
+      "has_video": false,
+      "posted_date": ""
+    }
+  ],
+  "all_content_snippets": [
+    "Hubspot CTO has great taste"
+  ]
+}

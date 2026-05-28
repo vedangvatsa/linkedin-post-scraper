@@ -1,0 +1,29 @@
+{
+  "author_name": "Chris Tveter",
+  "author_profile_url": "https://www.linkedin.com/in/christopher-tveter?miniProfileUrn=urn%3Ali%3Afs_miniProfile%3AACoAABy0tYsBvYwBIDG36kVOQBCMUx_gzP-DYpA",
+  "author_headline": "CEO at AIRops | AI-Powered Revenue Systems Built on HubSpot | AIRops Architect",
+  "total_posts": 1,
+  "total_likes": 70,
+  "avg_likes": 70,
+  "max_likes": 70,
+  "posts_10k_plus": 0,
+  "posts_5k_plus": 0,
+  "post_types": {
+    "text": 1
+  },
+  "top_30_posts": [
+    {
+      "likes": 70,
+      "comments": 20,
+      "shares": 1,
+      "content": "I want to give a genuine thank you to HubSpot’s own Dharmesh Shah for putting me and so many onto Agent.ai\n\nUsing Agent AI, I was able to design and deploy my own internal agents from scratch. No custom agent-building background. No data science team. No code rabbit holes. Just clear business intent and real workflows.\n\nIn less than a weekend, I built agents that:\n • Assist with pipeline hygiene and data consistency\n • Support internal RevOps decisioning\n • Reduce manual admin work that normally eats hours every week\n\nThis is the part that matters most. The barrier to entry is finally dropping.\n\nThis is how AI should show up in RevOps. Practical. Embedded. Safe. And immediately valuable.\n\nIf you are in RevOps, Sales Ops, Marketing Ops, CS Ops or especially in the new recently named Ai Ops (still don't think I like this) and you have not explored this yet, now is the time.\n\nAgent.ai was developed by Mr. Shah, Co-Founder and CTO of HubSpot, as an accessible platform to build and deploy A",
+      "post_type": "text",
+      "has_image": false,
+      "has_video": false,
+      "posted_date": ""
+    }
+  ],
+  "all_content_snippets": [
+    "I want to give a genuine thank you to HubSpot’s own Dharmesh Shah for putting me and so many onto Agent.ai\n\nUsing Agent AI, I was able to design and deploy my own internal agents from scratch. No custom agent-building background. No data science team. No code rabbit holes. Just clear business intent"
+  ]
+}

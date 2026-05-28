@@ -1,0 +1,41 @@
+{
+  "author_name": "Mentorcam",
+  "author_profile_url": "https://www.linkedin.com/company/mentorcam/posts",
+  "author_headline": "",
+  "total_posts": 2,
+  "total_likes": 14,
+  "avg_likes": 7,
+  "max_likes": 8,
+  "posts_10k_plus": 0,
+  "posts_5k_plus": 0,
+  "post_types": {
+    "linkedinVideo": 1,
+    "image": 1
+  },
+  "top_30_posts": [
+    {
+      "likes": 8,
+      "comments": 0,
+      "shares": 2,
+      "content": "Meet Dave Kerpen! Dave is a serial entrepreneur, New York Times best-selling author, and global keynote speaker. His range of business expertise has made him a top writer in LinkedIn’s Influencer Program, one of the most-read contributors for Inc. Magazine, and a frequently featured guest on major news networks. \n\nGet 1:1 advice from Dave: https://bit.ly/44BSP5N",
+      "post_type": "linkedinVideo",
+      "has_image": false,
+      "has_video": false,
+      "posted_date": ""
+    },
+    {
+      "likes": 6,
+      "comments": 0,
+      "shares": 1,
+      "content": "Unlock Your Full Potential with World-Class Mentors.\n\nBook 1:1 calls with founders and leaders of the world's top startups and brands.\n\nAre you a founder preparing for your next raise? Struggling to scale sales? Navigating new markets or trying to assemble the right team?\n\nMentorcam’s mentor are all highly successful experts that have been in your shoes and successfully overcome these challenges as real world founders and operators. They are ready to share their experiences, insights, and strategies to help you navigate your entrepreneurial journey.\n\nWhether you need guidance on naviagting investor conversations, crafting an outbound lead gen campaign that actually works, or developing a go-to-market strategy that really does move the needle for your business, our mentors will help you carve out a path to success.\n\nFind your perfect mentor and book a call today: https://bit.ly/3R5kJUt",
+      "post_type": "image",
+      "has_image": true,
+      "has_video": false,
+      "posted_date": ""
+    }
+  ],
+  "all_content_snippets": [
+    "Meet Dave Kerpen! Dave is a serial entrepreneur, New York Times best-selling author, and global keynote speaker. His range of business expertise has made him a top writer in LinkedIn’s Influencer Program, one of the most-read contributors for Inc. Magazine, and a frequently featured guest on major n",
+    "Unlock Your Full Potential with World-Class Mentors.\n\nBook 1:1 calls with founders and leaders of the world's top startups and brands.\n\nAre you a founder preparing for your next raise? Struggling to scale sales? Navigating new markets or trying to assemble the right team?\n\nMentorcam’s mentor are all"
+  ]
+}

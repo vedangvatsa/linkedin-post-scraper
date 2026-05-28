@@ -1,0 +1,28 @@
+============================================================
+AUTHOR: Fuad Abdullah
+============================================================
+
+Profile URL:  https://www.linkedin.com/in/corei17?miniProfileUrn=urn%3Ali%3Afsd_profile%3AACoAAC28MYcB8pIQdXg7I623ta9gyBab2z28yKg
+Profile ID:   corei17
+Headline:     MTS@re:frame
+Avatar:       https://media.licdn.com/dms/image/v2/D5603AQH-mR5I50GFEQ/profile-displayphoto-shrink_800_800/B56ZZ7jK8HGQAc-/0/1745829540008?e=1781740800&v=beta&t=p1PraK_OJ0B5CGhRafuq_Sy51G9HZcp8mrASDdULZVM
+
+Total Posts:  1
+Total Likes:  9
+Avg Likes:    9
+Max Likes:    9
+Posts 10k+:   0
+
+============================================================
+TOP 10 POSTS BY LIKES
+============================================================
+
+#1 | 9 likes | 0 comments | 0 shares
+URL: https://www.linkedin.com/posts/corei17_survey-on-ai-long-term-memory-activity-7465463364857769985-jLX2
+Date: 2026-05-27T18:06:07.784Z
+Content: Brilliant work by Shawn Shen and team.
+
+they started Memories.ai to build fundamental visual memory layer for AI.
+
+if you are working on something similar this paper is a must read....
+

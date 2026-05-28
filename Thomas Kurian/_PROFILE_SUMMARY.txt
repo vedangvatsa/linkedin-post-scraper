@@ -1,0 +1,26 @@
+============================================================
+AUTHOR: Thomas Kurian
+============================================================
+
+Profile URL:  https://www.linkedin.com/in/thomas-kurian-469b6219?miniProfileUrn=urn%3Ali%3Afs_miniProfile%3AACoAAAPoihEBiBmmg87UQXgpurPIs_mwnZYnMEI
+Profile ID:   thomas-kurian-469b6219
+Headline:     CEO at Google Cloud
+Avatar:       https://media.licdn.com/dms/image/v2/C5603AQFVUnMUpouSPw/profile-displayphoto-shrink_800_800/profile-displayphoto-shrink_800_800/0/1623968467177?e=1781740800&v=beta&t=dm8TBXpUMkAis_8OrUsRvXRisv-ayKCk3_oPUHRkx8Y
+
+Total Posts:  1
+Total Likes:  7,124
+Avg Likes:    7,124
+Max Likes:    7,124
+Posts 10k+:   0
+
+============================================================
+TOP 10 POSTS BY LIKES
+============================================================
+
+#1 | 7,124 likes | 218 comments | 855 shares
+URL: https://www.linkedin.com/posts/thomas-kurian-469b6219_today-we-announced-gemini-enterprise-the-ugcPost-7382068915423600640-4TOu?utm_source=combined_share_message&utm_medium=member_desktop&rcm=ACoAAGNzm0UBT1WgsebsmHWFiJIWhwbjDLIc8HM
+Date: 
+Content: Today, we announced Gemini Enterprise - the new front door for AI in the workplace. 
+
+Gemini Enterprise brings the best of Google AI to every employee through an intuitive chat interface that unifies ...
+

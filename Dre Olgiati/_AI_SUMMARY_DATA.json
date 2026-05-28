@@ -1,0 +1,29 @@
+{
+  "author_name": "Dre Olgiati",
+  "author_profile_url": "https://www.linkedin.com/in/andreaolgiati?miniProfileUrn=urn%3Ali%3Afs_miniProfile%3AACoAAACIMykBKOmRw2sRUku7tRv-3og15NsLI9A",
+  "author_headline": "Engineering @Meta - former DE at LinkedIn, SPE at AWS",
+  "total_posts": 1,
+  "total_likes": 239,
+  "avg_likes": 239,
+  "max_likes": 239,
+  "posts_10k_plus": 0,
+  "posts_5k_plus": 0,
+  "post_types": {
+    "article": 1
+  },
+  "top_30_posts": [
+    {
+      "likes": 239,
+      "comments": 9,
+      "shares": 16,
+      "content": "Our 360Brew paper is out - a Foundational Model for Recommendations and Ranking. Shoutout to the amazing people that made this happen: Hamed Firooz, Souvik Ghosh and the rest of the team. It truly took a village.\n\nReach out to me if you want to work on cool technology like this!",
+      "post_type": "article",
+      "has_image": false,
+      "has_video": false,
+      "posted_date": ""
+    }
+  ],
+  "all_content_snippets": [
+    "Our 360Brew paper is out - a Foundational Model for Recommendations and Ranking. Shoutout to the amazing people that made this happen: Hamed Firooz, Souvik Ghosh and the rest of the team. It truly took a village.\n\nReach out to me if you want to work on cool technology like this!"
+  ]
+}

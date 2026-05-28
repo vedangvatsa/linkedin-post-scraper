@@ -1,0 +1,41 @@
+{
+  "author_name": "GitHub",
+  "author_profile_url": "https://www.linkedin.com/company/github/posts",
+  "author_headline": "",
+  "total_posts": 2,
+  "total_likes": 2598,
+  "avg_likes": 1299,
+  "max_likes": 1446,
+  "posts_10k_plus": 0,
+  "posts_5k_plus": 0,
+  "post_types": {
+    "image": 1,
+    "linkedinVideo": 1
+  },
+  "top_30_posts": [
+    {
+      "likes": 1446,
+      "comments": 45,
+      "shares": 192,
+      "content": "Welcome to your Agent HQ 📍Orchestrate any agent, any time, anywhere.\n\nCoding agents from Claude, OpenAI, Cognition, Google, xAI and more will become available in GitHub as part of your paid Copilot subscription. https://lnkd.in/g3q7sM7M",
+      "post_type": "image",
+      "has_image": true,
+      "has_video": false,
+      "posted_date": ""
+    },
+    {
+      "likes": 1152,
+      "comments": 58,
+      "shares": 138,
+      "content": "Need to step away or just want to continue working on a different device? You can now remote control GitHub Copilot CLI sessions from any device.\n\nJust run /remote to continue with a single click.\n\nTry it out and let us know what you think. https://lnkd.in/gCJqMjcq",
+      "post_type": "linkedinVideo",
+      "has_image": false,
+      "has_video": false,
+      "posted_date": ""
+    }
+  ],
+  "all_content_snippets": [
+    "Welcome to your Agent HQ 📍Orchestrate any agent, any time, anywhere.\n\nCoding agents from Claude, OpenAI, Cognition, Google, xAI and more will become available in GitHub as part of your paid Copilot subscription. https://lnkd.in/g3q7sM7M",
+    "Need to step away or just want to continue working on a different device? You can now remote control GitHub Copilot CLI sessions from any device.\n\nJust run /remote to continue with a single click.\n\nTry it out and let us know what you think. https://lnkd.in/gCJqMjcq"
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "author_name": "Harvard Business Review",
+  "author_profile_url": "https://www.linkedin.com/company/harvard-business-review/posts",
+  "author_headline": "",
+  "total_posts": 2,
+  "total_likes": 1034,
+  "avg_likes": 517,
+  "max_likes": 969,
+  "posts_10k_plus": 0,
+  "posts_5k_plus": 0,
+  "post_types": {
+    "article": 1,
+    "image": 1
+  },
+  "top_30_posts": [
+    {
+      "likes": 969,
+      "comments": 37,
+      "shares": 201,
+      "content": "Leaders should focus on three big shifts that will set their businesses up for new levels of success in the age of AI:",
+      "post_type": "article",
+      "has_image": false,
+      "has_video": false,
+      "posted_date": ""
+    },
+    {
+      "likes": 65,
+      "comments": 3,
+      "shares": 3,
+      "content": "Have you reserved your ticket to HBR’s Future of Business 2024 virtual conference yet? This is your chance to be at the forefront of new thinking on AI and other top-of-mind issues. Join us Wednesday, October 16. Register today. \nhttps://s.hbr.org/3A24dOy",
+      "post_type": "image",
+      "has_image": true,
+      "has_video": false,
+      "posted_date": ""
+    }
+  ],
+  "all_content_snippets": [
+    "Leaders should focus on three big shifts that will set their businesses up for new levels of success in the age of AI:",
+    "Have you reserved your ticket to HBR’s Future of Business 2024 virtual conference yet? This is your chance to be at the forefront of new thinking on AI and other top-of-mind issues. Join us Wednesday, October 16. Register today. \nhttps://s.hbr.org/3A24dOy"
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "author_name": "Sam Corrao Clanon",
+  "author_profile_url": "https://www.linkedin.com/in/samclanon?miniProfileUrn=urn%3Ali%3Afs_miniProfile%3AACoAAB60_EQB0G3wiXrbRRA6XzMMUpJkjMhEV7s",
+  "author_headline": "Leading Creator Product @ LinkedIn / Making Movies",
+  "total_posts": 1,
+  "total_likes": 456,
+  "avg_likes": 456,
+  "max_likes": 456,
+  "posts_10k_plus": 0,
+  "posts_5k_plus": 0,
+  "post_types": {
+    "image": 1
+  },
+  "top_30_posts": [
+    {
+      "likes": 456,
+      "comments": 109,
+      "shares": 40,
+      "content": "We’ve been cooking up some new metrics this summer, and today two fresh ones are officially rolling out: Saves and Sends on LinkedIn.\n\nSaves show you how many people got so much out of your post that they bookmarked it to revisit. Sends capture how many times your post got shared in a message on our platform, a clear sign that your content is resonating with your audience and beyond.\n\nThese new analytics build on what we’ve previously announced over the past few months, including profile viewers and followers gained from a post, Premium custom button interactions, and our Member Post Analytics API. \nWe’re still building, still listening, and still leveling up the creator experience. This is just the beginning. Let me know what you think! What else would make your LinkedIn life easier, better, or just more fun?",
+      "post_type": "image",
+      "has_image": true,
+      "has_video": false,
+      "posted_date": ""
+    }
+  ],
+  "all_content_snippets": [
+    "We’ve been cooking up some new metrics this summer, and today two fresh ones are officially rolling out: Saves and Sends on LinkedIn.\n\nSaves show you how many people got so much out of your post that they bookmarked it to revisit. Sends capture how many times your post got shared in a message on our"
+  ]
+}

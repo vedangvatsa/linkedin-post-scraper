@@ -1,0 +1,26 @@
+============================================================
+AUTHOR: Taranjeet Singh
+============================================================
+
+Profile URL:  https://www.linkedin.com/in/taranjeet7114?miniProfileUrn=urn%3Ali%3Afs_miniProfile%3AACoAAAw4hdMBi95QLeBHFLqIK80UVh1OC5LCDIU
+Profile ID:   taranjeet7114
+Headline:     Mem0 CEO | Memory for AI Agents
+Avatar:       https://media.licdn.com/dms/image/v2/D5603AQFx-v22mN3sdw/profile-displayphoto-shrink_800_800/profile-displayphoto-shrink_800_800/0/1716430396100?e=1781740800&v=beta&t=YJEG9JImJZi0EHpzaXKise2qhgpGBAjNbtlekOqpD2Q
+
+Total Posts:  1
+Total Likes:  485
+Avg Likes:    485
+Max Likes:    485
+Posts 10k+:   0
+
+============================================================
+TOP 10 POSTS BY LIKES
+============================================================
+
+#1 | 485 likes | 66 comments | 8 shares
+URL: https://www.linkedin.com/posts/activity-7366510188503187456-Bi_d?utm_source=combined_share_message&utm_medium=member_desktop&rcm=ACoAAE0B4ksBsfe1athTetp5PvIHfXIajcjPH_c
+Date: 
+Content: Bigger context windows are making the memory problem worse, not better.
+
+When GPT-4 launched with 8K context, developers had to be selective about what they included. That forced good memory design (i...
+

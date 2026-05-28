@@ -1,0 +1,29 @@
+{
+  "author_name": "Saharsh Agrawal",
+  "author_profile_url": "https://www.linkedin.com/in/saharshagrawal?miniProfileUrn=urn%3Ali%3Afs_miniProfile%3AACoAABKGIzcB42HESApP4bWuLJNrG-Ah4HjIczk",
+  "author_headline": "AI for Marketing Operations | CEO at Surface Labs",
+  "total_posts": 1,
+  "total_likes": 1183,
+  "avg_likes": 1183,
+  "max_likes": 1183,
+  "posts_10k_plus": 0,
+  "posts_5k_plus": 0,
+  "post_types": {
+    "image": 1
+  },
+  "top_30_posts": [
+    {
+      "likes": 1183,
+      "comments": 236,
+      "shares": 78,
+      "content": "vibe-coding your CRM is the most tempting bad idea in B2B right now. \n\nwe fell for it. \n\nhere's what failed after 2 weeks: 👇 \n\na couple weeks ago, Claude built us a custom CRM in a weekend. contact records, pipeline stages, deal tracking — it worked and we felt smart. until we didn't. \n\n3 things we didn't think about: \n\n1/ nobody owns the maintenance. every time something breaks — a routing rule, a sequence trigger, a field mapping — it falls on an engineer. your marketing and sales team can't fix it. it just sits broken until someone with context has time. \n\n2/ it kills your GTM hiring velocity. sales reps and marketers already know HubSpot or Salesforce. onboarding them onto a custom tool nobody's heard of adds friction you really don't need when you're trying to move fast. \n\n3/ your other GTM tools won't play nicely with it. Apollo, Clay, LinkedIn, your email tools — they all have native HubSpot and Salesforce integrations. connecting them to a vibe-coded CRM means more custom work,",
+      "post_type": "image",
+      "has_image": true,
+      "has_video": false,
+      "posted_date": ""
+    }
+  ],
+  "all_content_snippets": [
+    "vibe-coding your CRM is the most tempting bad idea in B2B right now. \n\nwe fell for it. \n\nhere's what failed after 2 weeks: 👇 \n\na couple weeks ago, Claude built us a custom CRM in a weekend. contact records, pipeline stages, deal tracking — it worked and we felt smart. until we didn't. \n\n3 things we "
+  ]
+}

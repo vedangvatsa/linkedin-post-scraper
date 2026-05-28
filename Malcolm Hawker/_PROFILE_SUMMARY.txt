@@ -1,0 +1,26 @@
+============================================================
+AUTHOR: Malcolm Hawker
+============================================================
+
+Profile URL:  https://www.linkedin.com/in/malhawker?miniProfileUrn=urn%3Ali%3Afsd_profile%3AACoAAAAHvbsBd8dnXkhnNQInBoactt24Y1DAXKc
+Profile ID:   malhawker
+Headline:     CDO | Author | Keynote Speaker | Podcast Host
+Avatar:       https://media.licdn.com/dms/image/v2/C4D03AQFKPsSbQhyAEw/profile-displayphoto-shrink_800_800/profile-displayphoto-shrink_800_800/0/1619193164553?e=1781740800&v=beta&t=VWdA_hz7U7Bp1I9aSuxaXHB1Es_5JFCxcZcpN07RrEw
+
+Total Posts:  1
+Total Likes:  67
+Avg Likes:    67
+Max Likes:    67
+Posts 10k+:   0
+
+============================================================
+TOP 10 POSTS BY LIKES
+============================================================
+
+#1 | 67 likes | 21 comments | 3 shares
+URL: https://www.linkedin.com/posts/malhawker_faq-on-metadata-semantics-taxonomy-ontology-activity-7465058929941602306-miRU
+Date: 2026-05-26T15:19:02.986Z
+Content: What exactly is a context layer, and how is it different from a semantic layer?  
+
+My friend Sanjeev Mohan recently wrote an excellent blog in this topic that I consider a 'must read' for any data pro...
+

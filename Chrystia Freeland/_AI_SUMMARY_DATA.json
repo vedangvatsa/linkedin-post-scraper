@@ -1,0 +1,40 @@
+{
+  "author_name": "Chrystia Freeland",
+  "author_profile_url": "https://www.linkedin.com/in/chrystiafreeland?miniProfileUrn=urn%3Ali%3Afs_miniProfile%3AACoAADUXYVwBGFyOlgiv6O5qRxYNbnV4vqfJ5gs",
+  "author_headline": "Former Deputy Prime Minister of Canada. Proud Canadian, mother and wife. | Ancienne vice-première ministre du Canada. Fière Canadienne, mère et épouse.",
+  "total_posts": 2,
+  "total_likes": 362,
+  "avg_likes": 181,
+  "max_likes": 247,
+  "posts_10k_plus": 0,
+  "posts_5k_plus": 0,
+  "post_types": {
+    "linkedinVideo": 2
+  },
+  "top_30_posts": [
+    {
+      "likes": 247,
+      "comments": 96,
+      "shares": 12,
+      "content": "The 2024 Fall Economic Statement will be tabled on December 16, 2024.",
+      "post_type": "linkedinVideo",
+      "has_image": false,
+      "has_video": false,
+      "posted_date": ""
+    },
+    {
+      "likes": 115,
+      "comments": 15,
+      "shares": 8,
+      "content": "L’Énoncé économique de l’automne sera déposé le 16 décembre 2024.",
+      "post_type": "linkedinVideo",
+      "has_image": false,
+      "has_video": false,
+      "posted_date": ""
+    }
+  ],
+  "all_content_snippets": [
+    "The 2024 Fall Economic Statement will be tabled on December 16, 2024.",
+    "L’Énoncé économique de l’automne sera déposé le 16 décembre 2024."
+  ]
+}

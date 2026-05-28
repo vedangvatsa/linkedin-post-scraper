@@ -1,0 +1,29 @@
+{
+  "author_name": "James Byrne",
+  "author_profile_url": "https://www.linkedin.com/in/james-w-byrne?miniProfileUrn=urn%3Ali%3Afs_miniProfile%3AACoAAA3u9QgB3aJxSDrSC6WjdK_WtGk43PL0PsQ",
+  "author_headline": "Co-Founder of RevOdyssey | HubSpot | Aircall | Supered",
+  "total_posts": 1,
+  "total_likes": 245,
+  "avg_likes": 245,
+  "max_likes": 245,
+  "posts_10k_plus": 0,
+  "posts_5k_plus": 0,
+  "post_types": {
+    "image": 1
+  },
+  "top_30_posts": [
+    {
+      "likes": 245,
+      "comments": 23,
+      "shares": 21,
+      "content": "A Zendesk chatbot responds, but the HubSpot customer agent acts! \n\nHubSpot’s Customer Agent is the biggest shift in frontline support we’ve seen in years. As a HubSpot partner focused on service and operations, we’re seeing the results first-hand.\n\nWhat makes it different?\n- It doesn’t just surface articles – it performs real actions via API\n- It works across chat, email, WhatsApp, and Facebook\n- It handles tasks like order lookups, password resets, billing requestsand , and internal handoffs.\nOh and... it never takes a break\n\nWe rolled this out with one of our clients and removed 90% of their Level 1 support load.\n\nNow HubSpot are taking it beyond support.\n\nSoon, the Customer Agent will be available across the business, ready to take action wherever it’s needed.\nIn ticketing, it’s already clearing the queue when thousands of customers flood in after a cancellation.\n It reinstates payment plans, checks order history, and handles routine tasks that would normally overwhelm a team.\n\nThis",
+      "post_type": "image",
+      "has_image": true,
+      "has_video": false,
+      "posted_date": ""
+    }
+  ],
+  "all_content_snippets": [
+    "A Zendesk chatbot responds, but the HubSpot customer agent acts! \n\nHubSpot’s Customer Agent is the biggest shift in frontline support we’ve seen in years. As a HubSpot partner focused on service and operations, we’re seeing the results first-hand.\n\nWhat makes it different?\n- It doesn’t just surface "
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "author_name": "Charles Lamanna",
+  "author_profile_url": "https://www.linkedin.com/in/charleslamanna?miniProfileUrn=urn%3Ali%3Afs_miniProfile%3AACoAAAHlijIBydUn0kdExcSMOY25MBj0wIhxegU",
+  "author_headline": "EVP, Copilot, Agents and Platform at Microsoft",
+  "total_posts": 2,
+  "total_likes": 7483,
+  "avg_likes": 3741,
+  "max_likes": 4355,
+  "posts_10k_plus": 0,
+  "posts_5k_plus": 0,
+  "post_types": {
+    "linkedinVideo": 2
+  },
+  "top_30_posts": [
+    {
+      "likes": 4355,
+      "comments": 180,
+      "shares": 771,
+      "content": "It’s been great to see the excitement around today’s Copilot Cowork announcement.\n \nOver the past few weeks, I have been using Cowork in my own work, and it has genuinely changed how I approach work. As with many things, this is best seen in action.\n\nHere is a quick demo from my own day to day with Cowork...",
+      "post_type": "linkedinVideo",
+      "has_image": false,
+      "has_video": false,
+      "posted_date": ""
+    },
+    {
+      "likes": 3128,
+      "comments": 151,
+      "shares": 494,
+      "content": "Last month, we brought Copilot Cowork to the Frontier program, and it’s been great to see what people are building. From automating inbox workflows to generating highly visual web pages, the creativity across the prompts and demos you’ve all shared has been impressive. \n \nSince then, the team has been moving fast to make Cowork more capable to help you accomplish more with Copilot. \n \nToday, we’re sharing three updates:\n- Mobile (iOS + Android): delegate work wherever you are and come back to finished results\n- Skills: capture how work gets done so it can be reused and scaled across your team\n- Plugins + integrations: bring your data, tools, and systems into Cowork – including Dynamics 365\n \nI’ve been spending time experimenting with these capabilities and wanted to share more of my favorite use cases in action - here’s a quick demo. Would love to hear what you’ve been building with Cowork!",
+      "post_type": "linkedinVideo",
+      "has_image": false,
+      "has_video": false,
+      "posted_date": ""
+    }
+  ],
+  "all_content_snippets": [
+    "It’s been great to see the excitement around today’s Copilot Cowork announcement.\n \nOver the past few weeks, I have been using Cowork in my own work, and it has genuinely changed how I approach work. As with many things, this is best seen in action.\n\nHere is a quick demo from my own day to day with ",
+    "Last month, we brought Copilot Cowork to the Frontier program, and it’s been great to see what people are building. From automating inbox workflows to generating highly visual web pages, the creativity across the prompts and demos you’ve all shared has been impressive. \n \nSince then, the team has be"
+  ]
+}

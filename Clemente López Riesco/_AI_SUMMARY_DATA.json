@@ -1,0 +1,29 @@
+{
+  "author_name": "Clemente López Riesco",
+  "author_profile_url": "https://www.linkedin.com/in/clementelopezr?miniProfileUrn=urn%3Ali%3Afs_miniProfile%3AACoAACPII9sByUwQM4UH2NPgdpbo8z5KeFxRvGk",
+  "author_headline": "Operations & Business Strategy Leader | Ex-Founder | Building AI-Driven Ventures & Scaling Tech Operations",
+  "total_posts": 1,
+  "total_likes": 46,
+  "avg_likes": 46,
+  "max_likes": 46,
+  "posts_10k_plus": 0,
+  "posts_5k_plus": 0,
+  "post_types": {
+    "image": 1
+  },
+  "top_30_posts": [
+    {
+      "likes": 46,
+      "comments": 27,
+      "shares": 1,
+      "content": "\"SaaS is dead.\"\n\nI’ve been reading this clickbait for days. It’s loud, it’s aggressive, and honestly? It’s mostly smoke.\n\nI couldn’t disagree more. SaaS is not dying... it’s evolving.\n\nI’ve spent the last few weeks testing everything: Antigravity, Claude, OpenClaw, Cursor. I’ve seen the \"how to kill [Process X] in your company\" tutorials. They are cool. Some are even impressive.\n\nBut here’s the reality check: No serious company is moving their core operations to \"vibe coding\" right now.\n\nWhy? Because the \"Source of Truth\" still matters.\n\n1. Security & Database Integrity: No enterprise will let a non-deterministic AI edit their production databases without perfect quality control. The security risks in vibe coding are real (just look at the latest reports on vulnerabilities).\n\n2. Determinism: If you ask an AI agent \"How many calls did my SDR make yesterday?\", are you going to bet your quarterly report on its answer? Or are you going to open HubSpot and look at the actual data?\n\nWe are f",
+      "post_type": "image",
+      "has_image": true,
+      "has_video": false,
+      "posted_date": ""
+    }
+  ],
+  "all_content_snippets": [
+    "\"SaaS is dead.\"\n\nI’ve been reading this clickbait for days. It’s loud, it’s aggressive, and honestly? It’s mostly smoke.\n\nI couldn’t disagree more. SaaS is not dying... it’s evolving.\n\nI’ve spent the last few weeks testing everything: Antigravity, Claude, OpenClaw, Cursor. I’ve seen the \"how to kill"
+  ]
+}

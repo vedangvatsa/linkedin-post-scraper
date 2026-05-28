@@ -1,0 +1,29 @@
+{
+  "author_name": "Nseabasi Udondian",
+  "author_profile_url": "https://www.linkedin.com/in/nse-udondian?miniProfileUrn=urn%3Ali%3Afsd_profile%3AACoAACwkS14B2vmCAmfRQKHpUhXTxZ_gzW1QjVc",
+  "author_headline": "Software Development Engineer (SDE) Amazon | Building AI/ML Systems | Computer Vision",
+  "total_posts": 1,
+  "total_likes": 2,
+  "avg_likes": 2,
+  "max_likes": 2,
+  "posts_10k_plus": 0,
+  "posts_5k_plus": 0,
+  "post_types": {
+    "post": 1
+  },
+  "top_30_posts": [
+    {
+      "likes": 2,
+      "comments": 0,
+      "shares": 0,
+      "content": "Millions of people watched Moltbook believing they were seeing autonomous AI agents interact freely online but beneath the viral screenshots and “singularity” conversations was something far more important: a massive trust and authentication problem.\n\nThis article explores how exposed API keys, weak agent verification, prompt injection risks, and human impersonation revealed a deeper issue the AI industry still hasn’t fully solved:\nHow do we verify that an AI agent is actually an AI agent?\n\nAs AI systems move into finance, healthcare, enterprise automation, and critical infrastructure, authentication, sandboxing, identity verification, and accountability can no longer be treated as afterthoughts.\n\nThe Moltbook story wasn’t just about hype. It was an early warning about the infrastructure required for trustworthy AI agent ecosystems.\n\nRead more below. 👇",
+      "post_type": "post",
+      "has_image": false,
+      "has_video": false,
+      "posted_date": "2026-05-28T17:00:05.350Z"
+    }
+  ],
+  "all_content_snippets": [
+    "Millions of people watched Moltbook believing they were seeing autonomous AI agents interact freely online but beneath the viral screenshots and “singularity” conversations was something far more important: a massive trust and authentication problem.\n\nThis article explores how exposed API keys, weak"
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "author_name": "Emily Long",
+  "author_profile_url": "https://www.linkedin.com/in/emily-long-7a194b4?miniProfileUrn=urn%3Ali%3Afsd_profile%3AACoAAADZ_qkBIR7Rx1qne2RTTrgf3bkUb3iJCi4",
+  "author_headline": "Founder & CEO at Edera",
+  "total_posts": 1,
+  "total_likes": 33,
+  "avg_likes": 33,
+  "max_likes": 33,
+  "posts_10k_plus": 0,
+  "posts_5k_plus": 0,
+  "post_types": {
+    "post": 1
+  },
+  "top_30_posts": [
+    {
+      "likes": 33,
+      "comments": 2,
+      "shares": 6,
+      "content": "Anthropic just published their engineering breakdown of how they're thinking about agent containment. And it is a must read.\n\n\nThey also validated how important visibility is with strong isolation - and we agree.\n\nThe post covers a few different areas they have tried / observed. The first is the fallibility of the human-in-the-loop approach. Their own telemetry showed users approved roughly 93% of permission prompts, with less and less attention paid over time. More pop ups, less care to limit what it does. Yolo mode commenced.\n\nThey also talked about containment at the environment layer. Sandboxes. Virtual machines. Hard boundaries on what an agent can reach. And they're pretty explicit about why VMs are the strongest boundary - a VM has its own kernel, its own filesystem, its own process table. An agent running inside one has no awareness of the host and no path to it. There's no outer process holding an escape hatch, no approval dialog that can be bypassed. The boundary is structura",
+      "post_type": "post",
+      "has_image": false,
+      "has_video": false,
+      "posted_date": "2026-05-27T17:31:26.400Z"
+    }
+  ],
+  "all_content_snippets": [
+    "Anthropic just published their engineering breakdown of how they're thinking about agent containment. And it is a must read.\n\n\nThey also validated how important visibility is with strong isolation - and we agree.\n\nThe post covers a few different areas they have tried / observed. The first is the fal"
+  ]
+}

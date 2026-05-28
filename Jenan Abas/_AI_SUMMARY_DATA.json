@@ -1,0 +1,29 @@
+{
+  "author_name": "Jenan Abas",
+  "author_profile_url": "https://www.linkedin.com/in/jenanabas1?miniProfileUrn=urn%3Ali%3Afsd_profile%3AACoAACj1V94BOegzj12lKNpVJ01FDA0epz3py8U",
+  "author_headline": "Machine Learning & LLM Expert | Connected Devices & IoT",
+  "total_posts": 1,
+  "total_likes": 26,
+  "avg_likes": 26,
+  "max_likes": 26,
+  "posts_10k_plus": 0,
+  "posts_5k_plus": 0,
+  "post_types": {
+    "post": 1
+  },
+  "top_30_posts": [
+    {
+      "likes": 26,
+      "comments": 2,
+      "shares": 0,
+      "content": "One of the more fascinating (and slightly unsettling) things I’ve been reading about recently:\n\nYou may not need a phone, wearable, or camera to be identified anymore.\nThe Wi-Fi signal already in the room could be enough.\n\nResearchers have demonstrated that standard Wi-Fi signals can be used to identify and track individuals by analyzing how radio waves bounce and distort around the human body. Your movement, posture, gait, and even breathing patterns create a unique RF “signature” that AI models can learn and recognize.\n\nWhat’s interesting is that this isn’t really about Wi-Fi itself, it’s about how advanced AI has become at detecting patterns humans would never notice.\n\nA camera uses light to see.\nThese systems use radio reflections.\n\nThe implications are massive:\n\n* Smart homes & healthcare monitoring\n* Fall detection for elderly care\n* Occupancy analytics\n* Security & authentication\n* And obviously privacy concerns\n\nWorth noting: a lot of the viral posts online exaggerate the “perf",
+      "post_type": "post",
+      "has_image": false,
+      "has_video": false,
+      "posted_date": "2026-05-27T17:03:21.537Z"
+    }
+  ],
+  "all_content_snippets": [
+    "One of the more fascinating (and slightly unsettling) things I’ve been reading about recently:\n\nYou may not need a phone, wearable, or camera to be identified anymore.\nThe Wi-Fi signal already in the room could be enough.\n\nResearchers have demonstrated that standard Wi-Fi signals can be used to iden"
+  ]
+}

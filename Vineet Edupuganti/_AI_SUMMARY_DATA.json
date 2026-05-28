@@ -1,0 +1,41 @@
+{
+  "author_name": "Vineet Edupuganti",
+  "author_profile_url": "https://www.linkedin.com/in/vineetedupuganti?miniProfileUrn=urn%3Ali%3Afs_miniProfile%3AACoAACQC9R0BI7dSj9RtIiwsKtn5PnzDDIv3Jyc",
+  "author_headline": "Co-founder & CEO @ Cogent Security | Ex-Abnormal AI",
+  "total_posts": 2,
+  "total_likes": 815,
+  "avg_likes": 407,
+  "max_likes": 638,
+  "posts_10k_plus": 0,
+  "posts_5k_plus": 0,
+  "post_types": {
+    "text": 1,
+    "linkedinVideo": 1
+  },
+  "top_30_posts": [
+    {
+      "likes": 638,
+      "comments": 338,
+      "shares": 53,
+      "content": "Vulnerability management is fundamentally broken. Today, we're launching Cogent Security to fix it.\n\nI'm incredibly proud to be building alongside my co-founders, Thanos Baskous and Geng Sng, our world-class team, and with the backing of Saam Motamedi and Corinne Marie Riley at Greylock Partners and leading angel investors from companies like Abnormal AI, OpenAI, and others.\n\nFinding vulnerabilities is easy. Fixing them is a nightmare of tangled workflows and misaligned incentives, and the rise of fast-moving, AI-powered attacks has only intensified the pressure. It’s no surprise that vulnerability exploitation is now the #1 fastest-growing cause of breaches.\n\n🔥  At Cogent Security, we’re fighting fire with fire. \n\nOur domain-specific AI agents autonomously gather context, identify top risks, and take action. By removing the tedious, manual work of vulnerability management, we empower security teams to go from detection to remediation at scale and protect their organizations.\n\nThis mis",
+      "post_type": "text",
+      "has_image": false,
+      "has_video": false,
+      "posted_date": ""
+    },
+    {
+      "likes": 177,
+      "comments": 39,
+      "shares": 17,
+      "content": "It was an honor to join my longtime mentor Evan Reiser at Black Hat for a conversation hosted by Abnormal AI, with expert moderation by Corinne Marie Riley from Greylock Partners.\n\nEvan has been the most influential leader in my career. I had the privilege of learning directly under him for years, and much of how I think about modern company building and cybersecurity traces back to that experience.\n\nWe covered a wide range of topics, from the rapidly evolving threat landscape to how AI-native companies like Abnormal AI and Cogent Security are shaping the future of defense.\n\nSome takeaways:\n- The attack surface is expanding and threats are accelerating daily\n- Autonomous defense is inevitable, but adoption depends on efficacy and user experience\n- AI-native DNA will separate the winners from the laggards\n- When choosing a role, optimize for company potential and talent density. With intensity, follow-through, and constant learning, you can compress decades of growth into just a few yea",
+      "post_type": "linkedinVideo",
+      "has_image": false,
+      "has_video": false,
+      "posted_date": ""
+    }
+  ],
+  "all_content_snippets": [
+    "Vulnerability management is fundamentally broken. Today, we're launching Cogent Security to fix it.\n\nI'm incredibly proud to be building alongside my co-founders, Thanos Baskous and Geng Sng, our world-class team, and with the backing of Saam Motamedi and Corinne Marie Riley at Greylock Partners and",
+    "It was an honor to join my longtime mentor Evan Reiser at Black Hat for a conversation hosted by Abnormal AI, with expert moderation by Corinne Marie Riley from Greylock Partners.\n\nEvan has been the most influential leader in my career. I had the privilege of learning directly under him for years, a"
+  ]
+}

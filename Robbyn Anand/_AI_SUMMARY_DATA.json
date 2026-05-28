@@ -1,0 +1,29 @@
+{
+  "author_name": "Robbyn Anand",
+  "author_profile_url": "https://www.linkedin.com/in/robbyn-anand-4497a716?miniProfileUrn=urn%3Ali%3Afsd_profile%3AACoAAANSD7kBCh4eWVs-fVU4yXpTV9Yl7TMIeKo",
+  "author_headline": "Suresh Faculty Fellow, Carlyle G. Caldwell Endowed Chair, Department of Chemistry, Iowa State University",
+  "total_posts": 1,
+  "total_likes": 32,
+  "avg_likes": 32,
+  "max_likes": 32,
+  "posts_10k_plus": 0,
+  "posts_5k_plus": 0,
+  "post_types": {
+    "post": 1
+  },
+  "top_30_posts": [
+    {
+      "likes": 32,
+      "comments": 0,
+      "shares": 2,
+      "content": "Excited to share a new paper from our group published today in ACS Applied Bio Materials! \n\nIn this work, Zisun Ahmed and Md Ruhul Amin (co-first authors) explored how the baseline electrostatics of a sensing interface influence microscale surface ion conduction (μSIC) biosensors developed in our lab.\n\nPreviously, our μSIC sensors used commercially available streptavidin-coated beads. In this study, the team developed an in-house surface modification strategy for silica microbeads that produced a near-neutral initial zeta potential. Reducing the background surface charge improved interactions with negatively charged viral targets and enhanced sensor performance.\n\nUsing these modified beads, the sensor achieved improved detection of SARS-CoV-2 proteins and whole virus particles while maintaining good selectivity.\n\nThis project also builds on foundational μSIC work developed by Dr. Beatrise Berzina, co-author on the paper and Research Scientist in my group.\n\nA special congratulations to ",
+      "post_type": "post",
+      "has_image": false,
+      "has_video": false,
+      "posted_date": "2026-05-28T14:33:53.032Z"
+    }
+  ],
+  "all_content_snippets": [
+    "Excited to share a new paper from our group published today in ACS Applied Bio Materials! \n\nIn this work, Zisun Ahmed and Md Ruhul Amin (co-first authors) explored how the baseline electrostatics of a sensing interface influence microscale surface ion conduction (μSIC) biosensors developed in our la"
+  ]
+}

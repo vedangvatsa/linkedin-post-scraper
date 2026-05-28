@@ -1,0 +1,29 @@
+{
+  "author_name": "Jessica Hawk",
+  "author_profile_url": "https://www.linkedin.com/in/hawk-jessica?miniProfileUrn=urn%3Ali%3Afs_miniProfile%3AACoAAABGFdABIy-YBFJhDJzCfakCfuGejn2mc0s",
+  "author_headline": "Corporate Vice President Microsoft Azure Product Marketing",
+  "total_posts": 1,
+  "total_likes": 436,
+  "avg_likes": 436,
+  "max_likes": 436,
+  "posts_10k_plus": 0,
+  "posts_5k_plus": 0,
+  "post_types": {
+    "image": 1
+  },
+  "top_30_posts": [
+    {
+      "likes": 436,
+      "comments": 32,
+      "shares": 47,
+      "content": "When data syncs with context, velocity becomes your advantage.\n\nToday at #FabConEurope we’re announcing new Microsoft Fabric capabilities that turn a “unify once, activate everywhere” data strategy into measurable impact—across every team, every decision.\n\nJust a few of the new capabilities we’re announcing:\n\n🔗 Relationship intelligence: with Graph in Fabric, see how customers, partners, and supply chains connect so you spot risk and opportunities sooner.\n\n📍Geospatial insight: Your operations live in the physical world; Maps in Fabric add location to the picture so you can make location-aware decisions in real time.\n\n⚡Mirroring for Oracle and Google Big Query so you can bring all your data together – no matter where it lives.\n\nGet the details: https://lnkd.in/gM3a9uk2\n\n#MicrosoftFabric #AzureAIFoundry",
+      "post_type": "image",
+      "has_image": true,
+      "has_video": false,
+      "posted_date": ""
+    }
+  ],
+  "all_content_snippets": [
+    "When data syncs with context, velocity becomes your advantage.\n\nToday at #FabConEurope we’re announcing new Microsoft Fabric capabilities that turn a “unify once, activate everywhere” data strategy into measurable impact—across every team, every decision.\n\nJust a few of the new capabilities we’re an"
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "author_name": "Charles Rupp",
+  "author_profile_url": "https://www.linkedin.com/in/charles-rupp-14a32815?miniProfileUrn=urn%3Ali%3Afsd_profile%3AACoAAAMSzMoBuYq5cq2AxooIQmys3pr4XSglX9E",
+  "author_headline": "Dr. Charles Rupp | AI Accountability & Governance | Architect of the Ethical Functionality without Agency (EFA) Framework",
+  "total_posts": 1,
+  "total_likes": 2,
+  "avg_likes": 2,
+  "max_likes": 2,
+  "posts_10k_plus": 0,
+  "posts_5k_plus": 0,
+  "post_types": {
+    "post": 1
+  },
+  "top_30_posts": [
+    {
+      "likes": 2,
+      "comments": 7,
+      "shares": 1,
+      "content": "We are rushing to build the AI \"execution boundary,\" but we are building it wrong.\nThe market is currently flooded with \"magic box\" solutions that try to collapse data provenance, cognitive adjudication, and physical enforcement into a single proprietary tool. In high-consequence environments, this creates a Single Failure Domain and guarantees a state-space explosion under load.\n\nToday, I’m releasing The Three-Plane Execution Model. It separates the boundary into Signal Formatting (Upstream), Adjudication Logic (The Gate), and Mechanical Enforcement (Downstream).\n\nThis is a vendor-agnostic blueprint for how the ecosystem must interoperate. Read the full paper below to see where your current controls fit.",
+      "post_type": "post",
+      "has_image": false,
+      "has_video": false,
+      "posted_date": "2026-05-27T11:54:40.278Z"
+    }
+  ],
+  "all_content_snippets": [
+    "We are rushing to build the AI \"execution boundary,\" but we are building it wrong.\nThe market is currently flooded with \"magic box\" solutions that try to collapse data provenance, cognitive adjudication, and physical enforcement into a single proprietary tool. In high-consequence environments, this "
+  ]
+}

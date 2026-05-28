@@ -1,0 +1,29 @@
+{
+  "author_name": "HubSpot",
+  "author_profile_url": "https://www.linkedin.com/company/hubspot/posts",
+  "author_headline": "",
+  "total_posts": 1,
+  "total_likes": 901,
+  "avg_likes": 901,
+  "max_likes": 901,
+  "posts_10k_plus": 0,
+  "posts_5k_plus": 0,
+  "post_types": {
+    "image": 1
+  },
+  "top_30_posts": [
+    {
+      "likes": 901,
+      "comments": 39,
+      "shares": 101,
+      "content": "We made it! Fast Company’s 2022 Brands That Matter list is out now, and we’re recognized for our impact on business and culture. This is a big win for the entire HubSpot community. 🧡 #FCBrandAwards",
+      "post_type": "image",
+      "has_image": true,
+      "has_video": false,
+      "posted_date": ""
+    }
+  ],
+  "all_content_snippets": [
+    "We made it! Fast Company’s 2022 Brands That Matter list is out now, and we’re recognized for our impact on business and culture. This is a big win for the entire HubSpot community. 🧡 #FCBrandAwards"
+  ]
+}

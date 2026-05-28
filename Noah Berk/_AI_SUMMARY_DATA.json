@@ -1,0 +1,41 @@
+{
+  "author_name": "Noah Berk",
+  "author_profile_url": "https://www.linkedin.com/in/noahberk?miniProfileUrn=urn%3Ali%3Afs_miniProfile%3AACoAAAJZrIwBfXuotgUZmSPQgk0oxE7GJtYVLJM",
+  "author_headline": "Co-Founder @ Aptitude 8 | Elite HubSpot Solutions Partner | #2 Partner in North America | Top 10 Globally | We’re Hiring!",
+  "total_posts": 2,
+  "total_likes": 75,
+  "avg_likes": 37,
+  "max_likes": 41,
+  "posts_10k_plus": 0,
+  "posts_5k_plus": 0,
+  "post_types": {
+    "text": 1,
+    "image": 1
+  },
+  "top_30_posts": [
+    {
+      "likes": 41,
+      "comments": 13,
+      "shares": 2,
+      "content": "The surprising trend I’m seeing across enterprise evaluations isn’t that HubSpot is “winning more.”\n\nIt’s that teams are opting out of complexity altogether.\n\nThe buying criteria is changing faster than the legacy platforms are.\n\nFor years, complexity was a proxy for capability.\n\n→ Long implementation timelines? Must be powerful.\n→ Dozens of admins and devs? Must be flexible.\n→ A 300-page RFP and custom demo? Just part of the process.\n\nSalesforce and Microsoft Dynamics built empires on that playbook.\nBut that era is ending.\n\nEnterprise buyers are no longer just CIOs or procurement teams.\n\nThey’re GTM operators. Business leaders. Functional owners who expect more than just a vendor,  they want a system that works the way they work.\n\nHere’s what’s changing and why platforms like HubSpot should have Salesforce and Dynamics paying close attention:\n\n1. Capability ≠ Complexity\n\nThe modern enterprise stack is no longer defined by how configurable it is. It’s defined by how usable it is.\n\nIf y",
+      "post_type": "text",
+      "has_image": false,
+      "has_video": false,
+      "posted_date": ""
+    },
+    {
+      "likes": 34,
+      "comments": 7,
+      "shares": 1,
+      "content": "HubSpot's making real progress in enterprise.\n\nNot just because of the new features, but because of how they’re being delivered.\n\nIf you’ve spent time in large-scale portals lately, you’ve probably felt the shift too. Things that used to take a full admin team are now being handled directly by operators. And it’s working.\n\nHere’s what stands out to me most:\n\n1️⃣ The tools feel accessible.\n\nNot in a simplified way, but in a way that makes it easy for teams to actually use them. Sandboxes, datasets, permission sets, they don’t just exist, they work the way you’d hope they would.\n\n2️⃣ It’s clearly built with RevOps in mind.\n\nYou can see it in how everything connects. From Smart CRM to Data Hub, to the way AI is embedded across the platform. It’s all structured to help teams move faster and act on better data.\n\n3️⃣ You don’t need a separate system for insight.\n\nThat’s a big one. The more you can do with the data you already have inside HubSpot, the less you’re relying on disconnected tools",
+      "post_type": "image",
+      "has_image": true,
+      "has_video": false,
+      "posted_date": ""
+    }
+  ],
+  "all_content_snippets": [
+    "The surprising trend I’m seeing across enterprise evaluations isn’t that HubSpot is “winning more.”\n\nIt’s that teams are opting out of complexity altogether.\n\nThe buying criteria is changing faster than the legacy platforms are.\n\nFor years, complexity was a proxy for capability.\n\n→ Long implementati",
+    "HubSpot's making real progress in enterprise.\n\nNot just because of the new features, but because of how they’re being delivered.\n\nIf you’ve spent time in large-scale portals lately, you’ve probably felt the shift too. Things that used to take a full admin team are now being handled directly by opera"
+  ]
+}

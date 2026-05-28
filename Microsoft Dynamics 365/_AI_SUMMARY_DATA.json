@@ -1,0 +1,40 @@
+{
+  "author_name": "Microsoft Dynamics 365",
+  "author_profile_url": "https://www.linkedin.com/showcase/microsoft-dynamics/posts",
+  "author_headline": "",
+  "total_posts": 2,
+  "total_likes": 3326,
+  "avg_likes": 1663,
+  "max_likes": 2476,
+  "posts_10k_plus": 0,
+  "posts_5k_plus": 0,
+  "post_types": {
+    "linkedinVideo": 2
+  },
+  "top_30_posts": [
+    {
+      "likes": 2476,
+      "comments": 38,
+      "shares": 234,
+      "content": "Discover interactive, AI-powered assistance across business functions with Dynamics 365 Copilot.",
+      "post_type": "linkedinVideo",
+      "has_image": false,
+      "has_video": false,
+      "posted_date": ""
+    },
+    {
+      "likes": 850,
+      "comments": 50,
+      "shares": 174,
+      "content": "At Microsoft, we believe agentic business applications are the future of enterprise transformation. With Dynamics 365, organizations are building secure, unified data foundations and deploying business process agents that help teams scale up business performance. Learn more about how Dynamics 365 can help you move from a system of record to a system of action: https://msft.it/6044sC6T2",
+      "post_type": "linkedinVideo",
+      "has_image": false,
+      "has_video": false,
+      "posted_date": ""
+    }
+  ],
+  "all_content_snippets": [
+    "Discover interactive, AI-powered assistance across business functions with Dynamics 365 Copilot.",
+    "At Microsoft, we believe agentic business applications are the future of enterprise transformation. With Dynamics 365, organizations are building secure, unified data foundations and deploying business process agents that help teams scale up business performance. Learn more about how Dynamics 365 ca"
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "author_name": "I am Learning Code",
+  "author_profile_url": "https://www.linkedin.com/company/iamlearningcode/posts",
+  "author_headline": "81 followers",
+  "total_posts": 1,
+  "total_likes": 0,
+  "avg_likes": 0,
+  "max_likes": 0,
+  "posts_10k_plus": 0,
+  "posts_5k_plus": 0,
+  "post_types": {
+    "post": 1
+  },
+  "top_30_posts": [
+    {
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "content": "Define a GET endpoint to fetch detailed statistics for a market\nMarket ID parameter\nDatabase session dependency\n  Get detailed statistics for a market.\n  Initialize market service\nFetch market statistics by ID\nIf no stats found, raise 404 Not Found\n    Return statistics response\nLog error if stats retrieval fails\nRaise 500 Internal Server Error\nDefine a POST endpoint to resolve a market with outcome data\nMarket ID parameter\nResolution data provided in request body\nCurrent authenticated user dependency\nDatabase session dependency\nResolve a market with outcome data.\n  Initialize market service\nFetch market by ID\nIf market not found, raise 404 Not Found\nCheck if current user is creator, oracle, or admin\nRaise 403 Forbidden if not authorized\nResolve market with provided outcome data\nLog successful resolution\nReturn resolved market response\nLog error if resolution fails\nRaise 500 Internal Server Error\nDefine a GET endpoint to fetch trending markets\nLimit number of trending markets returned\n",
+      "post_type": "post",
+      "has_image": false,
+      "has_video": false,
+      "posted_date": "2026-05-28T13:08:44.427Z"
+    }
+  ],
+  "all_content_snippets": [
+    "Define a GET endpoint to fetch detailed statistics for a market\nMarket ID parameter\nDatabase session dependency\n  Get detailed statistics for a market.\n  Initialize market service\nFetch market statistics by ID\nIf no stats found, raise 404 Not Found\n    Return statistics response\nLog error if stats r"
+  ]
+}

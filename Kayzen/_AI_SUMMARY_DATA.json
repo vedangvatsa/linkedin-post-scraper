@@ -1,0 +1,29 @@
+{
+  "author_name": "Kayzen",
+  "author_profile_url": "https://www.linkedin.com/company/kayzen/posts",
+  "author_headline": "8,752 followers",
+  "total_posts": 1,
+  "total_likes": 11,
+  "avg_likes": 11,
+  "max_likes": 11,
+  "posts_10k_plus": 0,
+  "posts_5k_plus": 0,
+  "post_types": {
+    "post": 1
+  },
+  "top_30_posts": [
+    {
+      "likes": 11,
+      "comments": 1,
+      "shares": 1,
+      "content": "What really happens between an install and a returning user? A lot more than most dashboards capture. 📊\n\nOur GM Revenue, Andrew French, joined the team at Gamelight to unpack what modern app acquisition actually looks like... and why CPI stopped telling the full story years ago.\n\nA few points that stood out for anyone running paid UA:\n→ The first 7 days matter more than the install itself. Onboarding completion, first meaningful action, week-one retention, that’s where long-term users are built.\n→ Retargeting isn’t about “winning users back.” It’s about reconnecting with people who already showed intent but never fully converted.\n→ Once campaigns optimize toward post-install events, everything changes: creative, targeting, bidding. The install becomes the starting point, not the outcome.\n\nWorth a read for growth and UA teams thinking about scaling efficiently, without chasing volume that never turns into value.\n\nFull article here 👉 https://lnkd.in/dsVndeRw \n\nBig thanks to Gamelight for",
+      "post_type": "post",
+      "has_image": false,
+      "has_video": false,
+      "posted_date": "2026-05-19T08:07:07.815Z"
+    }
+  ],
+  "all_content_snippets": [
+    "What really happens between an install and a returning user? A lot more than most dashboards capture. 📊\n\nOur GM Revenue, Andrew French, joined the team at Gamelight to unpack what modern app acquisition actually looks like... and why CPI stopped telling the full story years ago.\n\nA few points that s"
+  ]
+}

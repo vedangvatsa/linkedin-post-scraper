@@ -1,0 +1,29 @@
+{
+  "author_name": "Saam Motamedi",
+  "author_profile_url": "https://www.linkedin.com/in/saammotamedi?miniProfileUrn=urn%3Ali%3Afs_miniProfile%3AACoAAAeAfuoBDKXC0V04hGue9NQr0Y1SChy5jNI",
+  "author_headline": "Partner at Greylock Partners",
+  "total_posts": 1,
+  "total_likes": 307,
+  "avg_likes": 307,
+  "max_likes": 307,
+  "posts_10k_plus": 0,
+  "posts_5k_plus": 0,
+  "post_types": {
+    "image": 1
+  },
+  "top_30_posts": [
+    {
+      "likes": 307,
+      "comments": 49,
+      "shares": 6,
+      "content": "Cogent Security announces their $42M Series A today, led by Enrique Salem at Bain Capital Ventures (BCV), with Greylock Partners doubling down following our seed financing last year.\n\nWhen Vineet Edupuganti, Geng Sng, and Thanos Baskous started Cogent at the Greylock San Francisco office, they were obsessed with a specific and stubborn bottleneck in cybersecurity: the gap between detecting vulnerabilities and actually fixing them.\n\nSecurity teams are drowning in alerts, tickets, coordination work, and ownership ambiguity. Meanwhile, attackers are increasingly automated and AI is accelerating both the speed and complexity of attacks. Human-only vulnerability management simply doesn’t scale anymore.\n\nCogent's agentic AI platform for vulnerability management has purpose-built AI agents sit on top of existing security tooling, ingest signals across scanners and asset systems, determine what truly matters, assign the right owner, and drive remediation end-to-end. In just six months since la",
+      "post_type": "image",
+      "has_image": true,
+      "has_video": false,
+      "posted_date": ""
+    }
+  ],
+  "all_content_snippets": [
+    "Cogent Security announces their $42M Series A today, led by Enrique Salem at Bain Capital Ventures (BCV), with Greylock Partners doubling down following our seed financing last year.\n\nWhen Vineet Edupuganti, Geng Sng, and Thanos Baskous started Cogent at the Greylock San Francisco office, they were "
+  ]
+}

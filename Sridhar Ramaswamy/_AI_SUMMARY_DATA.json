@@ -1,0 +1,29 @@
+{
+  "author_name": "Sridhar Ramaswamy",
+  "author_profile_url": "https://www.linkedin.com/in/sridhar-ramaswamy?miniProfileUrn=urn%3Ali%3Afs_miniProfile%3AACoAAABjX2YBz96UyVIrPOydWJBDuuQa6gTu3O0",
+  "author_headline": "CEO, Snowflake",
+  "total_posts": 1,
+  "total_likes": 232,
+  "avg_likes": 232,
+  "max_likes": 232,
+  "posts_10k_plus": 0,
+  "posts_5k_plus": 0,
+  "post_types": {
+    "article": 1
+  },
+  "top_30_posts": [
+    {
+      "likes": 232,
+      "comments": 10,
+      "shares": 8,
+      "content": "There’s an odd dichotomy about #generativeai: you either get a wall of text, or customized generated images.\n\nThere seems to be less and less innovation around new #AI formats. And notably, AI-powered search, research, and discovery are not mobile friendly.\n\nSo the @Neeva team created Gist, a new AI search app for on-the-go, snackable browsing.\n\nGist brings the best of mobile, search, & AI together.\n\nWhile Gist is currently on iOS in open beta, we plan to continue improving the experience and expanding for even more users.\n\nDownload Gist beta on iOS TestFlight today here: neeva.com/gist \n\n#generativeai #visualsearch #ai #customerfirst",
+      "post_type": "article",
+      "has_image": false,
+      "has_video": false,
+      "posted_date": ""
+    }
+  ],
+  "all_content_snippets": [
+    "There’s an odd dichotomy about #generativeai: you either get a wall of text, or customized generated images.\n\nThere seems to be less and less innovation around new #AI formats. And notably, AI-powered search, research, and discovery are not mobile friendly.\n\nSo the @Neeva team created Gist, a new AI"
+  ]
+}

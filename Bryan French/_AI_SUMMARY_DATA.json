@@ -1,0 +1,29 @@
+{
+  "author_name": "Bryan French",
+  "author_profile_url": "https://www.linkedin.com/in/bfrench?miniProfileUrn=urn%3Ali%3Afs_miniProfile%3AACoAAFzQOrMBVu7I5eb5W6nxSfdad7Lj8rEkc0c",
+  "author_headline": "Systems Engineer | Business Owner",
+  "total_posts": 1,
+  "total_likes": 2,
+  "avg_likes": 2,
+  "max_likes": 2,
+  "posts_10k_plus": 0,
+  "posts_5k_plus": 0,
+  "post_types": {
+    "": 1
+  },
+  "top_30_posts": [
+    {
+      "likes": 2,
+      "comments": 1,
+      "shares": 0,
+      "content": "I’m happy to share that I’ve obtained a new certification: Microsoft 365 Certified: Fundamentals from Microsoft!",
+      "post_type": "",
+      "has_image": false,
+      "has_video": false,
+      "posted_date": ""
+    }
+  ],
+  "all_content_snippets": [
+    "I’m happy to share that I’ve obtained a new certification: Microsoft 365 Certified: Fundamentals from Microsoft!"
+  ]
+}

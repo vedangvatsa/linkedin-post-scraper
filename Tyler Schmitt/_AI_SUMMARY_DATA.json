@@ -1,0 +1,29 @@
+{
+  "author_name": "Tyler Schmitt",
+  "author_profile_url": "https://www.linkedin.com/in/tyler-schmitt-975b3457?miniProfileUrn=urn%3Ali%3Afs_miniProfile%3AACoAAAwXh2kB9mojMgZxxPHDd4cVQapsYvT3dJM",
+  "author_headline": "VP @ VaynerX // VeeFriends",
+  "total_posts": 1,
+  "total_likes": 128,
+  "avg_likes": 128,
+  "max_likes": 128,
+  "posts_10k_plus": 0,
+  "posts_5k_plus": 0,
+  "post_types": {
+    "linkedinVideo": 1
+  },
+  "top_30_posts": [
+    {
+      "likes": 128,
+      "comments": 20,
+      "shares": 7,
+      "content": "On flight home from COMICSPRO in Glendale, CA. Was a great two days with DJ Coffman James Rugg & Zachary Owings connecting with retailers from around the country and introducing them to what we are building with VeeFriends and our comics division. Fun times ahead in this space!!!",
+      "post_type": "linkedinVideo",
+      "has_image": false,
+      "has_video": false,
+      "posted_date": ""
+    }
+  ],
+  "all_content_snippets": [
+    "On flight home from COMICSPRO in Glendale, CA. Was a great two days with DJ Coffman James Rugg & Zachary Owings connecting with retailers from around the country and introducing them to what we are building with VeeFriends and our comics division. Fun times ahead in this space!!!"
+  ]
+}

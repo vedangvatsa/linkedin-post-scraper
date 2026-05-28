@@ -1,0 +1,29 @@
+{
+  "author_name": "Stefan Heck",
+  "author_profile_url": "https://www.linkedin.com/in/stefanheck?miniProfileUrn=urn%3Ali%3Afs_miniProfile%3AACoAAAAAOF4B2vFdbNwVyI05i8AjFlObOaWLsUE",
+  "author_headline": "AI visionary, CEO, Board Director, startup investor, former McKinsey senior partner, Stanford consulting professor",
+  "total_posts": 1,
+  "total_likes": 178,
+  "avg_likes": 178,
+  "max_likes": 178,
+  "posts_10k_plus": 0,
+  "posts_5k_plus": 0,
+  "post_types": {
+    "image": 1
+  },
+  "top_30_posts": [
+    {
+      "likes": 178,
+      "comments": 15,
+      "shares": 13,
+      "content": "Last week at CES2026, Nauto took another leap forward in redefining automotive safety. We were thrilled to showcase our Predictive Fusion AI at the Qualcomm booth, running live on the Snapdragon Automotive SoCs.\nThrough our collaboration with Qualcomm we are moving beyond reactive safety to an era of Safety Intelligence. By embedding Nauto’s proprietary deep learning directly onto the Snapdragon Digital Chassis, we’ve created a system that understands situational context to anticipate and prevent collisions. This context-aware safety intelligence layer resonated deeply with leading OEMs, Tier-1s, and the broader automotive ecosystem, sparking strong interest in how this symbiotic approach supercharges existing #ADAS and #DMS. It mimics expert human awareness to deliver earlier, smoother, and more trustworthy interventions, triple the safety benefit and loss reduction, and eliminates the frustrating nuisance alerts of rule-based ADAS.\nA huge thank you to Nakul Duggal, Laxmi N Rayapudi, ",
+      "post_type": "image",
+      "has_image": true,
+      "has_video": false,
+      "posted_date": ""
+    }
+  ],
+  "all_content_snippets": [
+    "Last week at CES2026, Nauto took another leap forward in redefining automotive safety. We were thrilled to showcase our Predictive Fusion AI at the Qualcomm booth, running live on the Snapdragon Automotive SoCs.\nThrough our collaboration with Qualcomm we are moving beyond reactive safety to an era o"
+  ]
+}

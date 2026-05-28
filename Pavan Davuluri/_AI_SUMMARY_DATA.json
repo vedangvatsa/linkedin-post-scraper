@@ -1,0 +1,41 @@
+{
+  "author_name": "Pavan Davuluri",
+  "author_profile_url": "https://www.linkedin.com/in/pavand?miniProfileUrn=urn%3Ali%3Afs_miniProfile%3AACoAAAAYwZ8BqAhXZcPGW3yK_Qt4Anwd3EpgiO8",
+  "author_headline": "Executive Vice President, Windows + Devices",
+  "total_posts": 2,
+  "total_likes": 2097,
+  "avg_likes": 1048,
+  "max_likes": 1537,
+  "posts_10k_plus": 0,
+  "posts_5k_plus": 0,
+  "post_types": {
+    "linkedinVideo": 1,
+    "article": 1
+  },
+  "top_30_posts": [
+    {
+      "likes": 1537,
+      "comments": 90,
+      "shares": 142,
+      "content": "A big milestone for AI on Windows: gpt‑oss‑20b is now available in Windows AI Foundry and Azure AI Foundry!\n\nYou can now run this open-source, frontier-class model locally on a high-performance Windows PC. It’s fast, capable, and built for real-world use.\n\nBrought to life through collaboration across Windows, Azure, and OpenAI teams.\n\nWe can’t wait to see what you create. 🚀",
+      "post_type": "linkedinVideo",
+      "has_image": false,
+      "has_video": false,
+      "posted_date": ""
+    },
+    {
+      "likes": 560,
+      "comments": 30,
+      "shares": 43,
+      "content": "Today, we’re also introducing the next wave of Windows experiences designed to adapt to you including adding an agent to Settings, more actions in Click to Do and improved Windows search, updates to Narrator and more! Everything we are building is about making your Windows experience more effortless and personal. ✨",
+      "post_type": "article",
+      "has_image": false,
+      "has_video": false,
+      "posted_date": ""
+    }
+  ],
+  "all_content_snippets": [
+    "A big milestone for AI on Windows: gpt‑oss‑20b is now available in Windows AI Foundry and Azure AI Foundry!\n\nYou can now run this open-source, frontier-class model locally on a high-performance Windows PC. It’s fast, capable, and built for real-world use.\n\nBrought to life through collaboration acros",
+    "Today, we’re also introducing the next wave of Windows experiences designed to adapt to you including adding an agent to Settings, more actions in Click to Do and improved Windows search, updates to Narrator and more! Everything we are building is about making your Windows experience more effortless"
+  ]
+}

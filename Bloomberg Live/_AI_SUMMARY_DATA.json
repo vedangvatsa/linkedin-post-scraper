@@ -1,0 +1,29 @@
+{
+  "author_name": "Bloomberg Live",
+  "author_profile_url": "https://www.linkedin.com/company/bloomberglive/posts",
+  "author_headline": "",
+  "total_posts": 1,
+  "total_likes": 1257,
+  "avg_likes": 1257,
+  "max_likes": 1257,
+  "posts_10k_plus": 0,
+  "posts_5k_plus": 0,
+  "post_types": {
+    "linkedinVideo": 1
+  },
+  "top_30_posts": [
+    {
+      "likes": 1257,
+      "comments": 19,
+      "shares": 145,
+      "content": "\"36,000 customers a week come to Salesforce. com for help. A month ago, about 10,000 of those customers needed support from human beings, while 26,000 had their issues resolved by our software. Now with Agent Force, only 5000 are going after human beings,\" Chair, CEO & Co-Founder Salesforce Marc Benioff tells Bloomberg Businessweek's Brad Stone. #BloombergHouse #WEF25 \n\n ⏯️ https://bloom.bg/42nQBt5",
+      "post_type": "linkedinVideo",
+      "has_image": false,
+      "has_video": false,
+      "posted_date": ""
+    }
+  ],
+  "all_content_snippets": [
+    "\"36,000 customers a week come to Salesforce. com for help. A month ago, about 10,000 of those customers needed support from human beings, while 26,000 had their issues resolved by our software. Now with Agent Force, only 5000 are going after human beings,\" Chair, CEO & Co-Founder Salesforce Marc Ben"
+  ]
+}

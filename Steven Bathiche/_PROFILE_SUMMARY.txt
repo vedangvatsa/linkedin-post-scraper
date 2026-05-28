@@ -1,0 +1,24 @@
+============================================================
+AUTHOR: Steven Bathiche
+============================================================
+
+Profile URL:  https://www.linkedin.com/in/steven-bathiche?miniProfileUrn=urn%3Ali%3Afs_miniProfile%3AACoAAAA5LksBko4NLlH_SmVi8YrFyo1wGc4oQT4
+Profile ID:   steven-bathiche
+Headline:     Technical Fellow @ Microsoft | CVP, Windows and Devices
+Avatar:       https://media.licdn.com/dms/image/v2/D5603AQHQediqOcfjVw/profile-displayphoto-crop_800_800/B56ZzeanVrGkAM-/0/1773258047064?e=1781740800&v=beta&t=shklKeOOzDGxkf2qQ75p6uM7ZOWR9C2nhx0JquYQpJ0
+
+Total Posts:  1
+Total Likes:  252
+Avg Likes:    252
+Max Likes:    252
+Posts 10k+:   0
+
+============================================================
+TOP 10 POSTS BY LIKES
+============================================================
+
+#1 | 252 likes | 9 comments | 28 shares
+URL: https://www.linkedin.com/posts/steven-bathiche_how-the-npu-is-paving-the-way-toward-a-more-activity-7379568867456507904-TAg6?utm_source=combined_share_message&utm_medium=member_desktop&rcm=ACoAACaQac4B7smk15K3Q6ejc5vfuuolWlq_AmU
+Date: 
+Content: Copilot+ PCs are ushering in a new era of intelligent computing, powered by NPU’s that run at 40+ TOPS. This makes possible advanced A.I. features and smarter search, all running locally on your devic...
+

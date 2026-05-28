@@ -1,0 +1,62 @@
+{
+  "author_name": "Sean White",
+  "author_profile_url": "https://www.linkedin.com/in/seanwhite?miniProfileUrn=urn%3Ali%3Afs_miniProfile%3AACoAAAAACN4BfZq4fD6lDwnt0IcnH92TamQs4rw",
+  "author_headline": "CEO @ Inflection AI",
+  "total_posts": 4,
+  "total_likes": 626,
+  "avg_likes": 156,
+  "max_likes": 182,
+  "posts_10k_plus": 0,
+  "posts_5k_plus": 0,
+  "post_types": {
+    "article": 3,
+    "image": 1
+  },
+  "top_30_posts": [
+    {
+      "likes": 182,
+      "comments": 18,
+      "shares": 9,
+      "content": "Some reflection on emotional intelligence in AI at the BrainMind Summit 2024.\n\n#AI #emotionalintelligence #brainmind",
+      "post_type": "article",
+      "has_image": false,
+      "has_video": false,
+      "posted_date": ""
+    },
+    {
+      "likes": 161,
+      "comments": 21,
+      "shares": 10,
+      "content": "Over the last several months, our team at Inflection AI has been working hard to listen, envision, and build. After talking with CEOs, CTOs, and stakeholders across the board of large enterprises, we heard they needed more than a model. They needed a complete enterprise-grade system. Today, we're introducing Inflection for Enterprise, which builds on the goodness of Pi and addresses the needs of commercial users through a systems architecture that lets them own their own intelligence.  After months of testing, we're also opening up our commercial API and we'd love your feedback.\n\nYou can read more about the details in on our blog. Let us know what you think.",
+      "post_type": "article",
+      "has_image": false,
+      "has_video": false,
+      "posted_date": ""
+    },
+    {
+      "likes": 149,
+      "comments": 19,
+      "shares": 6,
+      "content": "We often have guest speakers at Inflection AI and some of these are open to the public. They tend to expand our thinking about the science, engineering, and design/UX of AI systems. Yesterday's talk by Tobias Rees, definitely challenged my conceptions of how we think about and develop AI.  \n\nOn the surface the abstract was already heady: delve into the transformative potential of generative AI and how it challenges long-held distinctions between human and machine, thought and algorithm, and creativity and computation. Discover how generative AI is not just a tool, but a powerful force reshaping our perspectives and redefining what it means to be creative in the age of algorithms.\n\nIn the details, we really get to models of human agency with augmentation and ways to shift the dichotomy of human-machine to a broader spectrum.\n\nEdit: If you'd like to be notified of public talks, send a note to talks@inflection.ai",
+      "post_type": "image",
+      "has_image": true,
+      "has_video": false,
+      "posted_date": ""
+    },
+    {
+      "likes": 134,
+      "comments": 6,
+      "shares": 8,
+      "content": "",
+      "post_type": "article",
+      "has_image": false,
+      "has_video": false,
+      "posted_date": ""
+    }
+  ],
+  "all_content_snippets": [
+    "Some reflection on emotional intelligence in AI at the BrainMind Summit 2024.\n\n#AI #emotionalintelligence #brainmind",
+    "Over the last several months, our team at Inflection AI has been working hard to listen, envision, and build. After talking with CEOs, CTOs, and stakeholders across the board of large enterprises, we heard they needed more than a model. They needed a complete enterprise-grade system. Today, we're in",
+    "We often have guest speakers at Inflection AI and some of these are open to the public. They tend to expand our thinking about the science, engineering, and design/UX of AI systems. Yesterday's talk by Tobias Rees, definitely challenged my conceptions of how we think about and develop AI.  \n\nOn the "
+  ]
+}

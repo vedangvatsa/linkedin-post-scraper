@@ -1,0 +1,40 @@
+{
+  "author_name": "Blake Gurfein",
+  "author_profile_url": "https://www.linkedin.com/in/bgphd?miniProfileUrn=urn%3Ali%3Afs_miniProfile%3AACoAAAOYSNQB8kkJ_Z7IyhNDFE-VlmzG6_jG-6g",
+  "author_headline": "Founder and CEO of Fareon",
+  "total_posts": 2,
+  "total_likes": 213,
+  "avg_likes": 106,
+  "max_likes": 143,
+  "posts_10k_plus": 0,
+  "posts_5k_plus": 0,
+  "post_types": {
+    "text": 2
+  },
+  "top_30_posts": [
+    {
+      "likes": 143,
+      "comments": 35,
+      "shares": 14,
+      "content": "Proud to share this.\n\nWe have just released a preprint of our first in human RCT showing that Microtesla Magnetic Therapy (MMT) was safe and resulted in clinically meaningful improvements in cognitive function and mood in participants who have been suffering with impairment from Long Covid for an average of 43 months.\n\nThis is the first clinical signal that MMT, a new, noninvasive, biophysics based approach, may restore brain function across brain disorders marked by neuroinflammation and oxidative stress. \n\nWe started Fareon with a belief that there was a fundamentally different way to treat brain disorders, not by adding molecules, but by restoring underlying biological function.\n\nThese early results are just the beginning.",
+      "post_type": "text",
+      "has_image": false,
+      "has_video": false,
+      "posted_date": ""
+    },
+    {
+      "likes": 70,
+      "comments": 7,
+      "shares": 4,
+      "content": "This work marks the beginning of a new chapter for the biophysics treatment of brain disorders. Our Cell iScience paper shows that Fareon’s magnetic field intervention can modulate brain inflammation with lasting neuroprotective effects.",
+      "post_type": "text",
+      "has_image": false,
+      "has_video": false,
+      "posted_date": ""
+    }
+  ],
+  "all_content_snippets": [
+    "Proud to share this.\n\nWe have just released a preprint of our first in human RCT showing that Microtesla Magnetic Therapy (MMT) was safe and resulted in clinically meaningful improvements in cognitive function and mood in participants who have been suffering with impairment from Long Covid for an av",
+    "This work marks the beginning of a new chapter for the biophysics treatment of brain disorders. Our Cell iScience paper shows that Fareon’s magnetic field intervention can modulate brain inflammation with lasting neuroprotective effects."
+  ]
+}

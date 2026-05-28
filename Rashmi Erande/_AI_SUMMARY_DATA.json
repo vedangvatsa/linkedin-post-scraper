@@ -1,0 +1,29 @@
+{
+  "author_name": "Rashmi Erande",
+  "author_profile_url": "https://www.linkedin.com/in/rashmierande?miniProfileUrn=urn%3Ali%3Afsd_profile%3AACoAAAhpVosB8WZ8tr2U9xuBWmV7uywIxKAPhFo",
+  "author_headline": "Technical Program Leader at Amazon | Cross-Functional Delivery | AI/ML & IoT | Global Product Launches",
+  "total_posts": 1,
+  "total_likes": 1,
+  "avg_likes": 1,
+  "max_likes": 1,
+  "posts_10k_plus": 0,
+  "posts_5k_plus": 0,
+  "post_types": {
+    "post": 1
+  },
+  "top_30_posts": [
+    {
+      "likes": 1,
+      "comments": 0,
+      "shares": 0,
+      "content": "Shipping AI without guardrails is like launching a car without brakes. It'll move fast until it doesn't. Here are 5 things that go wrong when you ship without guardrails:\n1. Your AI hallucinates  confidently\n2. Users find ways to break it  fast\n3. Bias scales silently\n4. You can't explain why it did what it did\n5. One viral failure erodes months of trust\nThe common thread? Treating AI like traditional software - shipping when it \"works\" without asking how it fails.\nI wrote about what guardrails actually look like and why the teams that build them in from the start don't move slower; they just don't have to stop everything when something breaks in production.\nFull article in comments 👇\n#AI #ResponsibleAI #AIGuardrails #MachineLearning #AIEvaluation #TechLeadership",
+      "post_type": "post",
+      "has_image": false,
+      "has_video": false,
+      "posted_date": "2026-05-28T16:15:45.403Z"
+    }
+  ],
+  "all_content_snippets": [
+    "Shipping AI without guardrails is like launching a car without brakes. It'll move fast until it doesn't. Here are 5 things that go wrong when you ship without guardrails:\n1. Your AI hallucinates  confidently\n2. Users find ways to break it  fast\n3. Bias scales silently\n4. You can't explain why it did"
+  ]
+}

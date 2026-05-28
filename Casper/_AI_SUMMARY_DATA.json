@@ -1,0 +1,29 @@
+{
+  "author_name": "Casper",
+  "author_profile_url": "https://www.linkedin.com/company/casper/posts",
+  "author_headline": "",
+  "total_posts": 1,
+  "total_likes": 220,
+  "avg_likes": 220,
+  "max_likes": 220,
+  "posts_10k_plus": 0,
+  "posts_5k_plus": 0,
+  "post_types": {
+    "linkedinVideo": 1
+  },
+  "top_30_posts": [
+    {
+      "likes": 220,
+      "comments": 21,
+      "shares": 51,
+      "content": "Do you love sleeping more than anything? Then we have a job for you. Catch some ZZZ’s and get paid for it! Apply to join our team of #CasperSleepers today. https://bit.ly/3oDtS7e",
+      "post_type": "linkedinVideo",
+      "has_image": false,
+      "has_video": false,
+      "posted_date": ""
+    }
+  ],
+  "all_content_snippets": [
+    "Do you love sleeping more than anything? Then we have a job for you. Catch some ZZZ’s and get paid for it! Apply to join our team of #CasperSleepers today. https://bit.ly/3oDtS7e"
+  ]
+}

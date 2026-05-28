@@ -1,0 +1,84 @@
+============================================================
+AUTHOR: Marc Benioff
+============================================================
+
+Profile URL:  https://www.linkedin.com/in/marcbenioff?miniProfileUrn=urn%3Ali%3Afs_miniProfile%3AACoAAAAAPwEB4ddZ-a_r4ceBpSuhc5nLtH37gi4
+Profile ID:   marcbenioff
+Headline:     Chair & CEO at Salesforce
+Avatar:       https://media.licdn.com/dms/image/v2/D5603AQHnSx2OOgzsSA/profile-displayphoto-shrink_800_800/profile-displayphoto-shrink_800_800/0/1730225996800?e=1781740800&v=beta&t=LAz2raB2-Py5J5P3wSLuxfPXjK_QWzGf5WW8bi1J5Ok
+
+Total Posts:  93
+Total Likes:  265,351
+Avg Likes:    2,853
+Max Likes:    19,111
+Posts 10k+:   3
+
+============================================================
+TOP 10 POSTS BY LIKES
+============================================================
+
+#1 | 19,111 likes | 863 comments | 1,983 shares
+URL: https://www.linkedin.com/posts/marcbenioff_for-my-first-ever-post-on-linkedin-im-excited-activity-7257157359641255936-sKpZ?utm_source=combined_share_message&utm_medium=member_desktop&rcm=ACoAAEo3doABn0rI4q-5qRIcd-RIEjmwsAinWRs
+Date: 
+Content: For my first-ever post on LinkedIn, I’m excited to announce that as of today, Agentforce — our complete AI system for enterprises built on the Salesforce platform — is available for all of our custome...
+
+#2 | 12,596 likes | 359 comments | 1,068 shares
+URL: https://www.linkedin.com/posts/marcbenioff_salesforce-signs-definitive-agreement-to-activity-7333174844211023872-eI3g?utm_source=combined_share_message&utm_medium=member_desktop&rcm=ACoAADRgqr8BRUqVAPYV3fPkIgpvTOZEw8XmqFo
+Date: 
+Content: Excited that Salesforce is acquiring Informatica for ~$8B — uniting the #1 AI CRM with the #1 AI MDM & ETL to power #Agentforce, Data Cloud, Tableau, MuleSoft & Customer 360. Together, CLAIRE and Eins...
+
+#3 | 10,162 likes | 239 comments | 1,244 shares
+URL: https://www.linkedin.com/posts/marcbenioff_agentforce-activity-7432537608573956096-OlMI?utm_source=combined_share_message&utm_medium=member_desktop&rcm=ACoAAGK8lycB7RYSfVXRighr-4DUq73GASaV5ik
+Date: 
+Content: We just closed FY26, the biggest year in Salesforce history. 🚀 
+
+• $41.5B revenue (+10% Y/Y)
+• 34.1% Non-GAAP (+110 bps Y/Y) and 20.1% GAAP operating margin
+• $15B operating cash flow (+15% Y/Y)
+• FY2...
+
+#4 | 9,892 likes | 389 comments | 114 shares
+URL: https://www.linkedin.com/posts/marcbenioff_a-big-aloha-and-welcome-to-robin-washington-activity-7293041284338831360-LT_w?utm_source=combined_share_message&utm_medium=member_desktop&rcm=ACoAAFsquNIBL-Bah7UT0aAl0gV3gz4HeyE43g0
+Date: 
+Content: A big aloha and welcome to Robin Washington as Salesforce’s new Chief Operating and Financial Officer!
+
+Robin is a visionary leader and seasoned executive, having served as the CFO of Gilead and Hyper...
+
+#5 | 7,902 likes | 107 comments | 449 shares
+URL: https://www.linkedin.com/posts/marcbenioff_salesforce-completes-acquisition-of-informatica-activity-7396700960196055040-UTDz?utm_source=combined_share_message&utm_medium=member_desktop&rcm=ACoAADMa53gBKc7WWS0K_ILayZKCvPSSHMcrPck
+Date: 
+Content: Thrilled to welcome Informatica to Salesforce! 🤝 💙 
+
+AI doesn’t work without trusted data. The difference between intelligence and hallucination is clean, connected, trusted data. Informatica is the t...
+
+#6 | 7,146 likes | 134 comments | 799 shares
+URL: https://www.linkedin.com/posts/marcbenioff_agentforce-activity-7269552099120562178-IRGH?utm_source=combined_share_message&utm_medium=member_desktop&rcm=ACoAAEo3doABn0rI4q-5qRIcd-RIEjmwsAinWRs
+Date: 
+Content: The future of customer support and service is here! 
+
+At Salesforce, we pride ourselves on being Customer Zero for all of our products. So I’m excited to share that #Agentforce is now live on help.sal...
+
+#7 | 7,053 likes | 297 comments | 495 shares
+URL: https://www.linkedin.com/posts/marcbenioff_agentforce-activity-7454935151458934784-qJeM?utm_source=combined_share_message&utm_medium=member_desktop&rcm=ACoAAGK8lycB7RYSfVXRighr-4DUq73GASaV5ik
+Date: 
+Content: There has been a lot of talk about AI displacing entry-level talent, but I am seeing a lot of the opposite. In fact, Salesforce is hiring 1,000 new graduates and interns right now.  
+
+These are the pe...
+
+#8 | 6,613 likes | 207 comments | 683 shares
+URL: https://www.linkedin.com/posts/marcbenioff_salesforce-named-a-leader-in-latest-idc-marketscape-activity-7290045433148489729-InJZ?utm_source=combined_share_message&utm_medium=member_desktop&rcm=ACoAADgbtBcBgDObUiYqPxz896I8tDyk30wfqeU
+Date: 
+Content: Deepseek is now #1 on the AppStore, surpassing ChatGPT—no NVIDIA supercomputers or $100M budget needed. The real treasure of AI isn’t the UI or the model—they’ve become commodities. Just like oxygen f...
+
+#9 | 6,481 likes | 141 comments | 710 shares
+URL: https://www.linkedin.com/posts/marcbenioff_agentforce-activity-7301310615325683712-FlsM?utm_source=combined_share_message&utm_medium=member_desktop&rcm=ACoAAFsquNIBL-Bah7UT0aAl0gV3gz4HeyE43g0
+Date: 
+Content: FY25 was a record-breaking year for Salesforce. This has been the best quarter and the best year in our company’s history. 
+
+The results speak for themselves: FY26 revenue guidance surpassing $40 bill...
+
+#10 | 5,087 likes | 97 comments | 625 shares
+URL: https://www.linkedin.com/posts/marcbenioff_salesforces-agentforce-software-is-coming-activity-7384333557688758273-MKQG?utm_source=combined_share_message&utm_medium=member_desktop&rcm=ACoAACWcyokBXhZ3_XiOKwQKBXR6MLb-fun3aMA
+Date: 
+Content: Incredibly excited to announce our expanded partnership with OpenAI here at #DF25 — bringing Agentforce 360 and OpenAI frontier models together to power the next generation of employee and consumer ex...
+

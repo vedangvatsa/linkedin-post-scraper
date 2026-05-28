@@ -1,0 +1,29 @@
+{
+  "author_name": "Steve Roatch",
+  "author_profile_url": "https://www.linkedin.com/in/steveroatch?miniProfileUrn=urn%3Ali%3Afsd_profile%3AACoAAACK4EIBH_v0kHm1szYMQCg3iyaxK-yWM7k",
+  "author_headline": "CEO of 27Global",
+  "total_posts": 1,
+  "total_likes": 6,
+  "avg_likes": 6,
+  "max_likes": 6,
+  "posts_10k_plus": 0,
+  "posts_5k_plus": 0,
+  "post_types": {
+    "post": 1
+  },
+  "top_30_posts": [
+    {
+      "likes": 6,
+      "comments": 0,
+      "shares": 0,
+      "content": "Building agentic systems is bleeding edge work. Karthik's excellent assessment of the current state of AI Control Planes is a must read for anyone embarking on this journey.",
+      "post_type": "post",
+      "has_image": false,
+      "has_video": false,
+      "posted_date": "2026-05-27T17:44:42.369Z"
+    }
+  ],
+  "all_content_snippets": [
+    "Building agentic systems is bleeding edge work. Karthik's excellent assessment of the current state of AI Control Planes is a must read for anyone embarking on this journey."
+  ]
+}

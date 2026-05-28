@@ -1,0 +1,51 @@
+{
+  "author_name": "Future of Gaming",
+  "author_profile_url": "https://www.linkedin.com/company/future-of-gaming-com/posts",
+  "author_headline": "93 followers",
+  "total_posts": 3,
+  "total_likes": 2,
+  "avg_likes": 0,
+  "max_likes": 1,
+  "posts_10k_plus": 0,
+  "posts_5k_plus": 0,
+  "post_types": {
+    "post": 3
+  },
+  "top_30_posts": [
+    {
+      "likes": 1,
+      "comments": 0,
+      "shares": 0,
+      "content": "Location-based gaming has been stuck in a rut since 2016. ImagineAR, Inc. thinks they have a solution.\n\nThe problem: Pokemon Go proved massive market demand exists for location-based gameplay. But most successors failed because they treated location as a gimmick rather than a meaningful game mechanic.\n\nSpawn something at a GPS coordinate. Walk to a landmark to unlock content. Claim territory by physically visiting locations.\n\nThese mechanics get boring quickly because location doesn't affect the game's story or progression in meaningful ways. It's just a requirement to access content that could exist anywhere.\n\nTheir approach tackles this through narrative integration. Location determines not just what appears, but why it appears and how it changes the story. Real-world conditions create narrative causality instead of just content availability.\n\nThe technical barriers are finally lowering in 2026. Mobile hardware supports real-time data integration, AR platforms are emerging, and the i",
+      "post_type": "post",
+      "has_image": false,
+      "has_video": false,
+      "posted_date": "2026-05-26T04:00:49.488Z"
+    },
+    {
+      "likes": 1,
+      "comments": 0,
+      "shares": 0,
+      "content": "8 gaming patents were granted last week across 7 companies, from cloud infrastructure to player-facing camera tech.\n\nTencent received 2 patents: one offloads cutscene delivery to dedicated servers to free up GPU resources during gameplay, and another automatically pairs game livestreamers battling each other so audiences can watch both perspectives simultaneously. Las Vegas Sands patented a server-side validation system that replays client action logs to detect cheating and bugs by comparing game state models in real-time.\n\nRiot Games patented dynamic skill ranking that adjusts player ratings based on in-game events rather than just wins and losses. Microsoft patented a 3D visual editor for interactive videos and games, letting creators edit camera nodes and paths without deep scripting knowledge. Roblox patented camera-to-avatar mapping that syncs real user head movements to 3D avatars using facial landmark detection on mobile devices. Netflix patented second-screen tech that converts",
+      "post_type": "post",
+      "has_image": false,
+      "has_video": false,
+      "posted_date": "2026-05-25T14:45:01.600Z"
+    },
+    {
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "content": "New IP from SONY INTERACTIVE ENTERTAINMENT LLC creates interesting pipeline challenges for PlayStation studios.\n\nThe company filed a patent for dynamic collectible-driven content that tracks real-world user engagement and modifies in-game rewards accordingly. Sounds clever until you're the studio implementing it.\n\nThe integration challenge: First-party and licensed developers would need content pipelines capable of ingesting external engagement data (event attendance, physical activity, purchases) and generating personalized rewards dynamically. That's meaningful complexity added to content design and QA workflows.\n\nEvery real-world activity trigger needs corresponding in-game content variants. Every dynamic reward needs testing across different player engagement profiles. Your content production scale just multiplied.\n\nThe tradeoff for studios: Richer player engagement and potential differentiation on PlayStation's platform versus significantly more complex development and testing req",
+      "post_type": "post",
+      "has_image": false,
+      "has_video": false,
+      "posted_date": "2026-05-26T10:01:03.391Z"
+    }
+  ],
+  "all_content_snippets": [
+    "Location-based gaming has been stuck in a rut since 2016. ImagineAR, Inc. thinks they have a solution.\n\nThe problem: Pokemon Go proved massive market demand exists for location-based gameplay. But most successors failed because they treated location as a gimmick rather than a meaningful game mechani",
+    "8 gaming patents were granted last week across 7 companies, from cloud infrastructure to player-facing camera tech.\n\nTencent received 2 patents: one offloads cutscene delivery to dedicated servers to free up GPU resources during gameplay, and another automatically pairs game livestreamers battling e",
+    "New IP from SONY INTERACTIVE ENTERTAINMENT LLC creates interesting pipeline challenges for PlayStation studios.\n\nThe company filed a patent for dynamic collectible-driven content that tracks real-world user engagement and modifies in-game rewards accordingly. Sounds clever until you're the studio im"
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "author_name": "Peddireddy Geetha Charan",
+  "author_profile_url": "https://www.linkedin.com/in/peddireddy-geetha-charan-4839bb351?miniProfileUrn=urn%3Ali%3Afsd_profile%3AACoAAFfkQ-MBqbpuxyYcSL1cOYEydeWJpCIL4CM",
+  "author_headline": "Computer Science & Al DataScience Student | Aspiring Data Engineer, & MLOps Engineer | Passionate About Data & Al Solutions",
+  "total_posts": 1,
+  "total_likes": 2,
+  "avg_likes": 2,
+  "max_likes": 2,
+  "posts_10k_plus": 0,
+  "posts_5k_plus": 0,
+  "post_types": {
+    "post": 1
+  },
+  "top_30_posts": [
+    {
+      "likes": 2,
+      "comments": 0,
+      "shares": 0,
+      "content": "🚀 Tech Skills to Learn in 2026: A Guide for B.Tech Students & Freshers  \n\nThe tech industry is evolving faster than ever. From Generative AI to Cloud-Native MLOps, companies now expect practical, project-driven skills.  \n\nHere’s what’s trending in 2026:  \n- 🤖 Generative AI & LLMs → LangChain, Hugging Face, RAG pipelines  \n- 📊 Modern Data Engineering → Snowflake, BigQuery, dbt, Delta Lake  \n- ☁️ Cloud-Native & MLOps → Kubernetes, MLflow, Terraform  \n- 🔐 Applied Cybersecurity → Zero Trust, AI-driven threat detection  \n- 🌐 AI + Web Development → Next.js, GraphQL, AI-powered apps  \n- 🪙 Blockchain & Web3 → Smart contracts, Layer-2 scaling  \n- 🕶️ Spatial Computing & AI XR → Unity, Unreal, AI-driven 3D modeling  \n\n💡 Beginner Roadmap:  \n1️⃣ Year 1–2 → Python + SQL + GitHub basics  \n2️⃣ Year 3–4 → Pick a domain, build 2–3 strong projects  \n3️⃣ Final Year → Resume polish, mock interviews, internships  \n\n📌 Pro Tip: Depth > Breadth. Build projects, document your journey, and network through hackat",
+      "post_type": "post",
+      "has_image": true,
+      "has_video": false,
+      "posted_date": "2026-05-28T14:53:35.750Z"
+    }
+  ],
+  "all_content_snippets": [
+    "🚀 Tech Skills to Learn in 2026: A Guide for B.Tech Students & Freshers  \n\nThe tech industry is evolving faster than ever. From Generative AI to Cloud-Native MLOps, companies now expect practical, project-driven skills.  \n\nHere’s what’s trending in 2026:  \n- 🤖 Generative AI & LLMs → LangChain, Huggin"
+  ]
+}

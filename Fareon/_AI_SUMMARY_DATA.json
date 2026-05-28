@@ -1,0 +1,29 @@
+{
+  "author_name": "Fareon",
+  "author_profile_url": "https://www.linkedin.com/company/fareon/posts",
+  "author_headline": "",
+  "total_posts": 1,
+  "total_likes": 49,
+  "avg_likes": 49,
+  "max_likes": 49,
+  "posts_10k_plus": 0,
+  "posts_5k_plus": 0,
+  "post_types": {
+    "image": 1
+  },
+  "top_30_posts": [
+    {
+      "likes": 49,
+      "comments": 5,
+      "shares": 15,
+      "content": "BREAKING: Preprint from our first in human clinical trial now live.\n\nIn this triple blind, randomized controlled pilot study, Microtesla Magnetic Therapy (MMT) was evaluated in participants with moderate to severe cognitive impairment from Long Covid, as determined by a neuropsychological battery demonstrating objective impairment. MMT had an excellent safety profile and was associated with sustained, clinically meaningful improvements across cognitive domains including attention, processing speed, and memory, as well as depression and anxiety.\n\nThese findings add to a growing body of evidence that targeting neuroinflammation and oxidative stress may help restore cognitive function after infection related injury and other brain pathologies.\n\nWe are grateful to the investigators David Putrino and Jacqueline H. Becker, PhD, the extended Mount Sinai team, and the study participants. \n\nThis is an important first clinical step for a new class of noninvasive, biophysics based therapies desig",
+      "post_type": "image",
+      "has_image": true,
+      "has_video": false,
+      "posted_date": ""
+    }
+  ],
+  "all_content_snippets": [
+    "BREAKING: Preprint from our first in human clinical trial now live.\n\nIn this triple blind, randomized controlled pilot study, Microtesla Magnetic Therapy (MMT) was evaluated in participants with moderate to severe cognitive impairment from Long Covid, as determined by a neuropsychological battery de"
+  ]
+}

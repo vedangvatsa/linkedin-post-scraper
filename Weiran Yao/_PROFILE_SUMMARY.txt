@@ -1,0 +1,26 @@
+============================================================
+AUTHOR: Weiran Yao
+============================================================
+
+Profile URL:  https://www.linkedin.com/in/weiranyao?miniProfileUrn=urn%3Ali%3Afsd_profile%3AACoAAB5LMXoBvpSjjHtk7HQatx3eDUEFvmo7azo
+Profile ID:   weiranyao
+Headline:     Chief AI Officer @ actAVA.ai | Driving Health AI Innovation
+Avatar:       https://media.licdn.com/dms/image/v2/D5603AQF-Ywg2j4zZBQ/profile-displayphoto-crop_800_800/B56ZwdBZTaHAAI-/0/1770013433462?e=1781740800&v=beta&t=4tfivQ1npQC5v_trM-JD9CK-y6KwG22axLH6v6XOA4M
+
+Total Posts:  1
+Total Likes:  18
+Avg Likes:    18
+Max Likes:    18
+Posts 10k+:   0
+
+============================================================
+TOP 10 POSTS BY LIKES
+============================================================
+
+#1 | 18 likes | 2 comments | 1 shares
+URL: https://www.linkedin.com/posts/weiranyao_healthcareai-aiagents-machinelearning-activity-7465754429892313089-sv6W
+Date: 2026-05-28T13:22:43.096Z
+Content: I never expected to write a song about a benchmark.
+
+But this week we released CHI-Bench, world's first long-horizon healthcare AI agent benchmark. It's getting so viral in AI community! The response ...
+

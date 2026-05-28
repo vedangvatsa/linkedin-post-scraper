@@ -1,0 +1,29 @@
+{
+  "author_name": "The Hollywood Reporter",
+  "author_profile_url": "https://www.linkedin.com/company/hollywoodreporter/posts",
+  "author_headline": "",
+  "total_posts": 1,
+  "total_likes": 203,
+  "avg_likes": 203,
+  "max_likes": 203,
+  "posts_10k_plus": 0,
+  "posts_5k_plus": 0,
+  "post_types": {
+    "article": 1
+  },
+  "top_30_posts": [
+    {
+      "likes": 203,
+      "comments": 23,
+      "shares": 11,
+      "content": "Alex and Leila Hormozi, co-founders and managing partners of Acquisition dot com, a private equity firm, and CEO Sharran Srivatsaa have signed with Creative Artists Agency.",
+      "post_type": "article",
+      "has_image": false,
+      "has_video": false,
+      "posted_date": ""
+    }
+  ],
+  "all_content_snippets": [
+    "Alex and Leila Hormozi, co-founders and managing partners of Acquisition dot com, a private equity firm, and CEO Sharran Srivatsaa have signed with Creative Artists Agency."
+  ]
+}

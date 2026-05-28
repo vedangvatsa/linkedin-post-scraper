@@ -1,0 +1,29 @@
+{
+  "author_name": "Juan M. Lavista Ferres",
+  "author_profile_url": "https://www.linkedin.com/in/jlavista?miniProfileUrn=urn%3Ali%3Afs_miniProfile%3AACoAAADroQgBOyVv0XUf419jO6XnFy_qm5Guews",
+  "author_headline": "CVP and Chief Data Scientist at Microsoft",
+  "total_posts": 1,
+  "total_likes": 1441,
+  "avg_likes": 1441,
+  "max_likes": 1441,
+  "posts_10k_plus": 0,
+  "posts_5k_plus": 0,
+  "post_types": {
+    "image": 1
+  },
+  "top_30_posts": [
+    {
+      "likes": 1441,
+      "comments": 48,
+      "shares": 147,
+      "content": "Our hearts go out to everyone affected by the devastating fires in California.\nIn collaboration with Planet Labs, we leveraged our damage assessment AI models on high-resolution SkySat satellite imagery provided by Planet. This collaboration enabled us to map affected areas and generate critical insights to aid recovery efforts. These maps have been shared with organizations on the ground to assist in damage assessments and response planning.\n\nKey Findings from Los Angeles Imagery Analysis:\n\n17,835 buildings analyzed:\n\n6,251 are obscured by clouds, shadow, or smoke.\n9,229 are likely unaffected (as of 1/8, 2:21 PM PT).\n2,355 are likely affected by the fires.\n\nWe acknowledge that these fires are ongoing, and the presence of smoke and other obstructions may result in additional impacted buildings that are not yet detectable.\n\nThis analysis represents a portion of the Palisades fire; other fires in the region are not included in this assessment. While these insights offer a valuable initia",
+      "post_type": "image",
+      "has_image": true,
+      "has_video": false,
+      "posted_date": ""
+    }
+  ],
+  "all_content_snippets": [
+    "Our hearts go out to everyone affected by the devastating fires in California.\nIn collaboration with Planet Labs, we leveraged our damage assessment AI models on high-resolution SkySat satellite imagery provided by Planet. This collaboration enabled us to map affected areas and generate critical ins"
+  ]
+}

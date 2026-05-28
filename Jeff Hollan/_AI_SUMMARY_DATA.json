@@ -1,0 +1,29 @@
+{
+  "author_name": "Jeff Hollan",
+  "author_profile_url": "https://www.linkedin.com/in/jeffhollan?miniProfileUrn=urn%3Ali%3Afs_miniProfile%3AACoAAAZ1KCQB-SYq6s6wrO254fPW3wgZzPd4HkQ",
+  "author_headline": "Partner Director of Product @ Microsoft | Foundry Agents",
+  "total_posts": 1,
+  "total_likes": 777,
+  "avg_likes": 777,
+  "max_likes": 777,
+  "posts_10k_plus": 0,
+  "posts_5k_plus": 0,
+  "post_types": {
+    "linkedinVideo": 1
+  },
+  "top_30_posts": [
+    {
+      "likes": 777,
+      "comments": 71,
+      "shares": 101,
+      "content": "Here's another reason why Microsoft Foundry is the BEST platform in the world to build and run your agents: Our durable, long running agents come with Toolbox 🔨 \n\nToolbox allowed me to reduce input tokens 90%(!!) and significantly simplify the amount of code needed - all running in Foundry at cloud scale! ☁️\n\nCheck out the demo below to see it in action\n\n🔍 Progressive Disclosure means you only fill your context window with the tools needed (rolling out soon!)\n🧰 Govern and manage dozens of tools through a single endpoint\n🔐 Auth and protocols centralized and managed for you\n\nWould love to know what you are building in Foundry and happy to help however I can",
+      "post_type": "linkedinVideo",
+      "has_image": false,
+      "has_video": false,
+      "posted_date": ""
+    }
+  ],
+  "all_content_snippets": [
+    "Here's another reason why Microsoft Foundry is the BEST platform in the world to build and run your agents: Our durable, long running agents come with Toolbox 🔨 \n\nToolbox allowed me to reduce input tokens 90%(!!) and significantly simplify the amount of code needed - all running in Foundry at cloud "
+  ]
+}

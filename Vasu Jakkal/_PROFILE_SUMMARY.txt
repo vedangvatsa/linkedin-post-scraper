@@ -1,0 +1,24 @@
+============================================================
+AUTHOR: Vasu Jakkal
+============================================================
+
+Profile URL:  https://www.linkedin.com/in/vasu-jakkal?miniProfileUrn=urn%3Ali%3Afs_miniProfile%3AACoAAAAT9qgBWm18siZzLBKSQwMgB8e9nr12-zc
+Profile ID:   vasu-jakkal
+Headline:     CVP Microsoft Security | Board of Directors, Aptiv
+Avatar:       https://media.licdn.com/dms/image/v2/C5603AQEqUM5G6VAjAA/profile-displayphoto-shrink_800_800/profile-displayphoto-shrink_800_800/0/1659591435125?e=1781740800&v=beta&t=wWHeOsgIR5FErebb2k1XJlLqJF4jnk_pjdX0uT3Kmb0
+
+Total Posts:  1
+Total Likes:  1,286
+Avg Likes:    1,286
+Max Likes:    1,286
+Posts 10k+:   0
+
+============================================================
+TOP 10 POSTS BY LIKES
+============================================================
+
+#1 | 1,286 likes | 59 comments | 192 shares
+URL: https://www.linkedin.com/posts/vasu-jakkal_today-marks-a-new-chapter-for-defenders-everywhere-activity-7378792402779631616-rTui?utm_source=combined_share_message&utm_medium=member_desktop&rcm=ACoAAEEwhR8BmoWSRVBrwSVy1xrDQ-w28beKGSw
+Date: 
+Content: Today marks a new chapter for defenders everywhere. With the evolution of Microsoft Sentinel into a unified, AI-ready security platform and the launch of a no-code agent builder in Security Copilot, M...
+

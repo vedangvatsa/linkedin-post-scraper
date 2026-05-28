@@ -1,0 +1,30 @@
+============================================================
+AUTHOR: Ysonix Electronic
+============================================================
+
+Profile URL:  https://www.linkedin.com/company/ysonix-electronic/posts
+Profile ID:   
+Headline:     39 followers
+Avatar:       https://media.licdn.com/dms/image/v2/D560BAQGaia7WXffojw/company-logo_400_400/B56ZvFfkvoHAAY-/0/1768544947617?e=1781740800&v=beta&t=td-yegY_2dEvwceuER5Swb1cF58pCqMdksRKciHypfE
+
+Total Posts:  1
+Total Likes:  0
+Avg Likes:    0
+Max Likes:    0
+Posts 10k+:   0
+
+============================================================
+TOP 10 POSTS BY LIKES
+============================================================
+
+#1 | 0 likes | 0 comments | 0 shares
+URL: https://www.linkedin.com/posts/ysonix-electronic_semiconductor-electroniccomponents-stm32-activity-7465786506922831872-XgVh
+Date: 2026-05-28T15:30:10.856Z
+Content: 🔥 Top Trending Components 
+Demand continues to grow across embedded and industrial applications.
+Featured hot parts:
+⚡ STM32F103C8T6
+⚡ STM32F405RGT6
+⚡ W25Q128JVSIQ / W25Q64JVSSIQ
+⚡ MT41K256M16TW-107 I...
+

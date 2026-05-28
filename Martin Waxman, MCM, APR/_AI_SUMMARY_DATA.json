@@ -1,0 +1,29 @@
+{
+  "author_name": "Martin Waxman, MCM, APR",
+  "author_profile_url": "https://www.linkedin.com/in/martinwaxman?miniProfileUrn=urn%3Ali%3Afs_miniProfile%3AACoAAACNSKIBwODuVolIoTSjRL4oPAGPVsauO_E",
+  "author_headline": "Generative AI Strategy Consultant | Custom AI Training for Corporate Clients | 500k+ Newsletter Author | LinkedIn Learning Courses on Generative AI",
+  "total_posts": 1,
+  "total_likes": 4,
+  "avg_likes": 4,
+  "max_likes": 4,
+  "posts_10k_plus": 0,
+  "posts_5k_plus": 0,
+  "post_types": {
+    "article": 1
+  },
+  "top_30_posts": [
+    {
+      "likes": 4,
+      "comments": 0,
+      "shares": 1,
+      "content": "Why does #generativeai act so bizarre and go off the rails? Some of that is due to the way its prediction algorithms are trained. And some is due to strange human requests. Interesting perspective from NYTimes writer Cade Metz.",
+      "post_type": "article",
+      "has_image": false,
+      "has_video": false,
+      "posted_date": ""
+    }
+  ],
+  "all_content_snippets": [
+    "Why does #generativeai act so bizarre and go off the rails? Some of that is due to the way its prediction algorithms are trained. And some is due to strange human requests. Interesting perspective from NYTimes writer Cade Metz."
+  ]
+}

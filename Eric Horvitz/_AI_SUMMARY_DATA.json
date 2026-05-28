@@ -1,0 +1,41 @@
+{
+  "author_name": "Eric Horvitz",
+  "author_profile_url": "https://www.linkedin.com/in/erichorvitz?miniProfileUrn=urn%3Ali%3Afs_miniProfile%3AACoAAAArMBABGTGzAwJOTiGEXMpEayGaJ0BHeSg",
+  "author_headline": "Chief Scientific Officer of Microsoft",
+  "total_posts": 2,
+  "total_likes": 1239,
+  "avg_likes": 619,
+  "max_likes": 974,
+  "posts_10k_plus": 0,
+  "posts_5k_plus": 0,
+  "post_types": {
+    "article": 1,
+    "text": 1
+  },
+  "top_30_posts": [
+    {
+      "likes": 974,
+      "comments": 53,
+      "shares": 90,
+      "content": "Fabulous to see Google, Meta, and Open AI embrace Content Credentials, the C2PA digital media provenance standard.",
+      "post_type": "article",
+      "has_image": false,
+      "has_video": false,
+      "posted_date": ""
+    },
+    {
+      "likes": 265,
+      "comments": 26,
+      "shares": 25,
+      "content": "Some background & discussion on the Paraphrase Project, just published in Science. Behind-the-scenes on the project, including a podcast episode I was invited to host, featuring reflections from several members of the team—Bruce Wittmann, Tessa Alexanian & James Diggans. And I’ve shared my thoughts on the disclosure dilemma in a blog post linked here.\n\nFull paper available here: https://aka.ms/AAy5e9c",
+      "post_type": "text",
+      "has_image": false,
+      "has_video": false,
+      "posted_date": ""
+    }
+  ],
+  "all_content_snippets": [
+    "Fabulous to see Google, Meta, and Open AI embrace Content Credentials, the C2PA digital media provenance standard.",
+    "Some background & discussion on the Paraphrase Project, just published in Science. Behind-the-scenes on the project, including a podcast episode I was invited to host, featuring reflections from several members of the team—Bruce Wittmann, Tessa Alexanian & James Diggans. And I’ve shared my thoughts "
+  ]
+}

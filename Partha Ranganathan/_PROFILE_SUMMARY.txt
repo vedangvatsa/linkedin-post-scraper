@@ -1,0 +1,26 @@
+============================================================
+AUTHOR: Partha Ranganathan
+============================================================
+
+Profile URL:  https://www.linkedin.com/in/partharanganathan?miniProfileUrn=urn%3Ali%3Afsd_profile%3AACoAAAAxEk0B7zWfjYkEKVpnOjNRpPPIxsguMYc
+Profile ID:   partharanganathan
+Headline:     VP, Engineering Fellow at Google; ACM/IEEE Fellow
+Avatar:       https://media.licdn.com/dms/image/v2/D5603AQGK2kk3BuyVow/profile-displayphoto-shrink_800_800/profile-displayphoto-shrink_800_800/0/1714066919597?e=1781740800&v=beta&t=oLyas8FEcmqcBnfcEo25vtIVbwHbGSWTkXtuM7A7sbI
+
+Total Posts:  1
+Total Likes:  159
+Avg Likes:    159
+Max Likes:    159
+Posts 10k+:   0
+
+============================================================
+TOP 10 POSTS BY LIKES
+============================================================
+
+#1 | 159 likes | 8 comments | 5 shares
+URL: https://www.linkedin.com/posts/partharanganathan_scientistone-towards-human-level-autonomous-activity-7465466893580206080-rTy9
+Date: 2026-05-27T18:20:09.097Z
+Content: The era of the fully autonomous AI research agent has arrived, but it brings a critical challenge: How do we establish verifiable trust in machine-driven discovery?
+
+AI agents are scaling past simple ...
+

@@ -1,0 +1,24 @@
+============================================================
+AUTHOR: Arvind Shyamsundar
+============================================================
+
+Profile URL:  https://www.linkedin.com/in/arvindsh?miniProfileUrn=urn%3Ali%3Afsd_profile%3AACoAAAL-48UBZNoqlF7GKMsWtsQFUK84xmmFYYY
+Profile ID:   arvindsh
+Headline:     Product Manager at Microsoft working on #AzureSQL
+Avatar:       
+
+Total Posts:  1
+Total Likes:  24
+Avg Likes:    24
+Max Likes:    24
+Posts 10k+:   0
+
+============================================================
+TOP 10 POSTS BY LIKES
+============================================================
+
+#1 | 24 likes | 1 comments | 6 shares
+URL: https://www.linkedin.com/posts/arvindsh_sqlserver-githubcopilot-ssms-activity-7465104886720819200-sa4S
+Date: 2026-05-26T18:21:39.936Z
+Content: I highly recommend taking a look at Vivek's work. His videos on troubleshooting and tuning #MicrosoftSQL #SQLServer #AzureSQL are top-notch. With #AI and #GitHub #Copilot in #SSMS added to his toolbox...
+

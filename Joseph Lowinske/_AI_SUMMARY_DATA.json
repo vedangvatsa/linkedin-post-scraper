@@ -1,0 +1,29 @@
+{
+  "author_name": "Joseph Lowinske",
+  "author_profile_url": "https://www.linkedin.com/in/josephlowinske?miniProfileUrn=urn%3Ali%3Afsd_profile%3AACoAABIouRMBxKOVJpvM2E2zhzArAR05ndqQXs8",
+  "author_headline": "AI Automation Advisor for Finance & Accounting teams stuck in the AI Rework Loop",
+  "total_posts": 1,
+  "total_likes": 0,
+  "avg_likes": 0,
+  "max_likes": 0,
+  "posts_10k_plus": 0,
+  "posts_5k_plus": 0,
+  "post_types": {
+    "post": 1
+  },
+  "top_30_posts": [
+    {
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "content": "If you're a finance leader with a mandate to bring AI automation to your organization, burn the following word into your mind:\n\nHarnesses\n\nSimply put, harnesses are the mechanisms which describe the rules which govern a workflow — the sequence of events, who has permission to execute which actions, audit trails, verification, and all other policies your organization or team operates under — expressed as the code which runs inside an AI agent.\n\nGlenn Hopper’s brilliant article is a must read, as it articulates an exquisitely clear vision of the technological architecture which is required for modern finance teams to move beyond AI pilots which fail to launch and half-baked automations which cause rework and break team trust.\n\nBut the challenges implied by this architecture are not trivial. Creating an adequate description of your org and team rules which pertain to a particular workflow — explicit and implicit — is HARD. Properly translating these rules into a technological architecture",
+      "post_type": "post",
+      "has_image": false,
+      "has_video": false,
+      "posted_date": "2026-05-28T17:01:56.942Z"
+    }
+  ],
+  "all_content_snippets": [
+    "If you're a finance leader with a mandate to bring AI automation to your organization, burn the following word into your mind:\n\nHarnesses\n\nSimply put, harnesses are the mechanisms which describe the rules which govern a workflow — the sequence of events, who has permission to execute which actions, "
+  ]
+}

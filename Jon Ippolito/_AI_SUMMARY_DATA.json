@@ -1,0 +1,29 @@
+{
+  "author_name": "Jon Ippolito",
+  "author_profile_url": "https://www.linkedin.com/in/jonippolito?miniProfileUrn=urn%3Ali%3Afsd_profile%3AACoAAAOOPLMByR1tgHcKmXpwvehMR5znqNQXRGY",
+  "author_headline": "Professor of New Media, Director of Digital Curation at University of Maine",
+  "total_posts": 1,
+  "total_likes": 37,
+  "avg_likes": 37,
+  "max_likes": 37,
+  "posts_10k_plus": 0,
+  "posts_5k_plus": 0,
+  "post_types": {
+    "post": 1
+  },
+  "top_30_posts": [
+    {
+      "likes": 37,
+      "comments": 36,
+      "shares": 3,
+      "content": "The latest OpenAI and Anthropic models made “best practices” prompting techniques obsolete. What does this mean for AI literacy?\n\nClaims of downgraded performance with GPT-5.5 and Claude 4.7 last month now seem to be due to outdated prompting habits. The new advice from AI labs:\n\n1. Omit redundancies. Gone are the days when you could juice the output with “Don’t hallucinate!” or “You MUST output CSV rather than Excel, JSON, or Markdown.” The new models are more attentive to prompts—which is good—but will also attend to extra words like “hallucinate” and “Excel”—which is bad. (See George Lakoff’s “Don’t Think of an Elephant!”)\n\n2. Specify the outcome, not the process. Don’t say “think step-by-step” or “first read the documentation.” Ask for the deliverable instead: “Create an interactive graph that lets students adjust temperature, volume, and pressure for an ideal gas.” Name the destination and let the model choose the route.\n\n3. Control length by describing the output. Claude 4.7 cali",
+      "post_type": "post",
+      "has_image": true,
+      "has_video": false,
+      "posted_date": "2026-05-26T16:45:04.363Z"
+    }
+  ],
+  "all_content_snippets": [
+    "The latest OpenAI and Anthropic models made “best practices” prompting techniques obsolete. What does this mean for AI literacy?\n\nClaims of downgraded performance with GPT-5.5 and Claude 4.7 last month now seem to be due to outdated prompting habits. The new advice from AI labs:\n\n1. Omit redundancie"
+  ]
+}

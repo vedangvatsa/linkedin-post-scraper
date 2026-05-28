@@ -1,0 +1,29 @@
+{
+  "author_name": "Weiran Yao",
+  "author_profile_url": "https://www.linkedin.com/in/weiranyao?miniProfileUrn=urn%3Ali%3Afsd_profile%3AACoAAB5LMXoBvpSjjHtk7HQatx3eDUEFvmo7azo",
+  "author_headline": "Chief AI Officer @ actAVA.ai | Driving Health AI Innovation",
+  "total_posts": 1,
+  "total_likes": 18,
+  "avg_likes": 18,
+  "max_likes": 18,
+  "posts_10k_plus": 0,
+  "posts_5k_plus": 0,
+  "post_types": {
+    "post": 1
+  },
+  "top_30_posts": [
+    {
+      "likes": 18,
+      "comments": 2,
+      "shares": 1,
+      "content": "I never expected to write a song about a benchmark.\n\nBut this week we released CHI-Bench, world's first long-horizon healthcare AI agent benchmark. It's getting so viral in AI community! The response was something we genuinely didn't see coming. It gets shared by Hugging Face, Alibaba's ModelScope, Stanford Artificial Intelligence Laboratory (SAIL) and many leading AI researchers & engineers like Clem Delangue 🤗, Quentin Gallouédec, Sanmi Koyejo, Caiming Xiong, Eric Xing. Also it resonates with so many healthcare workers 🏥 in U.S.\n\nIt's ranking 5th out of 1M on HuggingFace trending datasets 🎉  \n\n75 𝙧𝙚𝙖𝙡 𝙝𝙚𝙖𝙡𝙩𝙝𝙘𝙖𝙧𝙚 𝙬𝙤𝙧𝙠𝙛𝙡𝙤𝙬𝙨, 200+ 𝙈𝘾𝙋 𝙩𝙤𝙤𝙡𝙨, 𝙩𝙝𝙧𝙚𝙚 𝙙𝙤𝙢𝙖𝙞𝙣𝙨 (𝙥𝙧𝙞𝙤𝙧 𝙖𝙪𝙩𝙝, 𝙪𝙩𝙞𝙡𝙞𝙯𝙖𝙩𝙞𝙤𝙣 𝙢𝙖𝙣𝙖𝙜𝙚𝙢𝙚𝙣𝙩, 𝙘𝙖𝙧𝙚 𝙢𝙖𝙣𝙖𝙜𝙚𝙢𝙚𝙣𝙩).\n\nSo the team did the only reasonable thing: we made it a song.\n\n2:58. \"we're testing every agent's soul\". \n \nThe lyrics are accurate. Best frontier agent of Anthropic OpenAI Google DeepMind clears 28%. Best open-source agent Z.ai: 18%. Apache 2.0, so the floor only goes up from her",
+      "post_type": "post",
+      "has_image": false,
+      "has_video": false,
+      "posted_date": "2026-05-28T13:22:43.096Z"
+    }
+  ],
+  "all_content_snippets": [
+    "I never expected to write a song about a benchmark.\n\nBut this week we released CHI-Bench, world's first long-horizon healthcare AI agent benchmark. It's getting so viral in AI community! The response was something we genuinely didn't see coming. It gets shared by Hugging Face, Alibaba's ModelScope, "
+  ]
+}

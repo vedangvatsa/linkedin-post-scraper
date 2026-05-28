@@ -1,0 +1,29 @@
+{
+  "author_name": "Spiros Xanthos",
+  "author_profile_url": "https://www.linkedin.com/in/spiros?miniProfileUrn=urn%3Ali%3Afs_miniProfile%3AACoAAAAu-IgBvyIUAMwCJkWxYSNyzzF-iJDwWOU",
+  "author_headline": "Founder and CEO at Resolve AI 🤖",
+  "total_posts": 1,
+  "total_likes": 1419,
+  "avg_likes": 1419,
+  "max_likes": 1419,
+  "posts_10k_plus": 0,
+  "posts_5k_plus": 0,
+  "post_types": {
+    "linkedinVideo": 1
+  },
+  "top_30_posts": [
+    {
+      "likes": 1419,
+      "comments": 452,
+      "shares": 146,
+      "content": "Excited to share that we are launching Resolve AI and announcing our $35M Seed round, led by Greylock, with participation from Unusual Ventures and an exceptional group of angel investors.\n\nOur first product is an AI Production Engineer that autonomously resolves alerts and incidents and handles operational tasks, improving reliability and freeing up engineers to focus on building.\n\nThis is the second time Mayank and I are building a company together. We met 20 years ago in grad school at UIUC and have been working together since 2012. Since then, we’ve built multiple generations of development and observability tools in startups and large companies, and helped create impactful open-source projects like OpenTelemetry. Along the way, we've worked with some incredible people—this is actually the third time that five of our founding team members are working together–and we’ve also added many new folks with diverse experiences.\n\nResolve AI is deployed in several customer production environ",
+      "post_type": "linkedinVideo",
+      "has_image": false,
+      "has_video": false,
+      "posted_date": ""
+    }
+  ],
+  "all_content_snippets": [
+    "Excited to share that we are launching Resolve AI and announcing our $35M Seed round, led by Greylock, with participation from Unusual Ventures and an exceptional group of angel investors.\n\nOur first product is an AI Production Engineer that autonomously resolves alerts and incidents and handles ope"
+  ]
+}

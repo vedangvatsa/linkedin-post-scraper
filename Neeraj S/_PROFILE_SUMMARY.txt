@@ -1,0 +1,28 @@
+============================================================
+AUTHOR: Neeraj S.
+============================================================
+
+Profile URL:  https://www.linkedin.com/in/neerajsabharwal?miniProfileUrn=urn%3Ali%3Afsd_profile%3AACoAAAG0KyEBVUflM4Z1igsHo6Sgr82uYEChMdw
+Profile ID:   neerajsabharwal
+Headline:     10x AI Adoption starts with Responsible AI | Co Founder Trust3 AI | Investor | Trader
+Avatar:       https://media.licdn.com/dms/image/v2/D5603AQEjG-MS2kUMZg/profile-displayphoto-shrink_800_800/B56ZQdDsNdGsAc-/0/1735654295145?e=1781740800&v=beta&t=vbnTZz4No3rqACEMFdn8KpoQYvSucaCS8UVTKicqOx0
+
+Total Posts:  1
+Total Likes:  154
+Avg Likes:    154
+Max Likes:    154
+Posts 10k+:   0
+
+============================================================
+TOP 10 POSTS BY LIKES
+============================================================
+
+#1 | 154 likes | 10 comments | 0 shares
+URL: https://www.linkedin.com/posts/neerajsabharwal_there-is-no-ai-without-data-there-is-no-activity-7464703332306083840-pSt0
+Date: 2026-05-25T15:46:01.903Z
+Content: There is no AI without Data
+
+There is no AI ROI without Trust
+
+Everyone’s staring at GPUs and data pipelines. The mis-priced layer is programmable privacy: the tokens and proofs that decide what your ...
+

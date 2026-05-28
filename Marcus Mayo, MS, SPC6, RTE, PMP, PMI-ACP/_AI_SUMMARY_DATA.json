@@ -1,0 +1,29 @@
+{
+  "author_name": "Marcus Mayo, MS, SPC6, RTE, PMP, PMI-ACP",
+  "author_profile_url": "https://www.linkedin.com/in/marcusmayo?miniProfileUrn=urn%3Ali%3Afsd_profile%3AACoAAAIg4d0B6_Ytn96GDbug1K0ba6DsuoNW3Iw",
+  "author_headline": "Director, AI Product Strategy & Governance | Former IBM | Author, UNDETECTED Series | Enterprise AI, MLOps & Data Platforms | Building Responsible AI Solutions",
+  "total_posts": 1,
+  "total_likes": 0,
+  "avg_likes": 0,
+  "max_likes": 0,
+  "posts_10k_plus": 0,
+  "posts_5k_plus": 0,
+  "post_types": {
+    "post": 1
+  },
+  "top_30_posts": [
+    {
+      "likes": 0,
+      "comments": 0,
+      "shares": 0,
+      "content": "A particular kind of post is going viral right now: a product leader builds a personal AI system. One command, full daily briefing. Auto-updating stakeholder pages. Dozens of custom skills. The setups are genuinely impressive.\n\nThe architecture is real. I built something similar.\n\nBut the viral version consistently skips the part that matters most: the people posting these are often building on platforms they're sanctioned to build on. The boundaries are handled by their position. Most people don't have that — and for them, capability-first is a liability waiting to surface.\n\nThe fix is an architecture that builds the boundaries before the features.\n\nToday's article lays out the practical four-layer version — and what the viral one leaves out.\n\nWhat would change if you designed the boundaries before the features?\n\n#AIProductManagement #ProductManagement #SystemDesign #AITools",
+      "post_type": "post",
+      "has_image": false,
+      "has_video": false,
+      "posted_date": "2026-05-28T13:53:24.440Z"
+    }
+  ],
+  "all_content_snippets": [
+    "A particular kind of post is going viral right now: a product leader builds a personal AI system. One command, full daily briefing. Auto-updating stakeholder pages. Dozens of custom skills. The setups are genuinely impressive.\n\nThe architecture is real. I built something similar.\n\nBut the viral vers"
+  ]
+}

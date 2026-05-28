@@ -1,0 +1,41 @@
+{
+  "author_name": "Ben Casnocha",
+  "author_profile_url": "https://www.linkedin.com/in/bencasnocha?miniProfileUrn=urn%3Ali%3Afs_miniProfile%3AACoAAAAKESkBLv5kp5umlpjfQcTni8ZO4zRujsM",
+  "author_headline": "Entrepreneur. Investor. Author.",
+  "total_posts": 2,
+  "total_likes": 350,
+  "avg_likes": 175,
+  "max_likes": 260,
+  "posts_10k_plus": 0,
+  "posts_5k_plus": 0,
+  "post_types": {
+    "image": 1,
+    "article": 1
+  },
+  "top_30_posts": [
+    {
+      "likes": 260,
+      "comments": 39,
+      "shares": 6,
+      "content": "It was an honor to have two legendary entrepreneurs, investors, and big thinkers in conversation with each other and with Village Global founders in New York City the other day. In times of tremendous uncertainty, both Reid Hoffman and Ray Dalio emphasized the importance of emotional fortitude.\n\nRay said we are in Stage 6 of what he’s termed the Big Cycle: “There is great disorder arising from being in a period in which there are no rules, might is right, and there is a clash of great powers.” \n\nHow do you learn how to hold  onto the handlebar as you ride the rollercoaster of markets and life? How do you become more comfortable with uncertainty, with not knowing? \n\nIs this -- emotional fortitude, comfort with uncertainty -- one of the most important meta skills / emotional dispositions for humans to develop in the age of AI and geopolitical dislocation?\n\nThose are the questions I'm still thinking about.",
+      "post_type": "image",
+      "has_image": true,
+      "has_video": false,
+      "posted_date": ""
+    },
+    {
+      "likes": 90,
+      "comments": 4,
+      "shares": 3,
+      "content": "From first money in at pre-seed, to $1.6B valuation... our 10th unicorn at Village Global! Congrats to Chris Power and Team Hadrian: \"Hadrian said it will use the new funding to accelerate factory expansion, scale workforce training programs, and continue investing in automation, AI-driven tooling, and real-time manufacturing intelligence. The company’s model, which it describes as 'Factories as a Service,' is aimed at producing mission-critical components, assemblies, and full product lines with higher throughput and reliability as demand for domestic capacity increases.\"",
+      "post_type": "article",
+      "has_image": false,
+      "has_video": false,
+      "posted_date": ""
+    }
+  ],
+  "all_content_snippets": [
+    "It was an honor to have two legendary entrepreneurs, investors, and big thinkers in conversation with each other and with Village Global founders in New York City the other day. In times of tremendous uncertainty, both Reid Hoffman and Ray Dalio emphasized the importance of emotional fortitude.\n\nRay",
+    "From first money in at pre-seed, to $1.6B valuation... our 10th unicorn at Village Global! Congrats to Chris Power and Team Hadrian: \"Hadrian said it will use the new funding to accelerate factory expansion, scale workforce training programs, and continue investing in automation, AI-driven tooling, "
+  ]
+}

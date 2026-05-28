@@ -1,0 +1,41 @@
+{
+  "author_name": "Ginni Rometty",
+  "author_profile_url": "https://www.linkedin.com/in/ginnirometty?miniProfileUrn=urn%3Ali%3Afs_miniProfile%3AACoAADNzOVsB5MWZSPLzmHKcAKOfxrJXghiMEpQ",
+  "author_headline": "Former Chairman and CEO of IBM, Co-Chair at SkillsRight, Author of Good Power.",
+  "total_posts": 2,
+  "total_likes": 423,
+  "avg_likes": 211,
+  "max_likes": 316,
+  "posts_10k_plus": 0,
+  "posts_5k_plus": 0,
+  "post_types": {
+    "image": 1,
+    "text": 1
+  },
+  "top_30_posts": [
+    {
+      "likes": 316,
+      "comments": 14,
+      "shares": 12,
+      "content": "I’m looking forward to joining Thrive Global and Arianna Huffington for a conversation on how we can use #GoodPower to create meaningful change in our lives, work, and world. Register to join us: https://bit.ly/3ZtqKum",
+      "post_type": "image",
+      "has_image": true,
+      "has_video": false,
+      "posted_date": ""
+    },
+    {
+      "likes": 107,
+      "comments": 3,
+      "shares": 2,
+      "content": "I met Guy Kawasaki last year when I joined him on his Remarkable People podcast, and while he wanted to talk about me, I actually found him to be the remarkable one! Guy has an insatiable curiosity which makes him what I call an “Olympic Learner” - which is reflected in his book about growth, grit, and grace - a book full of lessons learned for us all.",
+      "post_type": "text",
+      "has_image": false,
+      "has_video": false,
+      "posted_date": ""
+    }
+  ],
+  "all_content_snippets": [
+    "I’m looking forward to joining Thrive Global and Arianna Huffington for a conversation on how we can use #GoodPower to create meaningful change in our lives, work, and world. Register to join us: https://bit.ly/3ZtqKum",
+    "I met Guy Kawasaki last year when I joined him on his Remarkable People podcast, and while he wanted to talk about me, I actually found him to be the remarkable one! Guy has an insatiable curiosity which makes him what I call an “Olympic Learner” - which is reflected in his book about growth, grit, "
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "author_name": "Benoit Berthoux",
+  "author_profile_url": "https://www.linkedin.com/in/benoitberthoux?miniProfileUrn=urn%3Ali%3Afs_miniProfile%3AACoAAABM0dkBCnVzUms64-narYKvVdQKiDzu2uY",
+  "author_headline": "Co-Founder @ Mindy",
+  "total_posts": 1,
+  "total_likes": 481,
+  "avg_likes": 481,
+  "max_likes": 481,
+  "posts_10k_plus": 0,
+  "posts_5k_plus": 0,
+  "post_types": {
+    "image": 1
+  },
+  "top_30_posts": [
+    {
+      "likes": 481,
+      "comments": 20,
+      "shares": 9,
+      "content": "Everyone calls it the SaaSpocalypse. The data keeps saying \"it depends.\"\n\na16z just dropped a panel of stable software spenders. HubSpot has the biggest YoY median increase across the board. Figma grew 25%+ among top buyers. Two companies everyone assumed were dead to AI, doing just fine.\nThe actual pattern isn't \"AI kills SaaS.\" It's stratification. Companies that shipped AI into their product early are pulling away. The rest are watching budgets tighten and pretending it's macro.\n\n71% of CIOs say systems integrators are the most exposed line item. Not core SaaS. Not the incumbents who actually built.\n\nThe question was never \"does AI disrupt software.\" It was always \"which teams can ship fast enough.\" Turns out that's a company-by-company bet, not a category one.\nhttps://lnkd.in/gKgHSbEx",
+      "post_type": "image",
+      "has_image": true,
+      "has_video": false,
+      "posted_date": ""
+    }
+  ],
+  "all_content_snippets": [
+    "Everyone calls it the SaaSpocalypse. The data keeps saying \"it depends.\"\n\na16z just dropped a panel of stable software spenders. HubSpot has the biggest YoY median increase across the board. Figma grew 25%+ among top buyers. Two companies everyone assumed were dead to AI, doing just fine.\nThe actual"
+  ]
+}

@@ -1,0 +1,26 @@
+============================================================
+AUTHOR: Jon Ippolito
+============================================================
+
+Profile URL:  https://www.linkedin.com/in/jonippolito?miniProfileUrn=urn%3Ali%3Afsd_profile%3AACoAAAOOPLMByR1tgHcKmXpwvehMR5znqNQXRGY
+Profile ID:   jonippolito
+Headline:     Professor of New Media, Director of Digital Curation at University of Maine
+Avatar:       https://media.licdn.com/dms/image/v2/C4D03AQHIvx88VA8F1w/profile-displayphoto-shrink_800_800/profile-displayphoto-shrink_800_800/0/1516772875691?e=1781740800&v=beta&t=JnqSJfhoB9NAtRdMtFhMbddcGIBwroR46OVydRDG_Xo
+
+Total Posts:  1
+Total Likes:  37
+Avg Likes:    37
+Max Likes:    37
+Posts 10k+:   0
+
+============================================================
+TOP 10 POSTS BY LIKES
+============================================================
+
+#1 | 37 likes | 36 comments | 3 shares
+URL: https://www.linkedin.com/posts/jonippolito_the-latest-openai-and-anthropic-models-made-activity-7465080578325991424--GqR
+Date: 2026-05-26T16:45:04.363Z
+Content: The latest OpenAI and Anthropic models made “best practices” prompting techniques obsolete. What does this mean for AI literacy?
+
+Claims of downgraded performance with GPT-5.5 and Claude 4.7 last mont...
+

@@ -1,0 +1,29 @@
+{
+  "author_name": "RNIB",
+  "author_profile_url": "https://www.linkedin.com/company/rnib/posts",
+  "author_headline": "39,637 followers",
+  "total_posts": 1,
+  "total_likes": 1283,
+  "avg_likes": 1283,
+  "max_likes": 1283,
+  "posts_10k_plus": 0,
+  "posts_5k_plus": 0,
+  "post_types": {
+    "post": 1
+  },
+  "top_30_posts": [
+    {
+      "likes": 1283,
+      "comments": 153,
+      "shares": 205,
+      "content": "🚨 This is a very important message about LinkedIn carousels. Swipe through to read. \n\nNot had much luck? \n\nThat’s how it feels to be a screen reader user on LinkedIn, browsing carousel after carousel. Only getting part of the story, or none at all, and feeling like you’re missing something. \n\nWhy is this? Well, when you upload a gallery of images to LinkedIn, you may have noticed that it gives you an option to add alt text to each picture. This is a description that a screen reader reads, so a blind or partially sighted person knows what’s being shown. \n\nCarousels are uploaded as a PDF. When you create a PDF, you flatten all of the text and imagery, so it’s no longer accessible to a screen reader. And when you upload them, LinkedIn doesn’t give the option to add a description. \n\nSo, what should you do? \n\nWell, the first option is to opt for more accessible formats, like imagery with alt text, or a simple text-based post. We know you all love your carousels though, so we’ve got a couple",
+      "post_type": "post",
+      "has_image": true,
+      "has_video": false,
+      "posted_date": "2026-05-27T09:49:04.991Z"
+    }
+  ],
+  "all_content_snippets": [
+    "🚨 This is a very important message about LinkedIn carousels. Swipe through to read. \n\nNot had much luck? \n\nThat’s how it feels to be a screen reader user on LinkedIn, browsing carousel after carousel. Only getting part of the story, or none at all, and feeling like you’re missing something. \n\nWhy is"
+  ]
+}

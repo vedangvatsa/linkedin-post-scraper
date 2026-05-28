@@ -1,0 +1,40 @@
+{
+  "author_name": "TED Conferences",
+  "author_profile_url": "https://www.linkedin.com/company/ted-conferences/posts",
+  "author_headline": "",
+  "total_posts": 2,
+  "total_likes": 17261,
+  "avg_likes": 8630,
+  "max_likes": 14055,
+  "posts_10k_plus": 1,
+  "posts_5k_plus": 1,
+  "post_types": {
+    "linkedinVideo": 2
+  },
+  "top_30_posts": [
+    {
+      "likes": 14055,
+      "comments": 345,
+      "shares": 2874,
+      "content": "\"Happiness comes and goes. But when life is really good and when things are really bad, having meaning gives you something to hold on to.\"",
+      "post_type": "linkedinVideo",
+      "has_image": false,
+      "has_video": false,
+      "posted_date": ""
+    },
+    {
+      "likes": 3206,
+      "comments": 101,
+      "shares": 447,
+      "content": "Be honest: Do you keep your phone under your pillow, next to your bed or far away from the bedroom at night??\n\nWatch Arianna Huffington's full talk on why you need to prioritize your sleep to succeed: http://t.ted.com/ySvRCQL",
+      "post_type": "linkedinVideo",
+      "has_image": false,
+      "has_video": false,
+      "posted_date": ""
+    }
+  ],
+  "all_content_snippets": [
+    "\"Happiness comes and goes. But when life is really good and when things are really bad, having meaning gives you something to hold on to.\"",
+    "Be honest: Do you keep your phone under your pillow, next to your bed or far away from the bedroom at night??\n\nWatch Arianna Huffington's full talk on why you need to prioritize your sleep to succeed: http://t.ted.com/ySvRCQL"
+  ]
+}

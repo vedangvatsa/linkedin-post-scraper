@@ -1,0 +1,77 @@
+============================================================
+AUTHOR: Mustafa Suleyman
+============================================================
+
+Profile URL:  https://www.linkedin.com/in/mustafa-suleyman?miniProfileUrn=urn%3Ali%3Afs_miniProfile%3AACoAAA9eyYUBh9JQIB19tmDanxKjRK9p8Nw4FrY
+Profile ID:   mustafa-suleyman
+Headline:     CEO, Microsoft AI
+Avatar:       https://media.licdn.com/dms/image/v2/D4E03AQH__Hh7CEcg-A/profile-displayphoto-shrink_800_800/B4EZcSqB4VHsAc-/0/1748364697584?e=1781740800&v=beta&t=WmeuPeUXtCSqRSmV9-_otON2qwNH_lixqYNdgtz2cCs
+
+Total Posts:  13
+Total Likes:  32,590
+Avg Likes:    2,506
+Max Likes:    6,639
+Posts 10k+:   0
+
+============================================================
+TOP 10 POSTS BY LIKES
+============================================================
+
+#1 | 6,639 likes | 232 comments | 705 shares
+URL: https://www.linkedin.com/posts/ugcPost-7246901724731314176-uAe-?utm_source=combined_share_message&utm_medium=member_desktop&rcm=ACoAAC_ljigBFvhn56YoZGdxoUnN9NKI3l-Akak
+Date: 
+Content: Today we are launching our refreshed Copilot experience! Please do have a look, download and enjoy! (Learn more on the Microsoft blog: https://aka.ms/AAs91bn) As we roll this out, I wanted to get down...
+
+#2 | 4,378 likes | 262 comments | 476 shares
+URL: https://www.linkedin.com/posts/activity-7366877447541166080-m-jH?utm_source=combined_share_message&utm_medium=member_desktop&rcm=ACoAACiquzIBVPCJOcn9Bc2jgkPFZKTiIkIij9Y
+Date: 
+Content: Excited to share a first look from the lab at Microsoft AI. Meet our first two in-house models: MAI-Voice-1 and MAI-1-preview.
+ 
+MAI-Voice-1: hard to be impartial here, but it's the most expressive an...
+
+#3 | 3,492 likes | 557 comments | 385 shares
+URL: https://www.linkedin.com/posts/activity-7392199434807443457-snvo?utm_source=combined_share_message&utm_medium=member_desktop&rcm=ACoAAFUQ1rMBnKlItCJqYGL9C_CMNFJq6uTG0hc
+Date: 
+Content: Here’s a question that’s not getting the attention it deserves: what kind of AI does the world really want? I think it's probably the most important question of our time. For several years now, progre...
+
+#4 | 3,110 likes | 289 comments | 469 shares
+URL: https://www.linkedin.com/posts/ugcPost-7387146050576379905-zVb_?utm_source=combined_share_message&utm_medium=member_desktop&rcm=ACoAADR2tr0BSG8tIEQfMMtX8P1rjBuxrA1SAiM
+Date: 
+Content: All of today's Copilot announcements boil down to one core idea: we're betting on humanist AI. An AI that always puts humans first.
+ 
+AI that's social instead of isolating.
+ 
+AI that helps you connect...
+
+#5 | 2,668 likes | 218 comments | 95 shares
+URL: https://www.linkedin.com/posts/activity-7269791184003252224-Oz33?utm_source=combined_share_message&utm_medium=member_desktop&rcm=ACoAAClWnr4BBrO_mw76-XTP-m4Q_5h3vnI4fdY
+Date: 
+Content: I look forward to Bill's book list every year, so it's a pinch-me moment to see The Coming Wave on there! Teenage Mustafa, doing homework (well, mostly browsing the web) on a Windows computer, would n...
+
+#6 | 2,328 likes | 132 comments | 185 shares
+URL: https://www.linkedin.com/posts/ugcPost-7383593959404720128-fAlH?utm_source=combined_share_message&utm_medium=member_desktop&rcm=ACoAACaQac4B7smk15K3Q6ejc5vfuuolWlq_AmU
+Date: 
+Content: Meet our third Microsoft AI model: MAI-Image-1! #9 on LMArena, striking an impressive balance of generation speed and quality. Excited to keep refining + climbing the leaderboard from here. We're just...
+
+#7 | 2,297 likes | 97 comments | 221 shares
+URL: https://www.linkedin.com/posts/ugcPost-7270482433580445696-qj68?utm_source=combined_share_message&utm_medium=member_desktop&rcm=ACoAAC_NOXkB4T0aE4RjNdO72ipp-h4Ixun64U4
+Date: 
+Content: Maybe you shouldn't play favorites with features, but Copilot Vision is an update I've been excited about since day one. It's the first AI experience of its kind—now you can show, not tell, AI what yo...
+
+#8 | 2,130 likes | 269 comments | 284 shares
+URL: https://www.linkedin.com/posts/ugcPost-7437856664071909376-6RBv?utm_source=combined_share_message&utm_medium=member_desktop&rcm=ACoAADVqL6ABuhGEisVhkg1t_SbJfTWFU5e0hQE
+Date: 
+Content: We're approaching the dawn of medical superintelligence - the moment when affordable, world-class medical knowledge and support is at your fingertips whenever you need it.
+ 
+I think people are still u...
+
+#9 | 1,556 likes | 181 comments | 105 shares
+URL: https://www.linkedin.com/posts/activity-7411444810303295488-ByeI?utm_source=combined_share_message&utm_medium=member_desktop&rcm=ACoAAFhLF2wBwkJ_DbB-aWKA77KfD4J0nhoY02c
+Date: 
+Content: Healthcare is one of the greatest challenges our world faces - and it's one Bill Gates and I are both incredibly passionate about. I recently got to sit down with him on BBC to talk about the future o...
+
+#10 | 1,547 likes | 130 comments | 109 shares
+URL: https://www.linkedin.com/posts/ugcPost-7391542854675906560-e8zO?utm_source=combined_share_message&utm_medium=member_desktop&rcm=ACoAAFUQ1rMBnKlItCJqYGL9C_CMNFJq6uTG0hc
+Date: 
+Content: New launch for you to play with this week! Our latest homegrown model, MAI-Image-1, just shipped in Bing Image Creator and Copilot Labs so more people can test it out and create - and feel just how fa...
+

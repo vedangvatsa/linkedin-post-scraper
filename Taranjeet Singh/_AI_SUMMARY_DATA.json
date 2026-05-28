@@ -1,0 +1,29 @@
+{
+  "author_name": "Taranjeet Singh",
+  "author_profile_url": "https://www.linkedin.com/in/taranjeet7114?miniProfileUrn=urn%3Ali%3Afs_miniProfile%3AACoAAAw4hdMBi95QLeBHFLqIK80UVh1OC5LCDIU",
+  "author_headline": "Mem0 CEO | Memory for AI Agents",
+  "total_posts": 1,
+  "total_likes": 485,
+  "avg_likes": 485,
+  "max_likes": 485,
+  "posts_10k_plus": 0,
+  "posts_5k_plus": 0,
+  "post_types": {
+    "text": 1
+  },
+  "top_30_posts": [
+    {
+      "likes": 485,
+      "comments": 66,
+      "shares": 8,
+      "content": "Bigger context windows are making the memory problem worse, not better.\n\nWhen GPT-4 launched with 8K context, developers had to be selective about what they included. That forced good memory design (i.e. extract what matters, discard the noise).\n\nNow with 200K+ context windows, I see developers dumping entire conversation histories into every call. It's expensive, slow, and teaches the model nothing about what's actually important.\n\nReal memory isn't about storage capacity. It's about salience, relevance, and intelligent forgetting.\n\nHumans don't remember every word from every conversation. We remember the important parts, the emotional moments, the decisions that mattered. And that selective memory is what makes us smarter over time, not just better informed.\n\nYour AI needs to learn what to forget as much as what to remember.\n\nThat's why at Mem0 we focus on extraction and consolidation, not just context stuffing. 91% latency reduction and 90% token savings compared to full context are",
+      "post_type": "text",
+      "has_image": false,
+      "has_video": false,
+      "posted_date": ""
+    }
+  ],
+  "all_content_snippets": [
+    "Bigger context windows are making the memory problem worse, not better.\n\nWhen GPT-4 launched with 8K context, developers had to be selective about what they included. That forced good memory design (i.e. extract what matters, discard the noise).\n\nNow with 200K+ context windows, I see developers dump"
+  ]
+}

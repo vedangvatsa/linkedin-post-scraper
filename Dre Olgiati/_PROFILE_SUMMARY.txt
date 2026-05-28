@@ -1,0 +1,24 @@
+============================================================
+AUTHOR: Dre Olgiati
+============================================================
+
+Profile URL:  https://www.linkedin.com/in/andreaolgiati?miniProfileUrn=urn%3Ali%3Afs_miniProfile%3AACoAAACIMykBKOmRw2sRUku7tRv-3og15NsLI9A
+Profile ID:   andreaolgiati
+Headline:     Engineering @Meta - former DE at LinkedIn, SPE at AWS
+Avatar:       https://media.licdn.com/dms/image/v2/D5603AQHbXK4ONAXiqA/profile-displayphoto-shrink_400_400/profile-displayphoto-shrink_400_400/0/1716343809163?e=1781740800&v=beta&t=060VY1XmmagGfCJQS81leacjJPrpdHptmuRLqh25fNQ
+
+Total Posts:  1
+Total Likes:  239
+Avg Likes:    239
+Max Likes:    239
+Posts 10k+:   0
+
+============================================================
+TOP 10 POSTS BY LIKES
+============================================================
+
+#1 | 239 likes | 9 comments | 16 shares
+URL: https://www.linkedin.com/posts/andreaolgiati_360brew-a-decoder-only-foundation-model-activity-7290515988020649984-gRuP?utm_source=combined_share_message&utm_medium=member_desktop&rcm=ACoAAFjYP_cBgq5oikFRy29mtR2t-BhcVxV6YQw
+Date: 
+Content: Our 360Brew paper is out - a Foundational Model for Recommendations and Ranking. Shoutout to the amazing people that made this happen: Hamed Firooz, Souvik Ghosh and the rest of the team. It truly too...
+

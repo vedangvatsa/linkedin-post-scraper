@@ -1,0 +1,29 @@
+{
+  "author_name": "Aayush Chaudhary",
+  "author_profile_url": "https://www.linkedin.com/in/aayush96?miniProfileUrn=urn%3Ali%3Afsd_profile%3AACoAABVCdPgBE4OFF9fJnZce6qHj3ciRFJodwdw",
+  "author_headline": "arailabs.ai | We’re Hiring!",
+  "total_posts": 1,
+  "total_likes": 25,
+  "avg_likes": 25,
+  "max_likes": 25,
+  "posts_10k_plus": 0,
+  "posts_5k_plus": 0,
+  "post_types": {
+    "post": 1
+  },
+  "top_30_posts": [
+    {
+      "likes": 25,
+      "comments": 5,
+      "shares": 2,
+      "content": "Meta quietly released a foundation model that predicts how the human brain responds to video, audio, and language.\n\nWe ran a small experiment to see how it holds up in the wild\nOne Hitwicket (Metasports Interactive) ad. Five variations. Similar edit, same length. Only the first 3 seconds of the hook change.\n\nThen we let TRIBE v2 score predicted attention, emotion, buying propensity, and cognitive overload.\n\nThe lowest-scoring hook: Gautam Gambhir.\n\nFor anyone outside Indian cricket, Gambhir is the head coach of the national team and a walking think piece. Put him in front of an Indian cricket audience and the room shifts.\n\nTRIBE saw a man's face. Mid attention. Mid arousal. Bottom of the leaderboard.\n\nThe model is technically working: it ranked the more viral hook variations higher based on predicted brain activity. It is simply predicting the average fMRI response of the study group.\n\nIndian Premier League India fans are not in that distribution curious to see. It's an average respons",
+      "post_type": "post",
+      "has_image": false,
+      "has_video": false,
+      "posted_date": "2026-05-28T11:45:20.019Z"
+    }
+  ],
+  "all_content_snippets": [
+    "Meta quietly released a foundation model that predicts how the human brain responds to video, audio, and language.\n\nWe ran a small experiment to see how it holds up in the wild\nOne Hitwicket (Metasports Interactive) ad. Five variations. Similar edit, same length. Only the first 3 seconds of the hook"
+  ]
+}

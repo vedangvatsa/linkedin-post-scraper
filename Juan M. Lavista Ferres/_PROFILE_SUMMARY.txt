@@ -1,0 +1,25 @@
+============================================================
+AUTHOR: Juan M. Lavista Ferres
+============================================================
+
+Profile URL:  https://www.linkedin.com/in/jlavista?miniProfileUrn=urn%3Ali%3Afs_miniProfile%3AACoAAADroQgBOyVv0XUf419jO6XnFy_qm5Guews
+Profile ID:   jlavista
+Headline:     CVP and Chief Data Scientist at Microsoft
+Avatar:       https://media.licdn.com/dms/image/v2/C5603AQGF7Bw7Rlfz3Q/profile-displayphoto-shrink_800_800/profile-displayphoto-shrink_800_800/0/1623266305543?e=1781740800&v=beta&t=y8PKUxc5Ux1UqrKBzfYxTgmpgVczsDS5yYSZe50MFMo
+
+Total Posts:  1
+Total Likes:  1,441
+Avg Likes:    1,441
+Max Likes:    1,441
+Posts 10k+:   0
+
+============================================================
+TOP 10 POSTS BY LIKES
+============================================================
+
+#1 | 1,441 likes | 48 comments | 147 shares
+URL: https://www.linkedin.com/posts/jlavista_our-hearts-go-out-to-everyone-affected-by-activity-7283234111329128449-sHiI?utm_source=combined_share_message&utm_medium=member_desktop&rcm=ACoAAFRikiYBS2-2G4O4WUoa3CckCT7jAEDbkMU
+Date: 
+Content: Our hearts go out to everyone affected by the devastating fires in California.
+In collaboration with Planet Labs, we leveraged our damage assessment AI models on high-resolution SkySat satellite image...
+

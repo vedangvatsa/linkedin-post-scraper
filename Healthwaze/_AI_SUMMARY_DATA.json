@@ -1,0 +1,41 @@
+{
+  "author_name": "Healthwaze",
+  "author_profile_url": "https://www.linkedin.com/company/healthwaze/posts",
+  "author_headline": "",
+  "total_posts": 2,
+  "total_likes": 4,
+  "avg_likes": 2,
+  "max_likes": 4,
+  "posts_10k_plus": 0,
+  "posts_5k_plus": 0,
+  "post_types": {
+    "article": 1,
+    "": 1
+  },
+  "top_30_posts": [
+    {
+      "likes": 4,
+      "comments": 0,
+      "shares": 1,
+      "content": "Hematology/Oncology Position in Tampa.  Join a team of physicians that offer comprehensive cancer services to their patients in the community.  Apply today to be considered!\n\n#hematologyoncology #oncology #oncologist #physicianjobs",
+      "post_type": "article",
+      "has_image": false,
+      "has_video": false,
+      "posted_date": ""
+    },
+    {
+      "likes": 0,
+      "comments": 0,
+      "shares": 1,
+      "content": "We're #hiring a new Internal Medicine Physician in Rapid City, South Dakota. Apply today or share this post with your network.",
+      "post_type": "",
+      "has_image": false,
+      "has_video": false,
+      "posted_date": ""
+    }
+  ],
+  "all_content_snippets": [
+    "Hematology/Oncology Position in Tampa.  Join a team of physicians that offer comprehensive cancer services to their patients in the community.  Apply today to be considered!\n\n#hematologyoncology #oncology #oncologist #physicianjobs",
+    "We're #hiring a new Internal Medicine Physician in Rapid City, South Dakota. Apply today or share this post with your network."
+  ]
+}

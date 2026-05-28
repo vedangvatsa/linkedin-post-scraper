@@ -1,0 +1,164 @@
+{
+  "author_name": "Mustafa Suleyman",
+  "author_profile_url": "https://www.linkedin.com/in/mustafa-suleyman?miniProfileUrn=urn%3Ali%3Afs_miniProfile%3AACoAAA9eyYUBh9JQIB19tmDanxKjRK9p8Nw4FrY",
+  "author_headline": "CEO, Microsoft AI",
+  "total_posts": 13,
+  "total_likes": 32590,
+  "avg_likes": 2506,
+  "max_likes": 6639,
+  "posts_10k_plus": 0,
+  "posts_5k_plus": 1,
+  "post_types": {
+    "linkedinVideo": 3,
+    "image": 6,
+    "document": 1,
+    "article": 3
+  },
+  "top_30_posts": [
+    {
+      "likes": 6639,
+      "comments": 232,
+      "shares": 705,
+      "content": "Today we are launching our refreshed Copilot experience! Please do have a look, download and enjoy! (Learn more on the Microsoft blog: https://aka.ms/AAs91bn) As we roll this out, I wanted to get down some of the wider context behind what Microsoft is building.  \n\nWe’re living through a technological paradigm shift. In a few short years, our computers have learned to speak our languages, to see what we see and hear what we hear.  \n \nYet technology for its own sake counts for nothing. What matters is how it feels to people and how it impacts societies. It’s about how it changes lives, opens doors, expands minds, and relieves pressure. I think it’s important that in doing all of this, getting stuck right into the technical weeds, that we don’t lose sight, not just of what we are building, but why we are building it. \n \nAt Microsoft AI, we are creating an AI companion for everyone.  \n \nI truly believe we can create a calmer, more helpful and supportive era of technology, quite unlike anyt",
+      "post_type": "linkedinVideo",
+      "has_image": false,
+      "has_video": false,
+      "posted_date": ""
+    },
+    {
+      "likes": 4378,
+      "comments": 262,
+      "shares": 476,
+      "content": "Excited to share a first look from the lab at Microsoft AI. Meet our first two in-house models: MAI-Voice-1 and MAI-1-preview.\n \nMAI-Voice-1: hard to be impartial here, but it's the most expressive and natural voice generation model I've ever used. It's also lightning-fast, generating a full minute of audio in less than a second on a single GPU, making it one of the most efficient speech systems on the market. Been loving it in Copilot Daily and Podcasts (already shipped), and you can test it out as a brand-new Copilot Labs experience here too: https://lnkd.in/eRVH76fE\n \nMAI-1-preview: our first foundation model trained end-to-end in house. We've begun public testing on LMArena, a popular platform for community model evaluation. We’re excited to collect early feedback and learn more about where the model performs well and how we can make it better.\n \nThis is just the tip of the iceberg. We have big ambitions for where we go next - not just on model advancements, but also orchestrating ",
+      "post_type": "image",
+      "has_image": true,
+      "has_video": false,
+      "posted_date": ""
+    },
+    {
+      "likes": 3492,
+      "comments": 557,
+      "shares": 385,
+      "content": "Here’s a question that’s not getting the attention it deserves: what kind of AI does the world really want? I think it's probably the most important question of our time. For several years now, progress has been phenomenal. If AGI is often seen as the point at which an AI can match human performance at all tasks, then superintelligence is when it can go far beyond that performance.\n \nInstead of endlessly debating capabilities or timing, it's time to think hard about the purpose of technology, what we want from it, what its limitations should be, and how we’re going to ensure this incredible tech always benefits humanity.\n \nAt Microsoft AI, we’re working towards Humanist Superintelligence (HSI): incredibly advanced AI capabilities that always work for, in service of, people and humanity more generally. We think of it as systems that are problem-oriented and tend towards the domain specific. Not an unbounded and unlimited entity with high degrees of autonomy – but AI that is carefully ca",
+      "post_type": "image",
+      "has_image": true,
+      "has_video": false,
+      "posted_date": ""
+    },
+    {
+      "likes": 3110,
+      "comments": 289,
+      "shares": 469,
+      "content": "All of today's Copilot announcements boil down to one core idea: we're betting on humanist AI. An AI that always puts humans first.\n \nAI that's social instead of isolating.\n \nAI that helps you connect with your real-world relationships, instead of roleplaying romance.\n \nAI that supports to show up in the real world, instead of pulling you away from it.\n \nAI that helps bring out the best in us, not the worst.\n \nBecause AI should work for humans. Never the other way around.\n \nLots more hot takes and product updates at our Copilot Sessions event this morning, but a few highlights:\n \nCopilot Groups: Invite up to 32 friends, classmates, or teammates to a shared conversation and brainstorm, co-write, plan, or study together. Copilot will keep everyone on the same page by summarizing threads, proposing options, tallying votes, and splitting tasks.\n \nMico: A super expressive, customizable visual character - one that can listen, react, and even change colors if you opt in. And there may or may ",
+      "post_type": "document",
+      "has_image": false,
+      "has_video": false,
+      "posted_date": ""
+    },
+    {
+      "likes": 2668,
+      "comments": 218,
+      "shares": 95,
+      "content": "I look forward to Bill's book list every year, so it's a pinch-me moment to see The Coming Wave on there! Teenage Mustafa, doing homework (well, mostly browsing the web) on a Windows computer, would never imagine Bill Gates reading his book—let alone recommending it.\n\nI especially appreciate his callout on the intertwined future of biotechnology and AI—the latter has often overshadowed the former, at least in conversations about the book, but I'm excited about the power of the two combined to create a better future. Now it's up to us to help realize that better future: shaping this wave to achieve the best of its potential and address its accompanying risks.",
+      "post_type": "article",
+      "has_image": false,
+      "has_video": false,
+      "posted_date": ""
+    },
+    {
+      "likes": 2328,
+      "comments": 132,
+      "shares": 185,
+      "content": "Meet our third Microsoft AI model: MAI-Image-1! #9 on LMArena, striking an impressive balance of generation speed and quality. Excited to keep refining + climbing the leaderboard from here. We're just getting started.\nhttps://lnkd.in/eJ-YxHrE",
+      "post_type": "image",
+      "has_image": true,
+      "has_video": false,
+      "posted_date": ""
+    },
+    {
+      "likes": 2297,
+      "comments": 97,
+      "shares": 221,
+      "content": "Maybe you shouldn't play favorites with features, but Copilot Vision is an update I've been excited about since day one. It's the first AI experience of its kind—now you can show, not tell, AI what you want help with in real time as you scroll. The goal is less time explaining yourself and more helpful interactions, all with privacy and control. \n\nWe've been working with a small group of early testers, and today we're rolling it out via Copilot Labs to get more feedback. I'm excited to hear from users how we can make Vision better, plus get inspired by the creative ways they use it. One I'm borrowing from an early tester—chess coaching! (I could use the help.) Another one we tried out in the video below, and more details on today's blog: https://lnkd.in/eDNAhB9F",
+      "post_type": "linkedinVideo",
+      "has_image": false,
+      "has_video": false,
+      "posted_date": ""
+    },
+    {
+      "likes": 2130,
+      "comments": 269,
+      "shares": 284,
+      "content": "We're approaching the dawn of medical superintelligence - the moment when affordable, world-class medical knowledge and support is at your fingertips whenever you need it.\n \nI think people are still underestimating how profound this transformation is going to be. Today we're announcing Copilot Health, enabling users to connect all their EHR records and wearable data in a secure, private health space that Copilot can analyze and reason about to provide personalized insights and proactive nudges.\n \nYou choose what information to connect - from hospital lab results to your fitness tracker - and Copilot Health applies medical intelligence to surface easy to understand, personalized insights that you can actually act on.\n \nIt's a dedicated space to bring your personal health data together in a single profile, including:\n- Activity, sleep, and vital trends from 50+ wearable devices, including Apple Health, Oura, Fitbit and many more\n- Health records from 50,000+ U.S. hospital and health syst",
+      "post_type": "linkedinVideo",
+      "has_image": false,
+      "has_video": false,
+      "posted_date": ""
+    },
+    {
+      "likes": 1556,
+      "comments": 181,
+      "shares": 105,
+      "content": "Healthcare is one of the greatest challenges our world faces - and it's one Bill Gates and I are both incredibly passionate about. I recently got to sit down with him on BBC to talk about the future of healthcare and the role AI will play, and the interview just went live. \n \nFrom Bill: \"These AI advances are the one reason that, even in the face of these aid cuts, I think we'll be able to continue to make huge progress. More innovation is taking place now, accelerated by AI than any time in history.\"\n \nIf we get this right, the prize could be incredible. And to reach that potential, we need to be asking one question at every step of the way. As I told Bill, \"the purpose of technology is to serve humanity, and that's the test that we have to keep repeatedly putting it to.\"\n \nFor both of us, healthcare is one of the places it can serve humanity most.\n \nFull interview out now, starting at 1:51:30: https://lnkd.in/eeedAqGQ",
+      "post_type": "article",
+      "has_image": false,
+      "has_video": false,
+      "posted_date": ""
+    },
+    {
+      "likes": 1547,
+      "comments": 130,
+      "shares": 109,
+      "content": "New launch for you to play with this week! Our latest homegrown model, MAI-Image-1, just shipped in Bing Image Creator and Copilot Labs so more people can test it out and create - and feel just how fast it is.\n\nIf you want some inspiration for your first prompt, during our testing, the team found a few areas where the model really excels:\n- artistic lighting and photorealistic detail, like a textured blanket or looking through raindrops on a window\n- great at generating food, from spaghetti to birthday cake\n- nature scenes, like a forest or desert or mossy garden\n\nFor pure image generation: you can go to town at https://lnkd.in/epQrMgsh, right from the Bing search bar, or with the Bing mobile app.\n\nTo add a visual to custom audio: use Story Mode at https://lnkd.in/ezJiw9qd and the model will generate you a unique image to go along with your story\n\nGive it a go and drop your creations below- plus let us know if you find any other winning subjects we haven't uncovered yet. 🖼️\n\nMAI-Image-",
+      "post_type": "image",
+      "has_image": true,
+      "has_video": false,
+      "posted_date": ""
+    },
+    {
+      "likes": 1053,
+      "comments": 85,
+      "shares": 107,
+      "content": "Introducing MAI-Image-2.5 - ranked third on the Arena.AI text-to-image leaderboard. Read more: https://lnkd.in/gz-Kd_iR\n\nIt’s our strongest image model yet and a real step change in quality, delivering major improvements in text rendering, cartoon generation and commercial imagery.\n\nMAI-Image-2.5 performs where you need it most. Words are sharper. Layouts hold together better. Scenes feel more deliberate. Brand-forward visuals come through with more polish.\nWith Build round the corner, there's so much more to come from the Microsoft AI team. \n\nTry MAI-Image-2.5 today on Arena.ai. Also coming to the MAI Playground and Microsoft Foundry next week.",
+      "post_type": "image",
+      "has_image": true,
+      "has_video": false,
+      "posted_date": ""
+    },
+    {
+      "likes": 902,
+      "comments": 60,
+      "shares": 166,
+      "content": "Learning just leveled up: from now through October 31st, eligible college + university students can claim extra access to Copilot Podcasts, Deep Research, and Vision through a Microsoft 365 Personal subscription, free for 12 months. \n\nWhether you’re confused by calc or researching the Renaissance, Copilot is here to coach, help, and explain. Just a question away.\n\nOne year, one free subscription, countless lightbulb moments 💡\n\nRedeem (and read all the legal stuff) here: https://lnkd.in/e2e9eN67",
+      "post_type": "image",
+      "has_image": true,
+      "has_video": false,
+      "posted_date": ""
+    },
+    {
+      "likes": 490,
+      "comments": 43,
+      "shares": 20,
+      "content": "It's been a great week at Inflection AI, and an incredible year since founding the company last Spring.\n\nLast week we launched Inflection-1, our in-house large language model that's the best in the world for its compute class, surpassing the best from OpenAI, Meta, and Google DeepMind. https://lnkd.in/g95G75Da\n\nA few days ago we announced our partnership with NVIDIA and CoreWeave to build out the fastest performing AI training cluster in the world, as tested on the open source MLPerf benchmark.\n\nThen, yesterday we announced our new funding round of $1.3B led by existing investors Microsoft, Reid Hoffman, Eric Schmidt and Bill Gates, joined by NVIDIA. \n\nIt's an amazing privilege to be working in technology at a time like this. It couldn't be a more exciting and creative time to be building. We've worked really hard to assemble an awesome team and we're having a lot of fun. Please consider joining us. We are hiring across all roles!\n\nhttps://lnkd.in/gH4p2C6k",
+      "post_type": "article",
+      "has_image": false,
+      "has_video": false,
+      "posted_date": ""
+    }
+  ],
+  "all_content_snippets": [
+    "Today we are launching our refreshed Copilot experience! Please do have a look, download and enjoy! (Learn more on the Microsoft blog: https://aka.ms/AAs91bn) As we roll this out, I wanted to get down some of the wider context behind what Microsoft is building.  \n\nWe’re living through a technologica",
+    "Excited to share a first look from the lab at Microsoft AI. Meet our first two in-house models: MAI-Voice-1 and MAI-1-preview.\n \nMAI-Voice-1: hard to be impartial here, but it's the most expressive and natural voice generation model I've ever used. It's also lightning-fast, generating a full minute ",
+    "Here’s a question that’s not getting the attention it deserves: what kind of AI does the world really want? I think it's probably the most important question of our time. For several years now, progress has been phenomenal. If AGI is often seen as the point at which an AI can match human performance",
+    "All of today's Copilot announcements boil down to one core idea: we're betting on humanist AI. An AI that always puts humans first.\n \nAI that's social instead of isolating.\n \nAI that helps you connect with your real-world relationships, instead of roleplaying romance.\n \nAI that supports to show up i",
+    "I look forward to Bill's book list every year, so it's a pinch-me moment to see The Coming Wave on there! Teenage Mustafa, doing homework (well, mostly browsing the web) on a Windows computer, would never imagine Bill Gates reading his book—let alone recommending it.\n\nI especially appreciate his cal",
+    "Meet our third Microsoft AI model: MAI-Image-1! #9 on LMArena, striking an impressive balance of generation speed and quality. Excited to keep refining + climbing the leaderboard from here. We're just getting started.\nhttps://lnkd.in/eJ-YxHrE",
+    "Maybe you shouldn't play favorites with features, but Copilot Vision is an update I've been excited about since day one. It's the first AI experience of its kind—now you can show, not tell, AI what you want help with in real time as you scroll. The goal is less time explaining yourself and more help",
+    "We're approaching the dawn of medical superintelligence - the moment when affordable, world-class medical knowledge and support is at your fingertips whenever you need it.\n \nI think people are still underestimating how profound this transformation is going to be. Today we're announcing Copilot Healt",
+    "Healthcare is one of the greatest challenges our world faces - and it's one Bill Gates and I are both incredibly passionate about. I recently got to sit down with him on BBC to talk about the future of healthcare and the role AI will play, and the interview just went live. \n \nFrom Bill: \"These AI ad",
+    "New launch for you to play with this week! Our latest homegrown model, MAI-Image-1, just shipped in Bing Image Creator and Copilot Labs so more people can test it out and create - and feel just how fast it is.\n\nIf you want some inspiration for your first prompt, during our testing, the team found a ",
+    "Introducing MAI-Image-2.5 - ranked third on the Arena.AI text-to-image leaderboard. Read more: https://lnkd.in/gz-Kd_iR\n\nIt’s our strongest image model yet and a real step change in quality, delivering major improvements in text rendering, cartoon generation and commercial imagery.\n\nMAI-Image-2.5 pe",
+    "Learning just leveled up: from now through October 31st, eligible college + university students can claim extra access to Copilot Podcasts, Deep Research, and Vision through a Microsoft 365 Personal subscription, free for 12 months. \n\nWhether you’re confused by calc or researching the Renaissance, C",
+    "It's been a great week at Inflection AI, and an incredible year since founding the company last Spring.\n\nLast week we launched Inflection-1, our in-house large language model that's the best in the world for its compute class, surpassing the best from OpenAI, Meta, and Google DeepMind. https://lnkd."
+  ]
+}

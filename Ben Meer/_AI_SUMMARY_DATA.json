@@ -1,0 +1,40 @@
+{
+  "author_name": "Ben Meer",
+  "author_profile_url": "https://www.linkedin.com/in/benmeer?miniProfileUrn=urn%3Ali%3Afs_miniProfile%3AACoAAA4tsN0BH3DejAt87HPZrM_wK0SgrnMluP4",
+  "author_headline": "The Systems Guy • Follow me for systems on health, wealth, and free time ⚡ Cornell MBA • 2M+ audience",
+  "total_posts": 2,
+  "total_likes": 48399,
+  "avg_likes": 24199,
+  "max_likes": 43506,
+  "posts_10k_plus": 1,
+  "posts_5k_plus": 1,
+  "post_types": {
+    "document": 2
+  },
+  "top_30_posts": [
+    {
+      "likes": 43506,
+      "comments": 2026,
+      "shares": 4755,
+      "content": "If you want to reclaim 40 hrs/week (I’m not kidding), read this:",
+      "post_type": "document",
+      "has_image": false,
+      "has_video": false,
+      "posted_date": ""
+    },
+    {
+      "likes": 4893,
+      "comments": 359,
+      "shares": 517,
+      "content": "If you're prone to overthinking, read this:",
+      "post_type": "document",
+      "has_image": false,
+      "has_video": false,
+      "posted_date": ""
+    }
+  ],
+  "all_content_snippets": [
+    "If you want to reclaim 40 hrs/week (I’m not kidding), read this:",
+    "If you're prone to overthinking, read this:"
+  ]
+}

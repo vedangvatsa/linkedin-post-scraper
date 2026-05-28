@@ -1,0 +1,131 @@
+{
+  "author_name": "D-Link Europe",
+  "author_profile_url": "https://www.linkedin.com/company/dlinkeurope/posts",
+  "author_headline": "",
+  "total_posts": 10,
+  "total_likes": 210,
+  "avg_likes": 21,
+  "max_likes": 45,
+  "posts_10k_plus": 0,
+  "posts_5k_plus": 0,
+  "post_types": {
+    "image": 5,
+    "document": 2,
+    "linkedinVideo": 1,
+    "article": 2
+  },
+  "top_30_posts": [
+    {
+      "likes": 45,
+      "comments": 4,
+      "shares": 5,
+      "content": "It's the last day of MWC 2023! But there’s still time to see how we plan to transform how you manage businesses, streamline industrial IoT deployments and enhance smart home experiences. Visit us at 2A17MR in Hall 2 to find out more.\n\n#MWC #MWCBarcelona #DLink [Neil Patel]",
+      "post_type": "image",
+      "has_image": true,
+      "has_video": false,
+      "posted_date": ""
+    },
+    {
+      "likes": 32,
+      "comments": 2,
+      "shares": 2,
+      "content": "We are proud to announce that D-Link’s AQUILA PRO AI AX3000 Wi-Fi 6 smart mesh system has been honoured with the 2023 Good Design Award - a prestigious global design evaluation from Japan, known for recognizing products that enhance people's lives and society!\n \nBoth the M30 smart mesh router and MS30 Matter-compliant smart home gateway have been recognised for their elegant design. This acknowledgement is a testament to D-Link's commitment to user-centric design and its dedication to delivering high-speed, seamless, and reliable whole-home Wi-Fi solutions to eliminate common pain points faced by users.\n \nRead more here: https://lnkd.in/eT5NqzbE \n \nWe’d love to know what you think of the AQUILLA PRO AI series design - let us know in the comments!\n \n#AquillaProAI #WIFI #GoodDesignAwards",
+      "post_type": "image",
+      "has_image": true,
+      "has_video": false,
+      "posted_date": ""
+    },
+    {
+      "likes": 25,
+      "comments": 0,
+      "shares": 1,
+      "content": "For many, working from home still comes with complications. According to our own research, poor broadband is still causing issues for hybrid workers, with over half of those surveyed listing it as a challenge to productivity.\n\nDespite these challenges, many simple technology changes haven’t yet been made, with just one-quarter (25%) having upgraded their router since the beginning of 2020 and only 17% changing broadband providers to combat connectivity challenges.\n\nSee what else we found out, below.\n\n#HybridWorking #HybridHacks #Productivity",
+      "post_type": "document",
+      "has_image": false,
+      "has_video": false,
+      "posted_date": ""
+    },
+    {
+      "likes": 24,
+      "comments": 0,
+      "shares": 5,
+      "content": "Embrace the power of lightning-fast 5G connectivity with D-Link's 5G/LTE Outdoor CPE. This device unlocks the potential of next-generation networks, offering seamless internet access and enhanced productivity. Say goodbye to slow speeds and hello to 5G. Explore the possibilities: https://lnkd.in/eXurDB5q \n\n#5G #LTE #Connectivity",
+      "post_type": "image",
+      "has_image": true,
+      "has_video": false,
+      "posted_date": ""
+    },
+    {
+      "likes": 22,
+      "comments": 1,
+      "shares": 3,
+      "content": "Have you considered how 5G can help your business? D-Link's 5G/LTE Outdoor CPE delivers high-speed 5G connectivity in outdoor and remote settings. It's your gateway to reliable 5G internet access, whether you're working in the great outdoors or need a backup connection at your offices.\n\nDon't let connectivity limitations hold you back. Embrace the freedom of fast and flexible 5G internet: https://lnkd.in/eXurDB5q \n\n#5G #LTE #OutdoorConnectivity",
+      "post_type": "image",
+      "has_image": true,
+      "has_video": false,
+      "posted_date": ""
+    },
+    {
+      "likes": 18,
+      "comments": 1,
+      "shares": 2,
+      "content": "When it comes to surveillance, reliability is non-negotiable. D-Link's Gigabit PoE Smart Surveillance Switches combine gigabit speeds, Power over Ethernet convenience, and intelligent features designed for surveillance networks.\n\nWhen securing your business, these switches provide the backbone for your surveillance system, so you can prioritise and manage your cameras effortlessly, ensuring 24/7 vigilance.\n\nExplore how D-Link can improve your surveillance network management today: https://lnkd.in/e2CvX499 \n\n#Surveillance #PoE #DLink",
+      "post_type": "linkedinVideo",
+      "has_image": false,
+      "has_video": false,
+      "posted_date": ""
+    },
+    {
+      "likes": 15,
+      "comments": 0,
+      "shares": 3,
+      "content": "While the futuristic vision of the #metaverse may still be a long way off, the AR and VR sector is likely to continue growing at an increasing pace as the technology evolves and the relative costs reduce. AR and VR are generally regarded as fun but superfluous. So unsurprisingly, the technology is currently underutilised by business sectors outside of retail and gaming.  \n \nBut what place can AR and VR technology have in business? Here are just some of the benefits of incorporating these technologies into workplaces.\n \nRead more on our blog: https://lnkd.in/eHghwCjg\n \n#VR #AR #business",
+      "post_type": "document",
+      "has_image": false,
+      "has_video": false,
+      "posted_date": ""
+    },
+    {
+      "likes": 12,
+      "comments": 0,
+      "shares": 5,
+      "content": "Education is faced with a colossal task of tackling digital transformation and how it affects student learning. \n\nAs new technologies are spurring the digital learning process, the learning environment is changing daily, with new trends constantly emerging. Students and teachers are rapidly adapting, but are school networks keeping up?\n\nSee how D-Link's Nuclias Cloud can be implemented to enable a better overall learning experience: https://lnkd.in/dmFHWRAc\n\n#Education #DLink #Network",
+      "post_type": "article",
+      "has_image": false,
+      "has_video": false,
+      "posted_date": ""
+    },
+    {
+      "likes": 11,
+      "comments": 0,
+      "shares": 5,
+      "content": "Network security is a priority for businesses of all sizes in today's age. Designed to safeguard your business, D-Link's Unified Services VPN Router offers advanced VPN connectivity, firewall protection and content filtering. Boasting high performance and easy management, the DSR-250V2 is the ideal solution for businesses seeking reliable and robust network protection. https://lnkd.in/eEcZAkbS \n\n#networksecurity #VPNRouter #businesswifi",
+      "post_type": "image",
+      "has_image": true,
+      "has_video": false,
+      "posted_date": ""
+    },
+    {
+      "likes": 6,
+      "comments": 0,
+      "shares": 3,
+      "content": "Whether you're a small business seeking an out-of-the-box solution or a larger organisation needing robust functionality and control, D-Link Nuclias fits your needs. Choose between Nuclias Cloud (100% cloud-managed) or Nuclias Connect (customisable and privately hosted). \n\nWatch the video below to learn about their differences, capabilities, and significance in implementing, managing, and reporting your network. Or visit the D-Link site for more: https://lnkd.in/gufXy2h\n\n#Nuclias #NetworkManagement #DLink",
+      "post_type": "article",
+      "has_image": false,
+      "has_video": false,
+      "posted_date": ""
+    }
+  ],
+  "all_content_snippets": [
+    "It's the last day of MWC 2023! But there’s still time to see how we plan to transform how you manage businesses, streamline industrial IoT deployments and enhance smart home experiences. Visit us at 2A17MR in Hall 2 to find out more.\n\n#MWC #MWCBarcelona #DLink [Neil Patel]",
+    "We are proud to announce that D-Link’s AQUILA PRO AI AX3000 Wi-Fi 6 smart mesh system has been honoured with the 2023 Good Design Award - a prestigious global design evaluation from Japan, known for recognizing products that enhance people's lives and society!\n \nBoth the M30 smart mesh router and MS",
+    "For many, working from home still comes with complications. According to our own research, poor broadband is still causing issues for hybrid workers, with over half of those surveyed listing it as a challenge to productivity.\n\nDespite these challenges, many simple technology changes haven’t yet been",
+    "Embrace the power of lightning-fast 5G connectivity with D-Link's 5G/LTE Outdoor CPE. This device unlocks the potential of next-generation networks, offering seamless internet access and enhanced productivity. Say goodbye to slow speeds and hello to 5G. Explore the possibilities: https://lnkd.in/eXu",
+    "Have you considered how 5G can help your business? D-Link's 5G/LTE Outdoor CPE delivers high-speed 5G connectivity in outdoor and remote settings. It's your gateway to reliable 5G internet access, whether you're working in the great outdoors or need a backup connection at your offices.\n\nDon't let co",
+    "When it comes to surveillance, reliability is non-negotiable. D-Link's Gigabit PoE Smart Surveillance Switches combine gigabit speeds, Power over Ethernet convenience, and intelligent features designed for surveillance networks.\n\nWhen securing your business, these switches provide the backbone for y",
+    "While the futuristic vision of the #metaverse may still be a long way off, the AR and VR sector is likely to continue growing at an increasing pace as the technology evolves and the relative costs reduce. AR and VR are generally regarded as fun but superfluous. So unsurprisingly, the technology is c",
+    "Education is faced with a colossal task of tackling digital transformation and how it affects student learning. \n\nAs new technologies are spurring the digital learning process, the learning environment is changing daily, with new trends constantly emerging. Students and teachers are rapidly adapting",
+    "Network security is a priority for businesses of all sizes in today's age. Designed to safeguard your business, D-Link's Unified Services VPN Router offers advanced VPN connectivity, firewall protection and content filtering. Boasting high performance and easy management, the DSR-250V2 is the ideal ",
+    "Whether you're a small business seeking an out-of-the-box solution or a larger organisation needing robust functionality and control, D-Link Nuclias fits your needs. Choose between Nuclias Cloud (100% cloud-managed) or Nuclias Connect (customisable and privately hosted). \n\nWatch the video below to l"
+  ]
+}

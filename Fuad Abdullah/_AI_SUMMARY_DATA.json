@@ -1,0 +1,29 @@
+{
+  "author_name": "Fuad Abdullah",
+  "author_profile_url": "https://www.linkedin.com/in/corei17?miniProfileUrn=urn%3Ali%3Afsd_profile%3AACoAAC28MYcB8pIQdXg7I623ta9gyBab2z28yKg",
+  "author_headline": "MTS@re:frame",
+  "total_posts": 1,
+  "total_likes": 9,
+  "avg_likes": 9,
+  "max_likes": 9,
+  "posts_10k_plus": 0,
+  "posts_5k_plus": 0,
+  "post_types": {
+    "post": 1
+  },
+  "top_30_posts": [
+    {
+      "likes": 9,
+      "comments": 0,
+      "shares": 0,
+      "content": "Brilliant work by Shawn Shen and team.\n\nthey started Memories.ai to build fundamental visual memory layer for AI.\n\nif you are working on something similar this paper is a must read.",
+      "post_type": "post",
+      "has_image": false,
+      "has_video": false,
+      "posted_date": "2026-05-27T18:06:07.784Z"
+    }
+  ],
+  "all_content_snippets": [
+    "Brilliant work by Shawn Shen and team.\n\nthey started Memories.ai to build fundamental visual memory layer for AI.\n\nif you are working on something similar this paper is a must read."
+  ]
+}

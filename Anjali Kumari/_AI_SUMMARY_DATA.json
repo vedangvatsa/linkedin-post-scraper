@@ -1,0 +1,29 @@
+{
+  "author_name": "Anjali Kumari",
+  "author_profile_url": "https://www.linkedin.com/in/anjali-kumari-4915a6253?miniProfileUrn=urn%3Ali%3Afsd_profile%3AACoAAD6OwS0BLhPMDDe7u-CXY3Kr2lZy6G74RlM",
+  "author_headline": "Software Developer Intern @AIQuant | Red Hat Certified System Administrator | Reliance Foundation UG Scholar’23 | Mentee@ Codess.cafe | CSE Student @ACEIT",
+  "total_posts": 1,
+  "total_likes": 3,
+  "avg_likes": 3,
+  "max_likes": 3,
+  "posts_10k_plus": 0,
+  "posts_5k_plus": 0,
+  "post_types": {
+    "post": 1
+  },
+  "top_30_posts": [
+    {
+      "likes": 3,
+      "comments": 0,
+      "shares": 0,
+      "content": "🚀 Day 46 of Exploring Trending Technologies Everyday\n🚖 Your Cab App Solves One of Computer Science’s Most Famous Problems in Seconds\nYou open Uber or Ola…\nenter your destination…\nand within moments the app already knows:\n📍 the fastest route\n⏱️ estimated arrival time\n🚦 traffic conditions\n💰 ride cost\n🚕 nearest driver\nBut here’s what’s fascinating:\nBehind that simple map screen,\nthe app is running powerful graph algorithms on millions of roads in real time. 🤯\nEvery road is treated like a connection in a giant network.\nIn Computer Science terms:\n📌 Locations = Nodes\n📌 Roads = Edges\nAnd to find the fastest route,\napps like Uber/Ola use concepts from:\n🧠 Graph Data Structures\n⚡ Dijkstra’s Algorithm\n⚡ A* (A-Star) Pathfinding Algorithm\nThese algorithms calculate:\n✅ Shortest path\n✅ Fastest travel time\n✅ Traffic-aware routing\n✅ Alternative routes\n—all within seconds.\nBut it gets even crazier. 👀\nThe app is NOT only calculating distance.\nIt also analyzes:\n🚦 Live traffic\n🚧 Road closures\n🌧️ Weather co",
+      "post_type": "post",
+      "has_image": true,
+      "has_video": false,
+      "posted_date": "2026-05-28T16:58:33.775Z"
+    }
+  ],
+  "all_content_snippets": [
+    "🚀 Day 46 of Exploring Trending Technologies Everyday\n🚖 Your Cab App Solves One of Computer Science’s Most Famous Problems in Seconds\nYou open Uber or Ola…\nenter your destination…\nand within moments the app already knows:\n📍 the fastest route\n⏱️ estimated arrival time\n🚦 traffic conditions\n💰 ride cost\n"
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "author_name": "Microsoft 365",
+  "author_profile_url": "https://www.linkedin.com/showcase/microsoft-365/posts",
+  "author_headline": "",
+  "total_posts": 1,
+  "total_likes": 28976,
+  "avg_likes": 28976,
+  "max_likes": 28976,
+  "posts_10k_plus": 1,
+  "posts_5k_plus": 1,
+  "post_types": {
+    "linkedinVideo": 1
+  },
+  "top_30_posts": [
+    {
+      "likes": 28976,
+      "comments": 883,
+      "shares": 5767,
+      "content": "Discover a new way of working with Microsoft 365 Copilot—next-generation AI capabilities embedded in the Microsoft 365 apps you use every day. Learn more: https://msft.it/6043521bF",
+      "post_type": "linkedinVideo",
+      "has_image": false,
+      "has_video": false,
+      "posted_date": ""
+    }
+  ],
+  "all_content_snippets": [
+    "Discover a new way of working with Microsoft 365 Copilot—next-generation AI capabilities embedded in the Microsoft 365 apps you use every day. Learn more: https://msft.it/6043521bF"
+  ]
+}

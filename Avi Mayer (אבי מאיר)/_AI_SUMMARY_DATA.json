@@ -1,0 +1,41 @@
+{
+  "author_name": "Avi Mayer (אבי מאיר)",
+  "author_profile_url": "https://www.linkedin.com/in/avimayer?miniProfileUrn=urn%3Ali%3Afs_miniProfile%3AACoAAADJVKYBrR3Toef4TJE29qtDpgTGMZ35gmo",
+  "author_headline": "Founder, Jerusalem Journal",
+  "total_posts": 2,
+  "total_likes": 302,
+  "avg_likes": 151,
+  "max_likes": 159,
+  "posts_10k_plus": 0,
+  "posts_5k_plus": 0,
+  "post_types": {
+    "linkedinVideo": 1,
+    "article": 1
+  },
+  "top_30_posts": [
+    {
+      "likes": 159,
+      "comments": 13,
+      "shares": 12,
+      "content": "My live conversation last night with Anderson Cooper on CNN about the Israelis being held hostage by Hamas, the cruelty on display during the October 7 massacre, and what this all means for Israeli politics.",
+      "post_type": "linkedinVideo",
+      "has_image": false,
+      "has_video": false,
+      "posted_date": ""
+    },
+    {
+      "likes": 143,
+      "comments": 8,
+      "shares": 16,
+      "content": "In recent weeks, bigots around the world have been tearing down posters bearing the faces of Israeli hostages being held by Hamas in Gaza.\n\nThis is why they do it – and how we should respond.\n\nMy latest Jerusalem Post column.",
+      "post_type": "article",
+      "has_image": false,
+      "has_video": false,
+      "posted_date": ""
+    }
+  ],
+  "all_content_snippets": [
+    "My live conversation last night with Anderson Cooper on CNN about the Israelis being held hostage by Hamas, the cruelty on display during the October 7 massacre, and what this all means for Israeli politics.",
+    "In recent weeks, bigots around the world have been tearing down posters bearing the faces of Israeli hostages being held by Hamas in Gaza.\n\nThis is why they do it – and how we should respond.\n\nMy latest Jerusalem Post column."
+  ]
+}

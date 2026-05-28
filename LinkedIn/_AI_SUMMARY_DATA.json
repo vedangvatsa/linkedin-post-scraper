@@ -1,0 +1,41 @@
+{
+  "author_name": "LinkedIn",
+  "author_profile_url": "https://www.linkedin.com/company/linkedin/posts",
+  "author_headline": "",
+  "total_posts": 2,
+  "total_likes": 78334,
+  "avg_likes": 39167,
+  "max_likes": 77149,
+  "posts_10k_plus": 1,
+  "posts_5k_plus": 1,
+  "post_types": {
+    "text": 1,
+    "linkedinVideo": 1
+  },
+  "top_30_posts": [
+    {
+      "likes": 77149,
+      "comments": 1359,
+      "shares": 4524,
+      "content": "No job is worth your mental health.",
+      "post_type": "text",
+      "has_image": false,
+      "has_video": false,
+      "posted_date": ""
+    },
+    {
+      "likes": 1185,
+      "comments": 571,
+      "shares": 233,
+      "content": "Join Satya Nadella and David Schwimmer in conversation with Daniel Roth on January 22 to hear about AI and other trends shaping business and the global economy.",
+      "post_type": "linkedinVideo",
+      "has_image": false,
+      "has_video": false,
+      "posted_date": ""
+    }
+  ],
+  "all_content_snippets": [
+    "No job is worth your mental health.",
+    "Join Satya Nadella and David Schwimmer in conversation with Daniel Roth on January 22 to hear about AI and other trends shaping business and the global economy."
+  ]
+}

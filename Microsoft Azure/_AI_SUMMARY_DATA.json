@@ -1,0 +1,29 @@
+{
+  "author_name": "Microsoft Azure",
+  "author_profile_url": "https://www.linkedin.com/showcase/microsoft-azure/posts",
+  "author_headline": "",
+  "total_posts": 1,
+  "total_likes": 11192,
+  "avg_likes": 11192,
+  "max_likes": 11192,
+  "posts_10k_plus": 1,
+  "posts_5k_plus": 1,
+  "post_types": {
+    "image": 1
+  },
+  "top_30_posts": [
+    {
+      "likes": 11192,
+      "comments": 282,
+      "shares": 980,
+      "content": "🎉 Introducing o1-preview and o1-mini, our newest OpenAI Models on Azure.\n\nThe o1 series enables complex coding, math reasoning, brainstorming, and comparative analysis capabilities. The models are available in the Azure AI Studio playground for a preview by select customers, with API access coming soon. Learn more here: https://msft.it/6043mOlgS #AzureAI",
+      "post_type": "image",
+      "has_image": true,
+      "has_video": false,
+      "posted_date": ""
+    }
+  ],
+  "all_content_snippets": [
+    "🎉 Introducing o1-preview and o1-mini, our newest OpenAI Models on Azure.\n\nThe o1 series enables complex coding, math reasoning, brainstorming, and comparative analysis capabilities. The models are available in the Azure AI Studio playground for a preview by select customers, with API access coming s"
+  ]
+}

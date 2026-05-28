@@ -1,0 +1,32 @@
+============================================================
+AUTHOR: Jon Amos
+============================================================
+
+Profile URL:  https://www.linkedin.com/in/jon-amos?miniProfileUrn=urn%3Ali%3Afsd_profile%3AACoAABu29zIBGgmErpvN2R3yy4HHxtvc0fHeZ00
+Profile ID:   jon-amos
+Headline:     Customer Success & Account Manager @ Growth Plays | Proud Dad of a Kindergarten Spelling Bee Champion
+Avatar:       https://media.licdn.com/dms/image/v2/D4E03AQHSy16pBCssJQ/profile-displayphoto-crop_800_800/B4EZ4IBmiNIAAI-/0/1778251108383?e=1781740800&v=beta&t=DwltBTpHxGrK2G8c6T_58sVvtINC8sP16Tf2OPwAG9Y
+
+Total Posts:  1
+Total Likes:  9
+Avg Likes:    9
+Max Likes:    9
+Posts 10k+:   0
+
+============================================================
+TOP 10 POSTS BY LIKES
+============================================================
+
+#1 | 9 likes | 0 comments | 0 shares
+URL: https://www.linkedin.com/posts/jon-amos_theres-a-difference-between-here-are-activity-7465481789160054784-Yn5B
+Date: 2026-05-27T19:19:20.480Z
+Content: There’s a difference between:
+
+ “Here are some things that can make your content easier for an LLM to find and parse.”
+
+and
+
+“If you don’t do these things, you’ll be invisible to LLMs.”
+
+Embracing nua...
+

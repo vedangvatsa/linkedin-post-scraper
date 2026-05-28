@@ -1,0 +1,25 @@
+============================================================
+AUTHOR: Rashmi Erande
+============================================================
+
+Profile URL:  https://www.linkedin.com/in/rashmierande?miniProfileUrn=urn%3Ali%3Afsd_profile%3AACoAAAhpVosB8WZ8tr2U9xuBWmV7uywIxKAPhFo
+Profile ID:   rashmierande
+Headline:     Technical Program Leader at Amazon | Cross-Functional Delivery | AI/ML & IoT | Global Product Launches
+Avatar:       https://media.licdn.com/dms/image/v2/D5603AQGSXyoCg5ViTg/profile-displayphoto-crop_800_800/B56Z4sGy_BJkAM-/0/1778856442244?e=1781740800&v=beta&t=AushpHdAVw8m7w9xToq0yWUKiiXzQAsaUepkqqgoRU8
+
+Total Posts:  1
+Total Likes:  1
+Avg Likes:    1
+Max Likes:    1
+Posts 10k+:   0
+
+============================================================
+TOP 10 POSTS BY LIKES
+============================================================
+
+#1 | 1 likes | 0 comments | 0 shares
+URL: https://www.linkedin.com/posts/rashmierande_ai-responsibleai-aiguardrails-activity-7465797976444014592-sfDf
+Date: 2026-05-28T16:15:45.403Z
+Content: Shipping AI without guardrails is like launching a car without brakes. It'll move fast until it doesn't. Here are 5 things that go wrong when you ship without guardrails:
+1. Your AI hallucinates  conf...
+

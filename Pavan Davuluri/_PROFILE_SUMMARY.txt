@@ -1,0 +1,31 @@
+============================================================
+AUTHOR: Pavan Davuluri
+============================================================
+
+Profile URL:  https://www.linkedin.com/in/pavand?miniProfileUrn=urn%3Ali%3Afs_miniProfile%3AACoAAAAYwZ8BqAhXZcPGW3yK_Qt4Anwd3EpgiO8
+Profile ID:   pavand
+Headline:     Executive Vice President, Windows + Devices
+Avatar:       https://media.licdn.com/dms/image/v2/D5603AQFwX5XBwG-4BA/profile-displayphoto-shrink_800_800/profile-displayphoto-shrink_800_800/0/1718715713493?e=1781740800&v=beta&t=KeX8x3HP45vGNsPgkIZNeTwesp7LBeTKTiq7wX9HBus
+
+Total Posts:  2
+Total Likes:  2,097
+Avg Likes:    1,048
+Max Likes:    1,537
+Posts 10k+:   0
+
+============================================================
+TOP 10 POSTS BY LIKES
+============================================================
+
+#1 | 1,537 likes | 90 comments | 142 shares
+URL: https://www.linkedin.com/posts/pavand_a-big-milestone-for-ai-on-windows-gptoss-ugcPost-7358924151711019008-Jsov?utm_source=combined_share_message&utm_medium=member_desktop&rcm=ACoAACiquzIBVPCJOcn9Bc2jgkPFZKTiIkIij9Y
+Date: 
+Content: A big milestone for AI on Windows: gpt‑oss‑20b is now available in Windows AI Foundry and Azure AI Foundry!
+
+You can now run this open-source, frontier-class model locally on a high-performance Window...
+
+#2 | 560 likes | 30 comments | 43 shares
+URL: https://www.linkedin.com/posts/pavand_introducing-a-new-generation-of-windows-experiences-activity-7325552779429629952-Aje3?utm_source=combined_share_message&utm_medium=member_desktop&rcm=ACoAADWhv4EBLkgK8Ohcmo9KTtkNhJjKrwH4MJE
+Date: 
+Content: Today, we’re also introducing the next wave of Windows experiences designed to adapt to you including adding an agent to Settings, more actions in Click to Do and improved Windows search, updates to N...
+

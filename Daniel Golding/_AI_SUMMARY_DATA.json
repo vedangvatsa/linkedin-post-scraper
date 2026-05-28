@@ -1,0 +1,29 @@
+{
+  "author_name": "Daniel Golding",
+  "author_profile_url": "https://www.linkedin.com/in/dnlgolding?miniProfileUrn=urn%3Ali%3Afs_miniProfile%3AACoAAB0pc5wBk7fMR09Cl3Z5TwrJu453ypN1FGY",
+  "author_headline": "Commercial Director & AI Architect | Perplexity AI Business Fellow | Chapter Director, The AI Fellowship",
+  "total_posts": 1,
+  "total_likes": 39,
+  "avg_likes": 39,
+  "max_likes": 39,
+  "posts_10k_plus": 0,
+  "posts_5k_plus": 0,
+  "post_types": {
+    "image": 1
+  },
+  "top_30_posts": [
+    {
+      "likes": 39,
+      "comments": 13,
+      "shares": 2,
+      "content": "Agent.ai X Perplexity Comet - A Match Made In Heaven?\n\nI've had access to Perplexity Comet for a few weeks now and have been exploring how best to leverage an AI agent directly in my browser. \n\nWhile it's excellent for personal assistant tasks like managing emails and calendars, I wanted to push its capabilities further. My goal was to see if it could handle more complex, time-consuming tasks that I would typically do myself.\n\nInspiration struck when I considered combining it with another tool I love: \nDharmesh Shah's Agent.ai. \n\nWhat if I could use Comet to orchestrate multiple agents at once, so I wouldn't have to? I wanted it to take on a task and deliver a complete result without any manual intervention from me.\n\nSo, I challenged it with a business research project that required three separate agents: \n\n1. General business research\n2. SEO/Website analysis\n3. Domain Valuation\n\nThe final requirement was for Comet to pull all the information together and present a comprehensive report",
+      "post_type": "image",
+      "has_image": true,
+      "has_video": false,
+      "posted_date": ""
+    }
+  ],
+  "all_content_snippets": [
+    "Agent.ai X Perplexity Comet - A Match Made In Heaven?\n\nI've had access to Perplexity Comet for a few weeks now and have been exploring how best to leverage an AI agent directly in my browser. \n\nWhile it's excellent for personal assistant tasks like managing emails and calendars, I wanted to push its"
+  ]
+}

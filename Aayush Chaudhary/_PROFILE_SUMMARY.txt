@@ -1,0 +1,27 @@
+============================================================
+AUTHOR: Aayush Chaudhary
+============================================================
+
+Profile URL:  https://www.linkedin.com/in/aayush96?miniProfileUrn=urn%3Ali%3Afsd_profile%3AACoAABVCdPgBE4OFF9fJnZce6qHj3ciRFJodwdw
+Profile ID:   aayush96
+Headline:     arailabs.ai | We’re Hiring!
+Avatar:       https://media.licdn.com/dms/image/v2/D5603AQGdZUXcpUE0-g/profile-displayphoto-crop_800_800/B56Z4RINAuGgAI-/0/1778403827545?e=1781740800&v=beta&t=EtajHSWw4f18G23LhYJrWyL9DwM1kEGvdTEDoXlozjA
+
+Total Posts:  1
+Total Likes:  25
+Avg Likes:    25
+Max Likes:    25
+Posts 10k+:   0
+
+============================================================
+TOP 10 POSTS BY LIKES
+============================================================
+
+#1 | 25 likes | 5 comments | 2 shares
+URL: https://www.linkedin.com/posts/aayush96_meta-ads-advertisement-activity-7465729922250997760-Q0fP
+Date: 2026-05-28T11:45:20.019Z
+Content: Meta quietly released a foundation model that predicts how the human brain responds to video, audio, and language.
+
+We ran a small experiment to see how it holds up in the wild
+One Hitwicket (Metaspor...
+

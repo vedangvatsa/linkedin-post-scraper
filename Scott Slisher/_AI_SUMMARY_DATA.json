@@ -1,0 +1,29 @@
+{
+  "author_name": "Scott Slisher",
+  "author_profile_url": "https://www.linkedin.com/in/scott-slisher-387b6b3?miniProfileUrn=urn%3Ali%3Afsd_profile%3AACoAAAC0plcB_4Sd4xaZhsg7Wo_MtNfawzr9FQY",
+  "author_headline": "Chief Executive Officer",
+  "total_posts": 1,
+  "total_likes": 11,
+  "avg_likes": 11,
+  "max_likes": 11,
+  "posts_10k_plus": 0,
+  "posts_5k_plus": 0,
+  "post_types": {
+    "post": 1
+  },
+  "top_30_posts": [
+    {
+      "likes": 11,
+      "comments": 0,
+      "shares": 2,
+      "content": "A guest of one of my regular podcast hosts repeatedly made what I believe to be, at best, an oversimplification and at worst, a PR favor for utilities and data centers. The assertion was that the increase in power consumption by data centers was going to reduce bills for all customers. This particular guest was pitching energy storage (which I too believe is a game changer) and seemed to be inclined to make nice with utilities in order to secure programs and orders. He didn’t get into his basis or logic, but was leaning on the idea that a fixed numerator (rate base) would be spread across a larger denominator (consumption) and therefore the average rates would drop. Oversimplification? Most certainly. \n\nRates are absolutely not purely returns on capital divided by load. I will dig into this over a few posts. There are plenty of folks capable of taking this to a level beyond me, but the fundamental lack of understanding about how our power markets function, the regulatory framework (and",
+      "post_type": "post",
+      "has_image": false,
+      "has_video": false,
+      "posted_date": "2026-05-28T15:24:44.921Z"
+    }
+  ],
+  "all_content_snippets": [
+    "A guest of one of my regular podcast hosts repeatedly made what I believe to be, at best, an oversimplification and at worst, a PR favor for utilities and data centers. The assertion was that the increase in power consumption by data centers was going to reduce bills for all customers. This particul"
+  ]
+}

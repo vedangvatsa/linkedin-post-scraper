@@ -1,0 +1,29 @@
+{
+  "author_name": "Virgin Galactic",
+  "author_profile_url": "https://www.linkedin.com/company/virgin-galactic/posts",
+  "author_headline": "",
+  "total_posts": 1,
+  "total_likes": 2962,
+  "avg_likes": 2962,
+  "max_likes": 2962,
+  "posts_10k_plus": 0,
+  "posts_5k_plus": 0,
+  "post_types": {
+    "image": 1
+  },
+  "top_30_posts": [
+    {
+      "likes": 2962,
+      "comments": 173,
+      "shares": 88,
+      "content": "Virgin Galactic is proud to announce a new research flight contract with the International Institute for Astronautical Sciences (IIAS) to fly three astronauts as part of a future crew! This mission, anticipated to take place within the first year of commercial service aboard the new Delta spaceships, marks our second research collaboration with IIAS. Overview and crew details → bit.ly/IIASxVG2",
+      "post_type": "image",
+      "has_image": true,
+      "has_video": false,
+      "posted_date": ""
+    }
+  ],
+  "all_content_snippets": [
+    "Virgin Galactic is proud to announce a new research flight contract with the International Institute for Astronautical Sciences (IIAS) to fly three astronauts as part of a future crew! This mission, anticipated to take place within the first year of commercial service aboard the new Delta spaceships"
+  ]
+}

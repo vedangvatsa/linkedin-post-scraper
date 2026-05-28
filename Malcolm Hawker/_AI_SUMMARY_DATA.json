@@ -1,0 +1,29 @@
+{
+  "author_name": "Malcolm Hawker",
+  "author_profile_url": "https://www.linkedin.com/in/malhawker?miniProfileUrn=urn%3Ali%3Afsd_profile%3AACoAAAAHvbsBd8dnXkhnNQInBoactt24Y1DAXKc",
+  "author_headline": "CDO | Author | Keynote Speaker | Podcast Host",
+  "total_posts": 1,
+  "total_likes": 67,
+  "avg_likes": 67,
+  "max_likes": 67,
+  "posts_10k_plus": 0,
+  "posts_5k_plus": 0,
+  "post_types": {
+    "post": 1
+  },
+  "top_30_posts": [
+    {
+      "likes": 67,
+      "comments": 21,
+      "shares": 3,
+      "content": "What exactly is a context layer, and how is it different from a semantic layer?  \n\nMy friend Sanjeev Mohan recently wrote an excellent blog in this topic that I consider a 'must read' for any data professional. \n\nThere is a LOT of hype these days around things like metadata, ontologies, knowledge graphs, and critical role they will all play in providing the 'context' needed by AI.  \n\nSanjeev's article cuts through all the noise and is a useful tool to help data leaders better understand all the various pieces of the context puzzle fit together.  \n\nIt's extremely well-written, concise, and uses a real-world example we can all relate to.  \n\nThis article builds on some of the other great work previously done in this area by other notable leaders in this space, including both Juan Sequeda  and Jessica Talisman.\n\nCheck out Sanjeev's article - you'll be glad you did! \n\nhttps://lnkd.in/djwtQ7Ei",
+      "post_type": "post",
+      "has_image": false,
+      "has_video": false,
+      "posted_date": "2026-05-26T15:19:02.986Z"
+    }
+  ],
+  "all_content_snippets": [
+    "What exactly is a context layer, and how is it different from a semantic layer?  \n\nMy friend Sanjeev Mohan recently wrote an excellent blog in this topic that I consider a 'must read' for any data professional. \n\nThere is a LOT of hype these days around things like metadata, ontologies, knowledge gr"
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "author_name": "Nicholas Holland",
+  "author_profile_url": "https://www.linkedin.com/in/nicholaslholland?miniProfileUrn=urn%3Ali%3Afs_miniProfile%3AACoAAAAp1sUBokULu9otVRJ3m1rlte7SoJF-WA4",
+  "author_headline": "Chief Product Officer @ Pindrop.com | Ex HubSpot | Head of AI | P&L Leader | AI & GTM Strategist | Board Advisor",
+  "total_posts": 2,
+  "total_likes": 131,
+  "avg_likes": 65,
+  "max_likes": 68,
+  "posts_10k_plus": 0,
+  "posts_5k_plus": 0,
+  "post_types": {
+    "text": 1,
+    "image": 1
+  },
+  "top_30_posts": [
+    {
+      "likes": 68,
+      "comments": 5,
+      "shares": 4,
+      "content": "On June 2, we’re making Breeze Customer Agent available to all Pro and Enterprise customers across Marketing, Sales, Service, Content, and Operations Hubs.\n\nThis is exactly what we’ve been building toward at HubSpot: AI agents that work across the entire customer journey because they’re built on one unified platform with all your data.\n\nCustomer Agent started in Service Hub, and has proven its value with resolution rates exceeding 50% (some customers seeing 80%+). But what stood out was how customers were using it beyond support - for marketing questions, sales inquiries, and everything in between.\n\nIt’s become a true digital teammate that knows your business context, brand voice, and customer data, and it provides consistent, helpful responses across every touchpoint.\n\nThis is a big moment for our customers, and we’re excited to get Customer Agent working for all their front office teams. Details in comments 👇",
+      "post_type": "text",
+      "has_image": false,
+      "has_video": false,
+      "posted_date": ""
+    },
+    {
+      "likes": 63,
+      "comments": 4,
+      "shares": 1,
+      "content": "Everyone is talking about AI agent interoperability, but the future of agents is actually evolving on two axes:\n\nThe first is agent-to-human. Once an agent can do the job (I wrote a previous post about context and quality as prerequisites for agents), it’s about how they collaborate with humans. If you believe in a future where humans and agents work in hybrid teams (which we do), then you have to understand the natural interactions. For example, how will humans discover, hire, manage, and collaborate with their agent teammates?\n\nWe think agent ecosystems have a role to play here, which is why we’re so excited about what Dharmesh Shah and team are building at Agent.ai. We also believe that businesses want to discover and use agents within their existing workflows. So we’re building flagship agents deeply integrated into our hubs for marketing, sales, and service.\n\nThe second axis is agent-to-agent, which is getting a lot of buzz with emerging standards like MCP from Anthropic and A2A f",
+      "post_type": "image",
+      "has_image": true,
+      "has_video": false,
+      "posted_date": ""
+    }
+  ],
+  "all_content_snippets": [
+    "On June 2, we’re making Breeze Customer Agent available to all Pro and Enterprise customers across Marketing, Sales, Service, Content, and Operations Hubs.\n\nThis is exactly what we’ve been building toward at HubSpot: AI agents that work across the entire customer journey because they’re built on one",
+    "Everyone is talking about AI agent interoperability, but the future of agents is actually evolving on two axes:\n\nThe first is agent-to-human. Once an agent can do the job (I wrote a previous post about context and quality as prerequisites for agents), it’s about how they collaborate with humans. If "
+  ]
+}

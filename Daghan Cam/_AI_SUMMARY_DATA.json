@@ -1,0 +1,29 @@
+{
+  "author_name": "Daghan Cam",
+  "author_profile_url": "https://www.linkedin.com/in/daghan-cam-11490629?miniProfileUrn=urn%3Ali%3Afsd_profile%3AACoAAAYB5SABSkZLLmV7-r9Mv5QaQK04hNordWg",
+  "author_headline": "Co-Founder & CEO at Aibuild",
+  "total_posts": 1,
+  "total_likes": 14,
+  "avg_likes": 14,
+  "max_likes": 14,
+  "posts_10k_plus": 0,
+  "posts_5k_plus": 0,
+  "post_types": {
+    "post": 1
+  },
+  "top_30_posts": [
+    {
+      "likes": 14,
+      "comments": 0,
+      "shares": 5,
+      "content": "Early customer feedback for Aibuild FETS this week has been variations of \"game changer\", \"wow\" and \"how on earth can it be so fast\".\n\nBut this is probably the reaction that described it best so far, coming from our very best friend, Claude: \"Holy cow!\"\n\nAibuild FETS is now Generally Available as a standalone desktop app with NVIDIA GPU support. If you have any gcode files for DED/WAAM/AFSD/FGF, let's talk:\nhttps://lnkd.in/gR9Zx466\n \nPawel Slusarczyk thank you for the insightful review:\nhttps://lnkd.in/g2eMRrje\n\nscreenshot by Guy Brown.",
+      "post_type": "post",
+      "has_image": true,
+      "has_video": false,
+      "posted_date": "2026-05-28T16:09:56.254Z"
+    }
+  ],
+  "all_content_snippets": [
+    "Early customer feedback for Aibuild FETS this week has been variations of \"game changer\", \"wow\" and \"how on earth can it be so fast\".\n\nBut this is probably the reaction that described it best so far, coming from our very best friend, Claude: \"Holy cow!\"\n\nAibuild FETS is now Generally Available as a "
+  ]
+}

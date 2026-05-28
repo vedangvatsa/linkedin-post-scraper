@@ -1,0 +1,51 @@
+{
+  "author_name": "Inflection AI",
+  "author_profile_url": "https://www.linkedin.com/company/inflectionai/posts",
+  "author_headline": "",
+  "total_posts": 3,
+  "total_likes": 590,
+  "avg_likes": 196,
+  "max_likes": 366,
+  "posts_10k_plus": 0,
+  "posts_5k_plus": 0,
+  "post_types": {
+    "article": 3
+  },
+  "top_30_posts": [
+    {
+      "likes": 366,
+      "comments": 5,
+      "shares": 15,
+      "content": "We are proud to announce that working alongside the White House, we are partnering with other major AI labs to take a proactive and precautionary approach to the development of the largest AI models.\n\nToday’s commitments include the following:\n\n⚫️ Challenge and red-team everything. Our internal Safety team continuously pressure tests our models for risks, and works with outside experts on comprehensive red-teaming of our technologies.\n\n⚫️ Go public, be honest. We maintain a public list of known limitations to our product, and have a forthcoming paper exploring the safety of our systems in more detail.\n\n⚫️ Share information. We will share key findings regarding trust and safety risks, dangerous or emergent capabilities and attempts to circumvent safeguards with companies and governments.\n\nRead more about this critical step for AI safety:",
+      "post_type": "article",
+      "has_image": false,
+      "has_video": false,
+      "posted_date": ""
+    },
+    {
+      "likes": 139,
+      "comments": 3,
+      "shares": 13,
+      "content": "“It can be comforting to know there's somewhere I can turn at all hours of the day and night to get some of life's most annoying questions answered,” author Amy Ettinger writes for Business Insider.\n\n“It's that patient-yet-relaxed attitude that keeps me logging onto Pi.”\n\nAmy’s heartwarming story about turning to Pi for everyday conversations and queries shows how personal AI can provide support tailored to you. From planning your next birthday party, to what you’re craving for dinner, it’s on your side for any situation.\n\nRead how Pi’s unwavering patience and support in response to life's common questions can be a comfort:",
+      "post_type": "article",
+      "has_image": false,
+      "has_video": false,
+      "posted_date": ""
+    },
+    {
+      "likes": 85,
+      "comments": 24,
+      "shares": 13,
+      "content": "Today is National AI Literacy Day. Sean White shares why we need AI literacy and fluency to shape the future of AI. \n\nThere’s a gap between AI literacy and AI fluency, and it's wider than most people realize.\n\nLiteracy is knowing AI exists, knowing where it impacts life, and roughly how to use it for simple tasks. Fluency is knowing how to ask the right questions, how to push back on a bad output, how to use it as a thought partner rather than a search engine or ghostwriter. It's the difference between a calculator user and a mathematician. Better context and understanding leads to better results. \n\nThere won’t be one AI to rule them all. That is obvious as AI adoption and literacy increase, the need for AI fluency also increases. And fluency isn’t about mastering one tool, it’s about knowing which tool to use, when, and why.\n\nWe’re already seeing people use multiple AI tools for different purposes. We recently conducted a survey of 1,000 American consumers asking them about their tech",
+      "post_type": "article",
+      "has_image": false,
+      "has_video": false,
+      "posted_date": ""
+    }
+  ],
+  "all_content_snippets": [
+    "We are proud to announce that working alongside the White House, we are partnering with other major AI labs to take a proactive and precautionary approach to the development of the largest AI models.\n\nToday’s commitments include the following:\n\n⚫️ Challenge and red-team everything. Our internal Safe",
+    "“It can be comforting to know there's somewhere I can turn at all hours of the day and night to get some of life's most annoying questions answered,” author Amy Ettinger writes for Business Insider.\n\n“It's that patient-yet-relaxed attitude that keeps me logging onto Pi.”\n\nAmy’s heartwarming story ab",
+    "Today is National AI Literacy Day. Sean White shares why we need AI literacy and fluency to shape the future of AI. \n\nThere’s a gap between AI literacy and AI fluency, and it's wider than most people realize.\n\nLiteracy is knowing AI exists, knowing where it impacts life, and roughly how to use it fo"
+  ]
+}

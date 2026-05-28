@@ -1,0 +1,26 @@
+============================================================
+AUTHOR: Paul Thompson
+============================================================
+
+Profile URL:  https://www.linkedin.com/in/pjthompso?miniProfileUrn=urn%3Ali%3Afsd_profile%3AACoAAADLm7gBbpCJy9cyGQd7Ehgx4t6QSBT2Xco
+Profile ID:   pjthompso
+Headline:     Senior Director, AI Health Tech | Driving Responsible Clinical Intelligence | Digital Transformation & Product Strategy Leader | Products That Count - Council Advisory
+Avatar:       https://media.licdn.com/dms/image/v2/C4E03AQEQh3ualoMlag/profile-displayphoto-shrink_800_800/profile-displayphoto-shrink_800_800/0/1517692919282?e=1781740800&v=beta&t=_QiZYSM4nRbtBCeHr9U1Zw1kJSxn8Djux0jKkTUi47o
+
+Total Posts:  1
+Total Likes:  8
+Avg Likes:    8
+Max Likes:    8
+Posts 10k+:   0
+
+============================================================
+TOP 10 POSTS BY LIKES
+============================================================
+
+#1 | 8 likes | 1 comments | 0 shares
+URL: https://www.linkedin.com/posts/pjthompso_i-did-an-evaluation-today-of-my-experience-activity-7465203768121421824-DYOj
+Date: 2026-05-27T00:54:35.099Z
+Content: I did an evaluation today of my experience using all three enterprise LLMs: Claude, ChatGPT, and Gemini. I wanted to compare the pros and cons of each, plus where they actually fit into my workflow.
+
+...
+

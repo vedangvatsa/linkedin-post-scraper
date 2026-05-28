@@ -1,0 +1,29 @@
+{
+  "author_name": "Nicole Herskowitz",
+  "author_profile_url": "https://www.linkedin.com/in/nicole-herskowitz-b06132?miniProfileUrn=urn%3Ali%3Afs_miniProfile%3AACoAAAAE0rYBryCIADg0uA3OUV0dlBQWOoOOWOQ",
+  "author_headline": "Corporate Vice President @ Microsoft | AI at Work",
+  "total_posts": 1,
+  "total_likes": 1999,
+  "avg_likes": 1999,
+  "max_likes": 1999,
+  "posts_10k_plus": 0,
+  "posts_5k_plus": 0,
+  "post_types": {
+    "linkedinVideo": 1
+  },
+  "top_30_posts": [
+    {
+      "likes": 1999,
+      "comments": 112,
+      "shares": 310,
+      "content": "🚀 Big news for teams using #Microsoft365 Copilot: AI teammates are here.\n\nToday we released #Copilot collaboration-focused agents. These aren’t just AI personal assistants—they’re always-on, context-aware AI teammates that help groups plan, make decisions, and get work done. \n\nWhat can collaboration agents do? \n\nFor meetings: Facilitator agent in #Teams can prepare agendas, take notes, keep the discussion on track, and capture actions and decisions. It can coordinate with the Project Manager agent to create and assign tasks and even complete tasks!\n\nFor projects and communities: Purpose-built agents, grounded in context and equipped with skills tailored to the ways groups collaborate in channels and communities in Teams, summarize discussions, capture decisions, and draft content. \n\nFor content management: An agent in SharePoint organizes and enriches files, applies the right tags, tracks updates, and stitches together related content —so teams find what they need faster.\n\nThese collab",
+      "post_type": "linkedinVideo",
+      "has_image": false,
+      "has_video": false,
+      "posted_date": ""
+    }
+  ],
+  "all_content_snippets": [
+    "🚀 Big news for teams using #Microsoft365 Copilot: AI teammates are here.\n\nToday we released #Copilot collaboration-focused agents. These aren’t just AI personal assistants—they’re always-on, context-aware AI teammates that help groups plan, make decisions, and get work done. \n\nWhat can collaboration"
+  ]
+}

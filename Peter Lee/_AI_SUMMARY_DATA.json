@@ -1,0 +1,29 @@
+{
+  "author_name": "Peter Lee",
+  "author_profile_url": "https://www.linkedin.com/in/peterlee4?miniProfileUrn=urn%3Ali%3Afs_miniProfile%3AACoAAACmET4Bd_wNRJpYIpEc-8XxY2kOR5Cz0BM",
+  "author_headline": "President, Microsoft Science",
+  "total_posts": 1,
+  "total_likes": 2974,
+  "avg_likes": 2974,
+  "max_likes": 2974,
+  "posts_10k_plus": 0,
+  "posts_5k_plus": 0,
+  "post_types": {
+    "image": 1
+  },
+  "top_30_posts": [
+    {
+      "likes": 2974,
+      "comments": 75,
+      "shares": 283,
+      "content": "🚀 Phi-4 is here! A small language model that performs as well as (and often better than) large models on certain types of complex reasoning tasks such as math. Useful for us in @MSFTResearch, and available now for all researcher on the Azure AI Foundry! https://aka.ms/phi4blog",
+      "post_type": "image",
+      "has_image": true,
+      "has_video": false,
+      "posted_date": ""
+    }
+  ],
+  "all_content_snippets": [
+    "🚀 Phi-4 is here! A small language model that performs as well as (and often better than) large models on certain types of complex reasoning tasks such as math. Useful for us in @MSFTResearch, and available now for all researcher on the Azure AI Foundry! https://aka.ms/phi4blog"
+  ]
+}

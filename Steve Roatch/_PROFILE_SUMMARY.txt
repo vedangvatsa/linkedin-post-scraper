@@ -1,0 +1,24 @@
+============================================================
+AUTHOR: Steve Roatch
+============================================================
+
+Profile URL:  https://www.linkedin.com/in/steveroatch?miniProfileUrn=urn%3Ali%3Afsd_profile%3AACoAAACK4EIBH_v0kHm1szYMQCg3iyaxK-yWM7k
+Profile ID:   steveroatch
+Headline:     CEO of 27Global
+Avatar:       https://media.licdn.com/dms/image/v2/D5603AQFMkhU5ilJOig/profile-displayphoto-crop_800_800/B56Z2SxWDqHAAM-/0/1776283902618?e=1781740800&v=beta&t=huzE09cmaG25JlmV8wEIl8G4l_Ls4PPsZ1Z3a2ABP-k
+
+Total Posts:  1
+Total Likes:  6
+Avg Likes:    6
+Max Likes:    6
+Posts 10k+:   0
+
+============================================================
+TOP 10 POSTS BY LIKES
+============================================================
+
+#1 | 6 likes | 0 comments | 0 shares
+URL: https://www.linkedin.com/posts/steveroatch_2026-enterprise-guide-for-ai-control-planes-activity-7465457973436452865-hRkj
+Date: 2026-05-27T17:44:42.369Z
+Content: Building agentic systems is bleeding edge work. Karthik's excellent assessment of the current state of AI Control Planes is a must read for anyone embarking on this journey....
+

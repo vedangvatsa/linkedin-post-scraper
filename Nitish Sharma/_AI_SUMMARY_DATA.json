@@ -1,0 +1,29 @@
+{
+  "author_name": "Nitish Sharma",
+  "author_profile_url": "https://www.linkedin.com/in/nitish-sharma-wordpress?miniProfileUrn=urn%3Ali%3Afsd_profile%3AACoAAD3not0BGHAsd94dAbGsbcUXDF3MVZMgx9k",
+  "author_headline": "WordPress Developer │ Custom Block Themes & Plugin Dev │ Speed Optimization (PageSpeed 90+) │ Malware Removal & Security │ Bug Fixing │ Remote-First │ Open to Agency & USD Projects",
+  "total_posts": 1,
+  "total_likes": 2,
+  "avg_likes": 2,
+  "max_likes": 2,
+  "posts_10k_plus": 0,
+  "posts_5k_plus": 0,
+  "post_types": {
+    "post": 1
+  },
+  "top_30_posts": [
+    {
+      "likes": 2,
+      "comments": 0,
+      "shares": 0,
+      "content": "🚀 Just shipped Trendly AI Post v1.9.0 to WordPress.org\n\nWhen I started building this plugin, I had one stubborn belief:\n\nA solo blogger should be able to publish a fully SEO-optimized, schema-rich,\ninternally-linked article in under 60 seconds - without paying a rupee.\nNo subscriptions. No \"starter plans.\" No content paywalls.\nToday's release pushes that mission one step further.\n\n✨ What's new in v1.9.0:\n\n🇵🇱 Polish (Poland) language support - our biggest community request\n   from European bloggers. Trendly now pulls real-time Google News\n   trends in 26 countries.\n⚡ Refined admin UI - smoother button states, cleaner loading spinners,\n   pixel-perfect alignment across every screen.\n🧹 Polished icons & rendering - no stray symbols, no broken states.\n🛠️ Under-the-hood reliability improvements for fetch + generation flow.\n\nTrendly AI Post is, and always will be, 100% free:\n\n→ Pull live trending topics from Google News in 26 regions\n→ Generate complete SEO articles in one click — Gemini, Cha",
+      "post_type": "post",
+      "has_image": true,
+      "has_video": false,
+      "posted_date": "2026-05-28T17:17:43.110Z"
+    }
+  ],
+  "all_content_snippets": [
+    "🚀 Just shipped Trendly AI Post v1.9.0 to WordPress.org\n\nWhen I started building this plugin, I had one stubborn belief:\n\nA solo blogger should be able to publish a fully SEO-optimized, schema-rich,\ninternally-linked article in under 60 seconds - without paying a rupee.\nNo subscriptions. No \"starter "
+  ]
+}

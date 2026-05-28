@@ -1,0 +1,63 @@
+{
+  "author_name": "Microsoft",
+  "author_profile_url": "https://www.linkedin.com/company/microsoft/posts",
+  "author_headline": "",
+  "total_posts": 4,
+  "total_likes": 21125,
+  "avg_likes": 5281,
+  "max_likes": 8364,
+  "posts_10k_plus": 0,
+  "posts_5k_plus": 2,
+  "post_types": {
+    "linkedinVideo": 3,
+    "article": 1
+  },
+  "top_30_posts": [
+    {
+      "likes": 8364,
+      "comments": 124,
+      "shares": 967,
+      "content": "Today, we showed you how Copilot can make your life better. We're excited to discover what you'll do with these new capabilities. #MicrosoftEvent",
+      "post_type": "linkedinVideo",
+      "has_image": false,
+      "has_video": false,
+      "posted_date": ""
+    },
+    {
+      "likes": 5074,
+      "comments": 121,
+      "shares": 469,
+      "content": "Microsoft and Khan Academy are announcing a new partnership that enables Khan Academy to offer all K-12 educators in the US free access to an AI-powered teaching assistant called Khanmigo for Teachers, which will now be powered by Azure OpenAI Service. #MSBuild",
+      "post_type": "linkedinVideo",
+      "has_image": false,
+      "has_video": false,
+      "posted_date": ""
+    },
+    {
+      "likes": 4667,
+      "comments": 61,
+      "shares": 568,
+      "content": "We are announcing new innovations across our datacenter fleet, including the latest AI optimized silicon from our industry partners and two new Microsoft-designed chips. #MSIgnite https://msft.it/6004iDuWQ",
+      "post_type": "linkedinVideo",
+      "has_image": false,
+      "has_video": false,
+      "posted_date": ""
+    },
+    {
+      "likes": 3020,
+      "comments": 190,
+      "shares": 322,
+      "content": "Today we're launching the first publicly available small language model from our Phi-3 family of open models. Developed by Microsoft researchers, discover how this new class of more capable SLMs is helping AI become accessible to more people: https://msft.it/6047YHP3B",
+      "post_type": "article",
+      "has_image": false,
+      "has_video": false,
+      "posted_date": ""
+    }
+  ],
+  "all_content_snippets": [
+    "Today, we showed you how Copilot can make your life better. We're excited to discover what you'll do with these new capabilities. #MicrosoftEvent",
+    "Microsoft and Khan Academy are announcing a new partnership that enables Khan Academy to offer all K-12 educators in the US free access to an AI-powered teaching assistant called Khanmigo for Teachers, which will now be powered by Azure OpenAI Service. #MSBuild",
+    "We are announcing new innovations across our datacenter fleet, including the latest AI optimized silicon from our industry partners and two new Microsoft-designed chips. #MSIgnite https://msft.it/6004iDuWQ",
+    "Today we're launching the first publicly available small language model from our Phi-3 family of open models. Developed by Microsoft researchers, discover how this new class of more capable SLMs is helping AI become accessible to more people: https://msft.it/6047YHP3B"
+  ]
+}

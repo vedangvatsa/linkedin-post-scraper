@@ -1,0 +1,27 @@
+============================================================
+AUTHOR: Emily Long
+============================================================
+
+Profile URL:  https://www.linkedin.com/in/emily-long-7a194b4?miniProfileUrn=urn%3Ali%3Afsd_profile%3AACoAAADZ_qkBIR7Rx1qne2RTTrgf3bkUb3iJCi4
+Profile ID:   emily-long-7a194b4
+Headline:     Founder & CEO at Edera
+Avatar:       https://media.licdn.com/dms/image/v2/D5603AQErVhnEOVycEA/profile-displayphoto-shrink_800_800/profile-displayphoto-shrink_800_800/0/1713671235028?e=1781740800&v=beta&t=IolTxRS6lywD21amJX6jzNzt3CUC33qkky_hjDoc8bc
+
+Total Posts:  1
+Total Likes:  33
+Avg Likes:    33
+Max Likes:    33
+Posts 10k+:   0
+
+============================================================
+TOP 10 POSTS BY LIKES
+============================================================
+
+#1 | 33 likes | 2 comments | 6 shares
+URL: https://www.linkedin.com/posts/emily-long-7a194b4_anthropic-just-published-their-engineering-activity-7465454634900316163-cU_H
+Date: 2026-05-27T17:31:26.400Z
+Content: Anthropic just published their engineering breakdown of how they're thinking about agent containment. And it is a must read.
+
+
+They also validated how important visibility is with strong isolation - a...
+

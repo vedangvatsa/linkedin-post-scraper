@@ -1,0 +1,41 @@
+{
+  "author_name": "Hari Srinivasan",
+  "author_profile_url": "https://www.linkedin.com/in/hsrinivasan1?miniProfileUrn=urn%3Ali%3Afs_miniProfile%3AACoAAABWiHAB3x9tfOfMKAs9qQf7-dXMy4KflAM",
+  "author_headline": "Chief Product Officer, LinkedIn Ecosystem",
+  "total_posts": 2,
+  "total_likes": 2190,
+  "avg_likes": 1095,
+  "max_likes": 1301,
+  "posts_10k_plus": 0,
+  "posts_5k_plus": 0,
+  "post_types": {
+    "article": 1,
+    "image": 1
+  },
+  "top_30_posts": [
+    {
+      "likes": 1301,
+      "comments": 65,
+      "shares": 141,
+      "content": "Excited to share we’re rolling out GenAI assisted messages today to help recruiters save time and engage with the right candidates.  \n\nAs special as this product is, this is just the beginning of how we will continue to use GenAI to help you hire in Recruiter.   A lot more to come :)",
+      "post_type": "article",
+      "has_image": false,
+      "has_video": false,
+      "posted_date": ""
+    },
+    {
+      "likes": 889,
+      "comments": 89,
+      "shares": 47,
+      "content": "It's been interesting to see hiring change with AI agents.\n\nBefore, I'd see recruiters enter a title into search, then scan a list of profiles one by one for key credentials.  Think top degrees, companies & schools designed to quickly highlight excellence to the human eye.\n\nNow, I see some recruiters starting to enter more precise search terms into Hiring Assistant. The AI agent then looks across all types of evidence (think work experiences, work product etc. ) and returns much higher fit candidates that are also more likely to want the job.  \n\nI have to imagine that soon a portfolio of real experiences will be way more important to get your foot in the door than any formal credential...",
+      "post_type": "image",
+      "has_image": true,
+      "has_video": false,
+      "posted_date": ""
+    }
+  ],
+  "all_content_snippets": [
+    "Excited to share we’re rolling out GenAI assisted messages today to help recruiters save time and engage with the right candidates.  \n\nAs special as this product is, this is just the beginning of how we will continue to use GenAI to help you hire in Recruiter.   A lot more to come :)",
+    "It's been interesting to see hiring change with AI agents.\n\nBefore, I'd see recruiters enter a title into search, then scan a list of profiles one by one for key credentials.  Think top degrees, companies & schools designed to quickly highlight excellence to the human eye.\n\nNow, I see some recruiter"
+  ]
+}

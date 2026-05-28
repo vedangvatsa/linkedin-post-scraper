@@ -1,0 +1,27 @@
+============================================================
+AUTHOR: Amir Satvat
+============================================================
+
+Profile URL:  https://www.linkedin.com/in/amirsatvat?miniProfileUrn=urn%3Ali%3Afsd_profile%3AACoAAAgi3VIBUS_5J6Ha0FBaQkJsByWxljir-2I
+Profile ID:   amirsatvat
+Headline:     Helping video game workers survive layoffs and get hired | Founder of ASGC | 4,900+ hires supported | BD Director at Tencent Games
+Avatar:       https://media.licdn.com/dms/image/v2/D4E03AQHEeNPKUo3wnw/profile-displayphoto-shrink_800_800/B4EZO8_Ip0HwAc-/0/1734042487762?e=1781740800&v=beta&t=Z8h-OqTR1Zq51lAfRE9Hvf9QLhSFr7htGMVCsgV-2qw
+
+Total Posts:  1
+Total Likes:  48
+Avg Likes:    48
+Max Likes:    48
+Posts 10k+:   0
+
+============================================================
+TOP 10 POSTS BY LIKES
+============================================================
+
+#1 | 48 likes | 1 comments | 2 shares
+URL: https://www.linkedin.com/posts/amirsatvat_asgc-games-jobs-workbook-now-serving-15000-activity-7465380075144925185-Ebtl
+Date: 2026-05-27T12:35:09.969Z
+Content: ASGC Games Jobs Workbook
+Now serving 15,000+ unique users a week!
+
+I have now moved the platform onto a dedicated 16GB RAM VM to dramatically improve stability. This has eliminated crashes as usage an...
+

@@ -1,0 +1,41 @@
+{
+  "author_name": "Gyanda Sachdeva",
+  "author_profile_url": "https://www.linkedin.com/in/gyanda?miniProfileUrn=urn%3Ali%3Afs_miniProfile%3AACoAAAFTu6IB42Ypf2Zw5yl3nbF5r2jAbtQUyAw",
+  "author_headline": "VP of Product Management at LinkedIn",
+  "total_posts": 2,
+  "total_likes": 1081,
+  "avg_likes": 540,
+  "max_likes": 621,
+  "posts_10k_plus": 0,
+  "posts_5k_plus": 0,
+  "post_types": {
+    "linkedinVideo": 1,
+    "article": 1
+  },
+  "top_30_posts": [
+    {
+      "likes": 621,
+      "comments": 77,
+      "shares": 52,
+      "content": "The LinkedIn Feed is designed to do more than just show updates; it’s built to unlock opportunity.\n\nEvery day, professionals come to LinkedIn to share insights and news, celebrate milestones and learnings, and connect with others who can help them in their professional lives. The Feed is where those moments come to life. It’s where a post sparks a conversation, a comment leads to a collaboration, and a shared idea opens the door to something bigger.\n\nIf you are curious what makes the LinkedIn Feed unique, watch this video. I've tried to take you behind-the-scenes on how we think about the Feed. How we think about the content that is surfaced, and the value we can help unlock. \n\nWhether it’s a job lead, a new partnership, or a fresh perspective, we believe the right content at the right time can change someone’s career—and that’s what drives us.",
+      "post_type": "linkedinVideo",
+      "has_image": false,
+      "has_video": false,
+      "posted_date": ""
+    },
+    {
+      "likes": 460,
+      "comments": 52,
+      "shares": 17,
+      "content": "We know that authenticity matters and we are committed to giving our members and customers authenticity signals throughout the LinkedIn community. In order to make it easy to spot these signals, starting next month, you’ll see who has a verification badge when scrolling through your Feed. \n\nData is telling us that LinkedIn members are eager for the opportunity to help build their credibility with more than 55 million professionals verified today. We still have more work to do but we are excited about the opportunity ahead. Thanks to Salvador Rodriguez at CNBC for taking the time to learn about this important work, and to Oscar Rodriguez for helping bring this vision to life. You can read the piece in full here:",
+      "post_type": "article",
+      "has_image": false,
+      "has_video": false,
+      "posted_date": ""
+    }
+  ],
+  "all_content_snippets": [
+    "The LinkedIn Feed is designed to do more than just show updates; it’s built to unlock opportunity.\n\nEvery day, professionals come to LinkedIn to share insights and news, celebrate milestones and learnings, and connect with others who can help them in their professional lives. The Feed is where those",
+    "We know that authenticity matters and we are committed to giving our members and customers authenticity signals throughout the LinkedIn community. In order to make it easy to spot these signals, starting next month, you’ll see who has a verification badge when scrolling through your Feed. \n\nData is "
+  ]
+}

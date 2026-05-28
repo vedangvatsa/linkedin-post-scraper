@@ -1,0 +1,29 @@
+{
+  "author_name": "Tsun-Hsuan Wang",
+  "author_profile_url": "https://www.linkedin.com/in/tsun-hsuan-wang-58a912180?miniProfileUrn=urn%3Ali%3Afsd_profile%3AACoAACrZjboBcvndDgE70kTJGhgTWE0CmYouDtE",
+  "author_headline": "Member of Technical Staff @ Genesis AI",
+  "total_posts": 1,
+  "total_likes": 29,
+  "avg_likes": 29,
+  "max_likes": 29,
+  "posts_10k_plus": 0,
+  "posts_5k_plus": 0,
+  "post_types": {
+    "post": 1
+  },
+  "top_30_posts": [
+    {
+      "likes": 29,
+      "comments": 3,
+      "shares": 1,
+      "content": "Simulation has been a game changer for accelerating our internal model iteration and development cycles. Looking ahead, we’re scaling simulation for evaluation, learning from experience, and ultimately enabling a self-improving loop for physical AI. We believe simulation is a critical piece of infrastructure for cracking robotics!!",
+      "post_type": "post",
+      "has_image": false,
+      "has_video": false,
+      "posted_date": "2026-05-27T18:06:44.302Z"
+    }
+  ],
+  "all_content_snippets": [
+    "Simulation has been a game changer for accelerating our internal model iteration and development cycles. Looking ahead, we’re scaling simulation for evaluation, learning from experience, and ultimately enabling a self-improving loop for physical AI. We believe simulation is a critical piece of infra"
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "author_name": "Make",
+  "author_profile_url": "https://www.linkedin.com/company/itsmakehq/posts",
+  "author_headline": "",
+  "total_posts": 1,
+  "total_likes": 206,
+  "avg_likes": 206,
+  "max_likes": 206,
+  "posts_10k_plus": 0,
+  "posts_5k_plus": 0,
+  "post_types": {
+    "image": 1
+  },
+  "top_30_posts": [
+    {
+      "likes": 206,
+      "comments": 24,
+      "shares": 17,
+      "content": "Make x Agent.ai 🚀\n\nAn exciting partnership in the agent automation and marketplace space is here:\n\n✔ ️Agent.AI agents can now be called directly from within Make AI Agents for more business intelligence and faster decisions.\n✔ No-code orchestration means you can add Agent.AI as a tool to any Make AI Agent, no raw APIs, no hacks, just a clean, visual experience.\n✔️ One-of-a-kind flexibility with more choices, options, and control for users.\n\nRead more about this announcement: http://ma.ke/41eacur",
+      "post_type": "image",
+      "has_image": true,
+      "has_video": false,
+      "posted_date": ""
+    }
+  ],
+  "all_content_snippets": [
+    "Make x Agent.ai 🚀\n\nAn exciting partnership in the agent automation and marketplace space is here:\n\n✔ ️Agent.AI agents can now be called directly from within Make AI Agents for more business intelligence and faster decisions.\n✔ No-code orchestration means you can add Agent.AI as a tool to any Make AI"
+  ]
+}

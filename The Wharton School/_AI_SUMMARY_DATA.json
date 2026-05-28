@@ -1,0 +1,29 @@
+{
+  "author_name": "The Wharton School",
+  "author_profile_url": "https://www.linkedin.com/company/the-wharton-school/posts",
+  "author_headline": "",
+  "total_posts": 1,
+  "total_likes": 291,
+  "avg_likes": 291,
+  "max_likes": 291,
+  "posts_10k_plus": 0,
+  "posts_5k_plus": 0,
+  "post_types": {
+    "linkedinEvent": 1
+  },
+  "top_30_posts": [
+    {
+      "likes": 291,
+      "comments": 171,
+      "shares": 54,
+      "content": "Dean Erika H. James and Reid Hoffman, tech visionary and co-founder of LinkedIn, examine the profound implications of an AI-powered future.\n\nDrawing from his upcoming book, “Superagency,” Hoffman presents a roadmap for harnessing AI to empower individuals, drive societal progress, and unlock new possibilities. While acknowledging the complexities of an AI-driven world, the discussion delves into AI’s potential to reshape industries, enhance personal agency, and address global challenges.\n\nYou can learn more about Hoffman’s upcoming book, “Superagency,” here: https://whr.tn/40tpcV0",
+      "post_type": "linkedinEvent",
+      "has_image": false,
+      "has_video": false,
+      "posted_date": ""
+    }
+  ],
+  "all_content_snippets": [
+    "Dean Erika H. James and Reid Hoffman, tech visionary and co-founder of LinkedIn, examine the profound implications of an AI-powered future.\n\nDrawing from his upcoming book, “Superagency,” Hoffman presents a roadmap for harnessing AI to empower individuals, drive societal progress, and unlock new pos"
+  ]
+}

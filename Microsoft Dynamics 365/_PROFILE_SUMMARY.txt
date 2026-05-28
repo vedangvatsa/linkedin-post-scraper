@@ -1,0 +1,29 @@
+============================================================
+AUTHOR: Microsoft Dynamics 365
+============================================================
+
+Profile URL:  https://www.linkedin.com/showcase/microsoft-dynamics/posts
+Profile ID:   showcase
+Headline:     
+Avatar:       https://media.licdn.com/dms/image/v2/C4E0BAQFXmfZJomhCcg/company-logo_400_400/company-logo_400_400/0/1630612268078/microsoft_dynamics_logo?e=1781740800&v=beta&t=MQccDnu6Js1FUwglpTGlAdzGpCQMCoqiJD178oRTQx8
+
+Total Posts:  2
+Total Likes:  3,326
+Avg Likes:    1,663
+Max Likes:    2,476
+Posts 10k+:   0
+
+============================================================
+TOP 10 POSTS BY LIKES
+============================================================
+
+#1 | 2,476 likes | 38 comments | 234 shares
+URL: https://www.linkedin.com/posts/microsoft-dynamics_discover-interactive-ai-powered-assistance-ugcPost-7038557379365376000-DIB0?utm_source=combined_share_message&utm_medium=member_desktop&rcm=ACoAADqWkE4BpiVskfmvDQB0LmZZLtJ0Rup2ME4
+Date: 
+Content: Discover interactive, AI-powered assistance across business functions with Dynamics 365 Copilot....
+
+#2 | 850 likes | 50 comments | 174 shares
+URL: https://www.linkedin.com/posts/microsoft-dynamics_at-microsoft-we-believe-agentic-business-ugcPost-7386416207454818305-324u?utm_source=combined_share_message&utm_medium=member_desktop&rcm=ACoAADR2tr0BSG8tIEQfMMtX8P1rjBuxrA1SAiM
+Date: 
+Content: At Microsoft, we believe agentic business applications are the future of enterprise transformation. With Dynamics 365, organizations are building secure, unified data foundations and deploying busines...
+

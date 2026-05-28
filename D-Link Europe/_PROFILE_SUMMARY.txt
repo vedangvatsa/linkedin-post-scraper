@@ -1,0 +1,71 @@
+============================================================
+AUTHOR: D-Link Europe
+============================================================
+
+Profile URL:  https://www.linkedin.com/company/dlinkeurope/posts
+Profile ID:   company
+Headline:     
+Avatar:       https://media.licdn.com/dms/image/v2/C4D0BAQEhotUb13j7Ng/company-logo_400_400/company-logo_400_400/0/1631349183089?e=1781740800&v=beta&t=fpZUsXZVpAq7cAqX1zT9iCk8Qz4lrfcgzLqZidBnCaE
+
+Total Posts:  10
+Total Likes:  210
+Avg Likes:    21
+Max Likes:    45
+Posts 10k+:   0
+
+============================================================
+TOP 10 POSTS BY LIKES
+============================================================
+
+#1 | 45 likes | 4 comments | 5 shares
+URL: https://www.linkedin.com/posts/dlinkeurope_mwc-mwcbarcelona-dlink-share-7036984488781860864-9pKy?utm_source=combined_share_message&utm_medium=member_desktop&rcm=ACoAADYN1x8BUnZ4RDBVhhmaGFL__JctXbNFTfo
+Date: 
+Content: It's the last day of MWC 2023! But there’s still time to see how we plan to transform how you manage businesses, streamline industrial IoT deployments and enhance smart home experiences. Visit us at 2...
+
+#2 | 32 likes | 2 comments | 2 shares
+URL: https://www.linkedin.com/posts/dlinkeurope_aquillaproai-wifi-gooddesignawards-activity-7115666793620230144-SGRW?utm_source=combined_share_message&utm_medium=member_desktop&rcm=ACoAAFRikiYBS2-2G4O4WUoa3CckCT7jAEDbkMU
+Date: 
+Content: We are proud to announce that D-Link’s AQUILA PRO AI AX3000 Wi-Fi 6 smart mesh system has been honoured with the 2023 Good Design Award - a prestigious global design evaluation from Japan, known for r...
+
+#3 | 25 likes | 0 comments | 1 shares
+URL: https://www.linkedin.com/posts/dlinkeurope_hybrid-working-ugcPost-7110545380475318272-ZJqQ?utm_source=combined_share_message&utm_medium=member_desktop&rcm=ACoAADDznUMBSGZTwfJSk5-BbreeA2xJfv-0gXs
+Date: 
+Content: For many, working from home still comes with complications. According to our own research, poor broadband is still causing issues for hybrid workers, with over half of those surveyed listing it as a c...
+
+#4 | 24 likes | 0 comments | 5 shares
+URL: https://www.linkedin.com/posts/dlinkeurope_5g-lte-connectivity-share-7080817483330277377-QbY6?utm_source=combined_share_message&utm_medium=member_desktop&rcm=ACoAACfCuYsBGD_PdbNxvK00Yc_CBftzAgJxHwE
+Date: 
+Content: Embrace the power of lightning-fast 5G connectivity with D-Link's 5G/LTE Outdoor CPE. This device unlocks the potential of next-generation networks, offering seamless internet access and enhanced prod...
+
+#5 | 22 likes | 1 comments | 3 shares
+URL: https://www.linkedin.com/posts/dlinkeurope_5g-lte-outdoorconnectivity-activity-7118150870508212224-Lq8V?utm_source=combined_share_message&utm_medium=member_desktop&rcm=ACoAABuxQPsB9DAXOP6314kBWPuiGaRW0h_twaQ
+Date: 
+Content: Have you considered how 5G can help your business? D-Link's 5G/LTE Outdoor CPE delivers high-speed 5G connectivity in outdoor and remote settings. It's your gateway to reliable 5G internet access, whe...
+
+#6 | 18 likes | 1 comments | 2 shares
+URL: https://www.linkedin.com/posts/dlinkeurope_surveillance-poe-dlink-ugcPost-7117410969621786624-meFL?utm_source=combined_share_message&utm_medium=member_desktop&rcm=ACoAAFRikiYBS2-2G4O4WUoa3CckCT7jAEDbkMU
+Date: 
+Content: When it comes to surveillance, reliability is non-negotiable. D-Link's Gigabit PoE Smart Surveillance Switches combine gigabit speeds, Power over Ethernet convenience, and intelligent features designe...
+
+#7 | 15 likes | 0 comments | 3 shares
+URL: https://www.linkedin.com/posts/dlinkeurope_what-place-can-ar-and-vr-technology-have-ugcPost-7054038386679926784-OR79?utm_source=combined_share_message&utm_medium=member_desktop&rcm=ACoAAFNyTjcB_yJkFzIRpZWxRoKXQFPJwk3LyhQ
+Date: 
+Content: While the futuristic vision of the #metaverse may still be a long way off, the AR and VR sector is likely to continue growing at an increasing pace as the technology evolves and the relative costs red...
+
+#8 | 12 likes | 0 comments | 5 shares
+URL: https://www.linkedin.com/posts/dlinkeurope_d-link-nuclias-cloud-for-education-your-share-7085166208685072385-fnAU?utm_source=combined_share_message&utm_medium=member_desktop&rcm=ACoAACfCuYsBGD_PdbNxvK00Yc_CBftzAgJxHwE
+Date: 
+Content: Education is faced with a colossal task of tackling digital transformation and how it affects student learning. 
+
+As new technologies are spurring the digital learning process, the learning environmen...
+
+#9 | 11 likes | 0 comments | 5 shares
+URL: https://www.linkedin.com/posts/dlinkeurope_networksecurity-vpnrouter-businesswifi-share-7078295819367391232-SUjo?utm_source=combined_share_message&utm_medium=member_desktop&rcm=ACoAACfCuYsBGD_PdbNxvK00Yc_CBftzAgJxHwE
+Date: 
+Content: Network security is a priority for businesses of all sizes in today's age. Designed to safeguard your business, D-Link's Unified Services VPN Router offers advanced VPN connectivity, firewall protecti...
+
+#10 | 6 likes | 0 comments | 3 shares
+URL: https://www.linkedin.com/posts/dlinkeurope_what-is-the-difference-between-nuclias-cloud-share-7097151226437357568-EwV-?utm_source=combined_share_message&utm_medium=member_desktop&rcm=ACoAAD5xb0cBcXcywU3CieSEYi_FFKJPpkOt-DU
+Date: 
+Content: Whether you're a small business seeking an out-of-the-box solution or a larger organisation needing robust functionality and control, D-Link Nuclias fits your needs. Choose between Nuclias Cloud (100%...
+

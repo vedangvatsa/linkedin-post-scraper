@@ -1,0 +1,24 @@
+============================================================
+AUTHOR: Peter Lee
+============================================================
+
+Profile URL:  https://www.linkedin.com/in/peterlee4?miniProfileUrn=urn%3Ali%3Afs_miniProfile%3AACoAAACmET4Bd_wNRJpYIpEc-8XxY2kOR5Cz0BM
+Profile ID:   peterlee4
+Headline:     President, Microsoft Science
+Avatar:       https://media.licdn.com/dms/image/v2/C4E03AQHm0YlXUx8-ew/profile-displayphoto-shrink_800_800/profile-displayphoto-shrink_800_800/0/1516320157149?e=1781740800&v=beta&t=gN0iLBibS6wUgY1Hq2zye4IRDdkiSninKY10ESAiVEY
+
+Total Posts:  1
+Total Likes:  2,974
+Avg Likes:    2,974
+Max Likes:    2,974
+Posts 10k+:   0
+
+============================================================
+TOP 10 POSTS BY LIKES
+============================================================
+
+#1 | 2,974 likes | 75 comments | 283 shares
+URL: https://www.linkedin.com/posts/peterlee4_phi-4-is-here-a-small-language-model-activity-7273141562191015937-jbCz?utm_source=combined_share_message&utm_medium=member_desktop&rcm=ACoAAC_NOXkB4T0aE4RjNdO72ipp-h4Ixun64U4
+Date: 
+Content: 🚀 Phi-4 is here! A small language model that performs as well as (and often better than) large models on certain types of complex reasoning tasks such as math. Useful for us in @MSFTResearch, and avai...
+

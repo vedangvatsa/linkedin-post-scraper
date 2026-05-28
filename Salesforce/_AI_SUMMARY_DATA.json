@@ -1,0 +1,29 @@
+{
+  "author_name": "Salesforce",
+  "author_profile_url": "https://www.linkedin.com/company/salesforce/posts",
+  "author_headline": "",
+  "total_posts": 1,
+  "total_likes": 92,
+  "avg_likes": 92,
+  "max_likes": 92,
+  "posts_10k_plus": 0,
+  "posts_5k_plus": 0,
+  "post_types": {
+    "linkedinVideo": 1
+  },
+  "top_30_posts": [
+    {
+      "likes": 92,
+      "comments": 7,
+      "shares": 4,
+      "content": "Employee well-being is good for business. Technology can help engage your workforce and support your bottom line.\n\nHear how Arianna Huffington and Thrive Global are integrating with Slack to help your company beat burnout and help us live—and work—better. \n\nWatch the on-demand keynote from World Tour Toronto 2023 now: https://lnkd.in/gPEdJ69T",
+      "post_type": "linkedinVideo",
+      "has_image": false,
+      "has_video": false,
+      "posted_date": ""
+    }
+  ],
+  "all_content_snippets": [
+    "Employee well-being is good for business. Technology can help engage your workforce and support your bottom line.\n\nHear how Arianna Huffington and Thrive Global are integrating with Slack to help your company beat burnout and help us live—and work—better. \n\nWatch the on-demand keynote from World Tou"
+  ]
+}

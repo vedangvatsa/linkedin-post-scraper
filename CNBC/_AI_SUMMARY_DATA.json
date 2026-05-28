@@ -1,0 +1,29 @@
+{
+  "author_name": "CNBC",
+  "author_profile_url": "https://www.linkedin.com/company/cnbc/posts",
+  "author_headline": "",
+  "total_posts": 1,
+  "total_likes": 671,
+  "avg_likes": 671,
+  "max_likes": 671,
+  "posts_10k_plus": 0,
+  "posts_5k_plus": 0,
+  "post_types": {
+    "linkedinVideo": 1
+  },
+  "top_30_posts": [
+    {
+      "likes": 671,
+      "comments": 40,
+      "shares": 59,
+      "content": "Salesforce co-founder, chairman and CEO Marc Benioff joined CNBC's \"Squawk Box\" to discuss the $500 billion Stargate AI project, state of the AI technology race, Microsoft-OpenAI partnership, what to expect in the new Trump administration, future of Time magazine, and more.\n\nSee more of the interview at the #linkinbio",
+      "post_type": "linkedinVideo",
+      "has_image": false,
+      "has_video": false,
+      "posted_date": ""
+    }
+  ],
+  "all_content_snippets": [
+    "Salesforce co-founder, chairman and CEO Marc Benioff joined CNBC's \"Squawk Box\" to discuss the $500 billion Stargate AI project, state of the AI technology race, Microsoft-OpenAI partnership, what to expect in the new Trump administration, future of Time magazine, and more.\n\nSee more of the intervie"
+  ]
+}

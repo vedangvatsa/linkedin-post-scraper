@@ -1,0 +1,29 @@
+{
+  "author_name": "Steven Bathiche",
+  "author_profile_url": "https://www.linkedin.com/in/steven-bathiche?miniProfileUrn=urn%3Ali%3Afs_miniProfile%3AACoAAAA5LksBko4NLlH_SmVi8YrFyo1wGc4oQT4",
+  "author_headline": "Technical Fellow @ Microsoft | CVP, Windows and Devices",
+  "total_posts": 1,
+  "total_likes": 252,
+  "avg_likes": 252,
+  "max_likes": 252,
+  "posts_10k_plus": 0,
+  "posts_5k_plus": 0,
+  "post_types": {
+    "article": 1
+  },
+  "top_30_posts": [
+    {
+      "likes": 252,
+      "comments": 9,
+      "shares": 28,
+      "content": "Copilot+ PCs are ushering in a new era of intelligent computing, powered by NPU’s that run at 40+ TOPS. This makes possible advanced A.I. features and smarter search, all running locally on your device.",
+      "post_type": "article",
+      "has_image": false,
+      "has_video": false,
+      "posted_date": ""
+    }
+  ],
+  "all_content_snippets": [
+    "Copilot+ PCs are ushering in a new era of intelligent computing, powered by NPU’s that run at 40+ TOPS. This makes possible advanced A.I. features and smarter search, all running locally on your device."
+  ]
+}

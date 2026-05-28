@@ -1,0 +1,26 @@
+============================================================
+AUTHOR: Salesforce News & Insights
+============================================================
+
+Profile URL:  https://www.linkedin.com/showcase/salesforce-news/posts
+Profile ID:   showcase
+Headline:     
+Avatar:       https://media.licdn.com/dms/image/v2/C4D0BAQFH4e02CBfmSA/company-logo_400_400/company-logo_400_400/0/1630485679268/salesforce_news_logo?e=1781740800&v=beta&t=GlGnDSYBUp1lRMvAZ9cckJSsyXcX_5hTqDiOwsZzeso
+
+Total Posts:  1
+Total Likes:  1,951
+Avg Likes:    1,951
+Max Likes:    1,951
+Posts 10k+:   0
+
+============================================================
+TOP 10 POSTS BY LIKES
+============================================================
+
+#1 | 1,951 likes | 24 comments | 317 shares
+URL: https://www.linkedin.com/posts/salesforce-news_agentforce-is-what-ai-was-meant-to-be-ugcPost-7274959185736286208-Rsqb?utm_source=combined_share_message&utm_medium=member_desktop&rcm=ACoAAFJlkmABZxfmb_G3HTspSmPohk2_pVAhOqk
+Date: 
+Content: Agentforce is what AI was meant to be. 
+
+Agentforce 2.0 will help customers bring digital labor to every employee and every team in every workflow. It can tackle more complicated tasks with the trust ...
+

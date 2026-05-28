@@ -1,0 +1,29 @@
+{
+  "author_name": "Savee",
+  "author_profile_url": "https://www.linkedin.com/company/letsavee/posts",
+  "author_headline": "1,600 followers",
+  "total_posts": 1,
+  "total_likes": 1,
+  "avg_likes": 1,
+  "max_likes": 1,
+  "posts_10k_plus": 0,
+  "posts_5k_plus": 0,
+  "post_types": {
+    "post": 1
+  },
+  "top_30_posts": [
+    {
+      "likes": 1,
+      "comments": 0,
+      "shares": 0,
+      "content": "The latest motion trending on Savee",
+      "post_type": "post",
+      "has_image": false,
+      "has_video": false,
+      "posted_date": "2026-05-28T16:54:27.827Z"
+    }
+  ],
+  "all_content_snippets": [
+    "The latest motion trending on Savee"
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "author_name": "Thomas Kurian",
+  "author_profile_url": "https://www.linkedin.com/in/thomas-kurian-469b6219?miniProfileUrn=urn%3Ali%3Afs_miniProfile%3AACoAAAPoihEBiBmmg87UQXgpurPIs_mwnZYnMEI",
+  "author_headline": "CEO at Google Cloud",
+  "total_posts": 1,
+  "total_likes": 7124,
+  "avg_likes": 7124,
+  "max_likes": 7124,
+  "posts_10k_plus": 0,
+  "posts_5k_plus": 1,
+  "post_types": {
+    "linkedinVideo": 1
+  },
+  "top_30_posts": [
+    {
+      "likes": 7124,
+      "comments": 218,
+      "shares": 855,
+      "content": "Today, we announced Gemini Enterprise - the new front door for AI in the workplace. \n\nGemini Enterprise brings the best of Google AI to every employee through an intuitive chat interface that unifies six core components -\n\n- A platform powered by Google’s most advanced Gemini models, providing world-class intelligence for every task;\n- A no-code workbench that lets any user across the organization analyze information and orchestrate agents to automate processes;\n- A suite of pre-built Google agents for specialized jobs;\n- Secure connection to your company’s data wherever it lives – from Google Workspace to Microsoft 365 to business applications like Salesforce and SAP;\n- A central governance framework so you can visualize, secure and audit all of your agents from one place;\n- All built on a principle of openness with an ecosystem of over 100,000 partners, ensuring customer choice and fostering innovation.\n\nWe shared a number of new capabilities across Workspace, Customer Engagement Sui",
+      "post_type": "linkedinVideo",
+      "has_image": false,
+      "has_video": false,
+      "posted_date": ""
+    }
+  ],
+  "all_content_snippets": [
+    "Today, we announced Gemini Enterprise - the new front door for AI in the workplace. \n\nGemini Enterprise brings the best of Google AI to every employee through an intuitive chat interface that unifies six core components -\n\n- A platform powered by Google’s most advanced Gemini models, providing world"
+  ]
+}

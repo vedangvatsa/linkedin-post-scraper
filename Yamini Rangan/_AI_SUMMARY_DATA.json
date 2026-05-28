@@ -1,0 +1,29 @@
+{
+  "author_name": "Yamini Rangan",
+  "author_profile_url": "https://www.linkedin.com/in/yaminirangan?miniProfileUrn=urn%3Ali%3Afs_miniProfile%3AACoAAAAIzIoBFbLz5d6WyOLuL4CXRao56tHDMnY",
+  "author_headline": "Chief Executive Officer at HubSpot",
+  "total_posts": 1,
+  "total_likes": 715,
+  "avg_likes": 715,
+  "max_likes": 715,
+  "posts_10k_plus": 0,
+  "posts_5k_plus": 0,
+  "post_types": {
+    "article": 1
+  },
+  "top_30_posts": [
+    {
+      "likes": 715,
+      "comments": 132,
+      "shares": 73,
+      "content": "Every leader I talk to says the same thing about AI: They’re excited by the potential, but disappointed with current results. The gap isn’t intelligence. It’s context.\n\nIn the past, your tools brought you the data AND your people applied judgment based on the context they know. They know which campaigns will convert best because they understand the audience. Which deals will actually close based on prior patterns. Which customer escalations to prioritize based on conversations they are having.  \n\nBut that context is buried in people's heads, scattered across systems, and hidden in how your team actually works. Without that context you get output from AI (like emails, research, summaries), but not better outcomes. \n\nOur point of view is this: for AI to drive outcomes, it needs shared context. And shared context is the combination of data about your customer, knowledge about how your team and business actually work, and the ability to learn. That is what will help humans and AI agents to",
+      "post_type": "article",
+      "has_image": false,
+      "has_video": false,
+      "posted_date": ""
+    }
+  ],
+  "all_content_snippets": [
+    "Every leader I talk to says the same thing about AI: They’re excited by the potential, but disappointed with current results. The gap isn’t intelligence. It’s context.\n\nIn the past, your tools brought you the data AND your people applied judgment based on the context they know. They know which campa"
+  ]
+}

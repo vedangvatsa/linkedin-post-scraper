@@ -1,0 +1,29 @@
+{
+  "author_name": "Deedy Das",
+  "author_profile_url": "https://www.linkedin.com/in/debarghyadas?miniProfileUrn=urn%3Ali%3Afsd_profile%3AACoAAAmYlT8BdMPw5UJeQWQ1d7_X3nLAJJMawX8",
+  "author_headline": "Partner at Menlo Ventures | Investing in AI startups!",
+  "total_posts": 1,
+  "total_likes": 1142,
+  "avg_likes": 1142,
+  "max_likes": 1142,
+  "posts_10k_plus": 0,
+  "posts_5k_plus": 0,
+  "post_types": {
+    "post": 1
+  },
+  "top_30_posts": [
+    {
+      "likes": 1142,
+      "comments": 40,
+      "shares": 39,
+      "content": "A 19-year old broke into India's largest high school examination system of 2M+ students a year, the CBSE, and was able to view and CHANGE any students' marks. \n\nHe responsibly wrote to the team 3 months ago, and it took them 3 days to fix only one of the issues. Today, they took the entire website down.\n\nThis is a absolute embarrassment. The futures and lives of millions rests in the hands of the utterly incompetent. There is also no mass media reporting on the matter. \n\nThis topic is close to me because not only is this the education system I went through, but 12 years ago and silently for 5yrs since, I'd written about and reported a much less severe vulnerability allowing me to scrape these results too. More than a decade later, not much has changed. \n\nThis 19yo, Nisarga Adhikary, wrote a great piece outlining each vulnerability he reverse engineered:\n - the master password leak\n - the client-side 2fac / OTP validation workaround\n - tokenless access to the entire internal app (dashbo",
+      "post_type": "post",
+      "has_image": true,
+      "has_video": false,
+      "posted_date": "2026-05-26T04:36:08.810Z"
+    }
+  ],
+  "all_content_snippets": [
+    "A 19-year old broke into India's largest high school examination system of 2M+ students a year, the CBSE, and was able to view and CHANGE any students' marks. \n\nHe responsibly wrote to the team 3 months ago, and it took them 3 days to fix only one of the issues. Today, they took the entire website d"
+  ]
+}

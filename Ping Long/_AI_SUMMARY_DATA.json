@@ -1,0 +1,29 @@
+{
+  "author_name": "Ping Long",
+  "author_profile_url": "https://www.linkedin.com/in/pinglong?miniProfileUrn=urn%3Ali%3Afsd_profile%3AACoAAAAaN88BIh52cRfybyrm3ZcMxFMdVeLItPk",
+  "author_headline": "Post-Von Neumann Fellow @ 0kernel.ai | Agentic AI Infrastructure Architect | Kernel Bypass • 0-Copy | HW/SW Co-Design | Rust • C++ • ARM64 • RISC-V | Data Plane | Ex-Microsoft | Founder @SiliconLanguage | SPDK | Tapestry",
+  "total_posts": 1,
+  "total_likes": 5,
+  "avg_likes": 5,
+  "max_likes": 5,
+  "posts_10k_plus": 0,
+  "posts_5k_plus": 0,
+  "post_types": {
+    "post": 1
+  },
+  "top_30_posts": [
+    {
+      "likes": 5,
+      "comments": 0,
+      "shares": 3,
+      "content": "The era of writing manual compute kernels for every new AI accelerator is over. As we transition from monolithic von Neumann architectures to highly heterogeneous, memory-centric paradigms (like Analog Compute-in-Memory and RISC-V arrays), human engineering simply cannot scale to meet the \"Memory Wall.\"\n\nToday, as part of the Tensorplane AI Foundry's mission, we are open-sourcing our architectural blueprint for bridging this exact gap.\n\nThis document details our progressive MLIR lowering pipeline and agentic tuning loop for managing highly constrained Domain-Specific Architectures (DSAs). We break down how to bridge high-level runtimes (PyTorch, JAX, vLLM) directly to bare-metal hardware orchestration using: \n1️⃣ Custom MLIR spatial tiling layouts for analog/mixed-signal crossbars. \n2️⃣ Decoupled, asynchronous RISC-V data movement via circular producer-consumer queues. \n3️⃣ Autonomous LLM Agents (Planner, Executor, Summarizer) that utilize Beam Search and \"Optimization Memory\" to itera",
+      "post_type": "post",
+      "has_image": false,
+      "has_video": false,
+      "posted_date": "2026-05-28T01:59:53.842Z"
+    }
+  ],
+  "all_content_snippets": [
+    "The era of writing manual compute kernels for every new AI accelerator is over. As we transition from monolithic von Neumann architectures to highly heterogeneous, memory-centric paradigms (like Analog Compute-in-Memory and RISC-V arrays), human engineering simply cannot scale to meet the \"Memory Wa"
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "author_name": "Coda",
+  "author_profile_url": "https://www.linkedin.com/company/codainc/posts",
+  "author_headline": "",
+  "total_posts": 1,
+  "total_likes": 144,
+  "avg_likes": 144,
+  "max_likes": 144,
+  "posts_10k_plus": 0,
+  "posts_5k_plus": 0,
+  "post_types": {
+    "linkedinVideo": 1
+  },
+  "top_30_posts": [
+    {
+      "likes": 144,
+      "comments": 9,
+      "shares": 33,
+      "content": "Get instant answers, from 500+ tools and all of your Coda docs.\nToday, we’re partnering with Snowflake to launch Coda Brain, your team’s favorite know-it-all. It’s a turnkey AI platform that understands all your company’s knowledge and data by syncing all your tools into a comprehensive, up-to-date brain so you can spend less time hunting for information—and more time putting data to work.\n\nCoda Brain is secure, inside and out. It’s fluent in words and data. It combats hallucinations with verifiable answers. And best of all, it’s connected to Coda docs.\n\nGet an early look at Coda Brain: coda.io/brain",
+      "post_type": "linkedinVideo",
+      "has_image": false,
+      "has_video": false,
+      "posted_date": ""
+    }
+  ],
+  "all_content_snippets": [
+    "Get instant answers, from 500+ tools and all of your Coda docs.\nToday, we’re partnering with Snowflake to launch Coda Brain, your team’s favorite know-it-all. It’s a turnkey AI platform that understands all your company’s knowledge and data by syncing all your tools into a comprehensive, up-to-date "
+  ]
+}

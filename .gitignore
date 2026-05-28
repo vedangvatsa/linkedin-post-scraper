@@ -3,6 +3,10 @@ linkedin_cache/
 cache/
 LinkedIn_Posts_All.csv
 
+# Ignore raw massive post JSON files recursively
+post_*.json
+**/post_*.json
+
 # Python temp files
 __pycache__/
 *.pyc

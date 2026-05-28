@@ -1,0 +1,41 @@
+{
+  "author_name": "Daniel Shapero",
+  "author_profile_url": "https://www.linkedin.com/in/dshapero?miniProfileUrn=urn%3Ali%3Afs_miniProfile%3AACoAAAAEysoBV5LtrU5QSda9I2XVDeDV4xqxYcI",
+  "author_headline": "CEO at LinkedIn",
+  "total_posts": 2,
+  "total_likes": 1405,
+  "avg_likes": 702,
+  "max_likes": 911,
+  "posts_10k_plus": 0,
+  "posts_5k_plus": 0,
+  "post_types": {
+    "image": 1,
+    "linkedinVideo": 1
+  },
+  "top_30_posts": [
+    {
+      "likes": 911,
+      "comments": 51,
+      "shares": 12,
+      "content": "When you’re a fan… was fun for Ryan and I to catch up with David and Ben, hosts of Acquired podcast. If you haven’t listened to their latest episode on IKEA, I highly recommend",
+      "post_type": "image",
+      "has_image": true,
+      "has_video": false,
+      "posted_date": ""
+    },
+    {
+      "likes": 494,
+      "comments": 54,
+      "shares": 26,
+      "content": "Day 2 observations from Davos. Everyone wants to be seen as an AI and Agentic solution.  How are brands standing out in a world where trust is scarce and case studies are still materializing?  #ThinkAboutIt",
+      "post_type": "linkedinVideo",
+      "has_image": false,
+      "has_video": false,
+      "posted_date": ""
+    }
+  ],
+  "all_content_snippets": [
+    "When you’re a fan… was fun for Ryan and I to catch up with David and Ben, hosts of Acquired podcast. If you haven’t listened to their latest episode on IKEA, I highly recommend",
+    "Day 2 observations from Davos. Everyone wants to be seen as an AI and Agentic solution.  How are brands standing out in a world where trust is scarce and case studies are still materializing?  #ThinkAboutIt"
+  ]
+}

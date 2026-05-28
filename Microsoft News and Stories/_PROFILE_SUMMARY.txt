@@ -1,0 +1,29 @@
+============================================================
+AUTHOR: Microsoft News and Stories
+============================================================
+
+Profile URL:  https://www.linkedin.com/showcase/microsoft-news-and-stories/posts
+Profile ID:   showcase
+Headline:     
+Avatar:       https://media.licdn.com/dms/image/v2/D560BAQG6oX1f0hSGrA/company-logo_400_400/company-logo_400_400/0/1707169455651/microsoft_news_ands_stories_logo?e=1781740800&v=beta&t=_6sLB_OI3rPscZQlT7_MhSj4d-DvcZvDVu85CttUlM8
+
+Total Posts:  2
+Total Likes:  5,706
+Avg Likes:    2,853
+Max Likes:    5,416
+Posts 10k+:   0
+
+============================================================
+TOP 10 POSTS BY LIKES
+============================================================
+
+#1 | 5,416 likes | 271 comments | 958 shares
+URL: https://www.linkedin.com/posts/microsoft-news-and-stories_helping-our-customers-through-the-crowdstrike-activity-7220447209564073984-05Ai?utm_source=combined_share_message&utm_medium=member_desktop&rcm=ACoAABH8VUEB40HAsJkZGhmIcqLJDgeI4XY9a7s
+Date: 
+Content: Read an update on what we’ve done to help Microsoft customers recover from the recent CrowdStrike outage. Learn about our actions from the start of the incident and our collaboration with customers, c...
+
+#2 | 290 likes | 22 comments | 42 shares
+URL: https://www.linkedin.com/posts/microsoft-news-and-stories_beware-of-double-agents-how-ai-can-fortify-activity-7391837941414809600-sq8c?utm_source=combined_share_message&utm_medium=member_desktop&rcm=ACoAAFUQ1rMBnKlItCJqYGL9C_CMNFJq6uTG0hc
+Date: 
+Content: Agents will keep joining and adapting at work — some may become double agents. With proper controls, we can protect ourselves. Read Microsoft Security EVP Charlie Bell's blog on how leaders can secure...
+

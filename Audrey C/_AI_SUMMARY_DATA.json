@@ -1,0 +1,29 @@
+{
+  "author_name": "Audrey C.",
+  "author_profile_url": "https://www.linkedin.com/in/audrey-c-ampbell?miniProfileUrn=urn%3Ali%3Afsd_profile%3AACoAABxu7UQBOsgKprZMSzLJDpC5tTkLLZdzu5w",
+  "author_headline": "Operations Leader, Multi-Unit Medical Aesthetics | +22% Recurring Revenue | AI Implementation, EMR & KPI Systems | Founder, The Audrey Aesthetic",
+  "total_posts": 1,
+  "total_likes": 8,
+  "avg_likes": 8,
+  "max_likes": 8,
+  "posts_10k_plus": 0,
+  "posts_5k_plus": 0,
+  "post_types": {
+    "post": 1
+  },
+  "top_30_posts": [
+    {
+      "likes": 8,
+      "comments": 1,
+      "shares": 1,
+      "content": "Anthropic released a 31-page prompting playbook this week. Five fixes if your Claude outputs have gotten worse since 4.7 dropped:\nClaude 4.7 is much more literal than the previous version. In 4.6, “clean this up” was interpreted as fix typos, restructure, tighten. In 4.7, it does exactly that, nothing more. Spell every step out: fix typos, shorten any sentence over twenty-five words, restructure for flow.\nClaude decides response length based on how hard your question sounds. “Summarize this” returns one sentence. “Give me a full in-depth breakdown” returns three paragraphs. Ask for the depth you actually want.\n\nAnthropic explicitly recommended dropping all-caps and dropping “you must.” Claude 4.7 reads aggressive language as a red flag. Conversational phrasing performs better.\n\nFor creative work like patient \ncommunications, brand copy, or building something from scratch, add the phrase “go beyond the big six.” That phrase is pulled directly from the playbook and pushes Claude past the",
+      "post_type": "post",
+      "has_image": false,
+      "has_video": false,
+      "posted_date": "2026-05-27T11:13:36.436Z"
+    }
+  ],
+  "all_content_snippets": [
+    "Anthropic released a 31-page prompting playbook this week. Five fixes if your Claude outputs have gotten worse since 4.7 dropped:\nClaude 4.7 is much more literal than the previous version. In 4.6, “clean this up” was interpreted as fix typos, restructure, tighten. In 4.7, it does exactly that, nothi"
+  ]
+}

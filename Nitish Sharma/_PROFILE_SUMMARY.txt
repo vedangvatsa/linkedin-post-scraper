@@ -1,0 +1,29 @@
+============================================================
+AUTHOR: Nitish Sharma
+============================================================
+
+Profile URL:  https://www.linkedin.com/in/nitish-sharma-wordpress?miniProfileUrn=urn%3Ali%3Afsd_profile%3AACoAAD3not0BGHAsd94dAbGsbcUXDF3MVZMgx9k
+Profile ID:   nitish-sharma-wordpress
+Headline:     WordPress Developer │ Custom Block Themes & Plugin Dev │ Speed Optimization (PageSpeed 90+) │ Malware Removal & Security │ Bug Fixing │ Remote-First │ Open to Agency & USD Projects
+Avatar:       
+
+Total Posts:  1
+Total Likes:  2
+Avg Likes:    2
+Max Likes:    2
+Posts 10k+:   0
+
+============================================================
+TOP 10 POSTS BY LIKES
+============================================================
+
+#1 | 2 likes | 0 comments | 0 shares
+URL: https://www.linkedin.com/posts/nitish-sharma-wordpress_wordpress-wordpressplugins-ai-activity-7465813569637494784-mII_
+Date: 2026-05-28T17:17:43.110Z
+Content: 🚀 Just shipped Trendly AI Post v1.9.0 to WordPress.org
+
+When I started building this plugin, I had one stubborn belief:
+
+A solo blogger should be able to publish a fully SEO-optimized, schema-rich,
+in...
+

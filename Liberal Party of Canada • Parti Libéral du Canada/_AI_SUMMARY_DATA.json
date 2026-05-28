@@ -1,0 +1,40 @@
+{
+  "author_name": "Liberal Party of Canada • Parti Libéral du Canada",
+  "author_profile_url": "https://www.linkedin.com/company/liberal-party-of-canada/posts",
+  "author_headline": "",
+  "total_posts": 2,
+  "total_likes": 1034,
+  "avg_likes": 517,
+  "max_likes": 670,
+  "posts_10k_plus": 0,
+  "posts_5k_plus": 0,
+  "post_types": {
+    "linkedinVideo": 2
+  },
+  "top_30_posts": [
+    {
+      "likes": 670,
+      "comments": 110,
+      "shares": 28,
+      "content": "Happy #Pride, Canada!\n\nPride season kicks off today, and we can’t wait to join Canadians from coast to coast to coast in celebrating love, diversity, and inclusion.",
+      "post_type": "linkedinVideo",
+      "has_image": false,
+      "has_video": false,
+      "posted_date": ""
+    },
+    {
+      "likes": 364,
+      "comments": 42,
+      "shares": 15,
+      "content": "Bonne #Fierté, Canada!\n \nLa saison de la Fierté commence aujourd’hui, et nous avons hâte de nous joindre à des Canadiens d’un océan à l’autre pour célébrer l’amour, la diversité et l’inclusion.",
+      "post_type": "linkedinVideo",
+      "has_image": false,
+      "has_video": false,
+      "posted_date": ""
+    }
+  ],
+  "all_content_snippets": [
+    "Happy #Pride, Canada!\n\nPride season kicks off today, and we can’t wait to join Canadians from coast to coast to coast in celebrating love, diversity, and inclusion.",
+    "Bonne #Fierté, Canada!\n \nLa saison de la Fierté commence aujourd’hui, et nous avons hâte de nous joindre à des Canadiens d’un océan à l’autre pour célébrer l’amour, la diversité et l’inclusion."
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "author_name": "Obama Foundation",
+  "author_profile_url": "https://www.linkedin.com/company/obama-foundation/posts",
+  "author_headline": "",
+  "total_posts": 2,
+  "total_likes": 12958,
+  "avg_likes": 6479,
+  "max_likes": 6810,
+  "posts_10k_plus": 0,
+  "posts_5k_plus": 2,
+  "post_types": {
+    "linkedinVideo": 2
+  },
+  "top_30_posts": [
+    {
+      "likes": 6810,
+      "comments": 331,
+      "shares": 371,
+      "content": "Former President v. Future MVP. Who wins?\n\nAll of us.\n\nWant to learn more about Home Court at the Obama Presidential Center? Visit obama.org today.",
+      "post_type": "linkedinVideo",
+      "has_image": false,
+      "has_video": false,
+      "posted_date": ""
+    },
+    {
+      "likes": 6148,
+      "comments": 473,
+      "shares": 476,
+      "content": "Tickets to the Obama Presidential Center Museum go on sale May 6. For access to a ticket pre-sale, become an Obama Foundation member today: https://lnkd.in/ehRn_sJt",
+      "post_type": "linkedinVideo",
+      "has_image": false,
+      "has_video": false,
+      "posted_date": ""
+    }
+  ],
+  "all_content_snippets": [
+    "Former President v. Future MVP. Who wins?\n\nAll of us.\n\nWant to learn more about Home Court at the Obama Presidential Center? Visit obama.org today.",
+    "Tickets to the Obama Presidential Center Museum go on sale May 6. For access to a ticket pre-sale, become an Obama Foundation member today: https://lnkd.in/ehRn_sJt"
+  ]
+}

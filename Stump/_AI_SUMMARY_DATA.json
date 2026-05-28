@@ -1,0 +1,29 @@
+{
+  "author_name": "Stump",
+  "author_profile_url": "https://www.linkedin.com/company/joinstump/posts",
+  "author_headline": "",
+  "total_posts": 1,
+  "total_likes": 6,
+  "avg_likes": 6,
+  "max_likes": 6,
+  "posts_10k_plus": 0,
+  "posts_5k_plus": 0,
+  "post_types": {
+    "text": 1
+  },
+  "top_30_posts": [
+    {
+      "likes": 6,
+      "comments": 3,
+      "shares": 2,
+      "content": "There's a new local politician in one of America's largest towns trying out a unique campaign strategy -- leaving singing voicemails for prospective voters. Learn more about Dave Kerpen's fascinating journey on The Candidate Podcast",
+      "post_type": "text",
+      "has_image": false,
+      "has_video": false,
+      "posted_date": ""
+    }
+  ],
+  "all_content_snippets": [
+    "There's a new local politician in one of America's largest towns trying out a unique campaign strategy -- leaving singing voicemails for prospective voters. Learn more about Dave Kerpen's fascinating journey on The Candidate Podcast"
+  ]
+}

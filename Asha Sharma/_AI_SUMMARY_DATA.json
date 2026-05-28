@@ -1,0 +1,63 @@
+{
+  "author_name": "Asha Sharma",
+  "author_profile_url": "https://www.linkedin.com/in/aboutasha?miniProfileUrn=urn%3Ali%3Afs_miniProfile%3AACoAAAGPeLsBi7TKKy_2z8zMkLFLKSuJZFDT2GM",
+  "author_headline": "CEO XBOX",
+  "total_posts": 4,
+  "total_likes": 22032,
+  "avg_likes": 5508,
+  "max_likes": 17574,
+  "posts_10k_plus": 1,
+  "posts_5k_plus": 1,
+  "post_types": {
+    "image": 2,
+    "linkedinVideo": 2
+  },
+  "top_30_posts": [
+    {
+      "likes": 17574,
+      "comments": 1380,
+      "shares": 189,
+      "content": "Today I am honored to step into the role of CEO of Microsoft Gaming. \n \nOver the last 25 years, Xbox has grown to reach more than 500 million monthly active players around the world, including nearly 40 studios across Activision, Bethesda, Blizzard, King, Mojang, and Xbox Game Studios. Together, these teams care for some of the most enduring and beloved franchises in entertainment including Halo, Minecraft, The Elder Scrolls, Call of Duty, World of Warcraft, Diablo, Candy Crush, and Fallout. Our reach today spans devices, geographies, and generations.  \n \nThanks to Phil Spencer for his leadership, and to every studio, platform, and operations team that built this foundation. I want to congratulate Matt Booty on his promotion to Chief Content Officer. Matt’s career reflects a lifelong commitment to games and to the people who make them. I am looking forward to partnering with and learning from him.  \n \nI believe gaming is one of the most powerful art forms in the world. It brings people",
+      "post_type": "image",
+      "has_image": true,
+      "has_video": false,
+      "posted_date": ""
+    },
+    {
+      "likes": 1504,
+      "comments": 106,
+      "shares": 131,
+      "content": "Manus AI is one of the most exciting new AI experiences —and it’s just getting started. We’re proud to partner with Manus through Azure AI Foundry to help them scale securely, globally, and fast. Thanks Red Xiao and Tao Cheung on the wonderful collaboration.",
+      "post_type": "linkedinVideo",
+      "has_image": false,
+      "has_video": false,
+      "posted_date": ""
+    },
+    {
+      "likes": 1496,
+      "comments": 58,
+      "shares": 145,
+      "content": "OpenAI’s Sora 2 is now rolling out to enterprise customers on Microsoft Azure Foundry.  I gave it a spin today and I think it’s a game-changer for anyone building the next gen of creative software. ✨",
+      "post_type": "linkedinVideo",
+      "has_image": false,
+      "has_video": false,
+      "posted_date": ""
+    },
+    {
+      "likes": 1458,
+      "comments": 55,
+      "shares": 185,
+      "content": "Big news from DevDay: the latest OpenAI models are now live in Azure AI Foundry. GPT-5-Pro raises the bar on reasoning and safety, GPT-Image-1-mini brings fast and efficient image generation, and the new GPT-real time-mini and GPT-audio-mini unlock real-time voice and audio experiences at scale.\n\nTogether with the Microsoft Agent Framework and new Responsible AI features announced last week, Foundry now puts the full spectrum of AI from text, vision, and audio into the hands of every developer. \n\nThe toolbox just got multimodal, and I can't wait to see what you build!",
+      "post_type": "image",
+      "has_image": true,
+      "has_video": false,
+      "posted_date": ""
+    }
+  ],
+  "all_content_snippets": [
+    "Today I am honored to step into the role of CEO of Microsoft Gaming. \n \nOver the last 25 years, Xbox has grown to reach more than 500 million monthly active players around the world, including nearly 40 studios across Activision, Bethesda, Blizzard, King, Mojang, and Xbox Game Studios. Together, the",
+    "Manus AI is one of the most exciting new AI experiences —and it’s just getting started. We’re proud to partner with Manus through Azure AI Foundry to help them scale securely, globally, and fast. Thanks Red Xiao and Tao Cheung on the wonderful collaboration.",
+    "OpenAI’s Sora 2 is now rolling out to enterprise customers on Microsoft Azure Foundry.  I gave it a spin today and I think it’s a game-changer for anyone building the next gen of creative software. ✨",
+    "Big news from DevDay: the latest OpenAI models are now live in Azure AI Foundry. GPT-5-Pro raises the bar on reasoning and safety, GPT-Image-1-mini brings fast and efficient image generation, and the new GPT-real time-mini and GPT-audio-mini unlock real-time voice and audio experiences at scale.\n\nTo"
+  ]
+}
