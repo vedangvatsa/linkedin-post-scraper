@@ -1,0 +1,15 @@
+# Large Scraped Data & Caches
+linkedin_cache/
+cache/
+LinkedIn_Posts_Consolidated.xlsx
+LinkedIn_Posts_All.csv
+LinkedIn_Posts_10k_Plus.csv
+LinkedIn_Posts_50k_Plus.csv
+_SUMMARY.txt
+
+# Python temp files
+__pycache__/
+*.pyc
+
+# Local system files
+.DS_Store
